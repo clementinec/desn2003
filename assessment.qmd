@@ -69,19 +69,19 @@ Your topic can change until Week 7. After that you can still improve the questio
 ```{=html}
 <div class="two-col">
   <div class="info-block">
-    <h3>Frontier Research</h3>
+    <h3>Find Out</h3>
     <p>You find out something that was not known before. You write it like a short research paper.</p>
     <p><strong>Ends with:</strong> "This is what we now know, and what we still don't."</p>
   </div>
   <div class="info-block">
-    <h3>Applied Research</h3>
-    <p>You use evidence to decide what to make. You write it like a design case study.</p>
-    <p><strong>Ends with:</strong> "This is what I would change, and how I would check that it worked."</p>
+    <h3>Build</h3>
+    <p>You make something, for your studio project or for an idea of your own, and use evidence to make it better. It can be a drawing, a model, a full-size mock-up or an app.</p>
+    <p><strong>Ends with:</strong> "This is what I would make, why, and how I would check that it works."</p>
   </div>
 </div>
 ```
 
-Both do the same four documents and are marked the same way. Tell us which one you chose in Doc 0.2.
+Both have the same dates, the same weights and the same standard. Write your path at the bottom of Doc 0. You can change it at any time before Doc 1 is due. Read [the Build path](#the-build-path) first, above all if you want to make an app.
 
 ---
 
@@ -157,6 +157,7 @@ One visit, one test run or one conversation is one session. Waiting for approval
 3. **Your question**, in one sentence.
 4. **Why it matters**, and to whom.
 5. **What would prove you wrong?**
+6. **Your path:** Find Out or Build. Making an app? Add: "I have read the risks. My spending limit is …"
 
 No references needed. *You practice this in Weeks 3 and 6.*
 
@@ -181,7 +182,6 @@ No references needed. *You practice this in Weeks 3 and 6.*
 - **Your raw notes or numbers**, from the first try and from the sessions after it.
 - **What went wrong**, and what you changed.
 - **The ethics answer:** approval not needed (agreed with the instructor), or approval received, with the date.
-- **Your choice:** Frontier or Applied.
 
 Still waiting for approval? Hand in the kit and a first try that does not involve people. *You practice this in Weeks 6 to 8.*
 
@@ -201,17 +201,53 @@ Still waiting for approval? Hand in the kit and a first try that does not involv
 
 You may reuse and improve text from your earlier documents. There is **no separate written draft**: Demo Day is the draft, and your classmates' feedback helps you finish the paper.
 
-### Can I build something?
+### The Build path
 
-Yes, if you want to. An **Applied** project may include a small working prototype: paper, cardboard, wood, or a tool you make with AI.
+You make **one small thing that does one job**, and you improve it with evidence. There are two ways, and they are marked the same:
 
-- It is a choice. You lose nothing if you don't build.
-- We mark the **question, the evidence and the thinking**, not the code or the finish.
-- Test it on yourself first. Testing on other people needs approval, so ask in Week 6.
-- Use invented names and data. **No real names, passwords or private data.**
-- Say what the AI made, what you decided and how you checked it.
+- **By hand:** drawings, models, a full-size mock-up, in paper, cardboard, wood or anything else.
+- **As an app:** you tell an AI tool what you want, and it writes the code. You don't need to know how to code.
 
-In Weeks 9 and 10, everyone tries this once in class. It is practice and is not graded.
+| | On the Build path |
+|---|---|
+| **Doc 0** (5%) | The same page. Add the one job your thing does, and what would show that nobody needs it |
+| **Doc 0.1** (10%) | The same size. At least three of your six sources are things you tried or visited yourself: products, places or apps. Say what you borrow, and from whom |
+| **Doc 0.2** (10%) | Your **build log**: at least three versions. For each one: what you made, how you tested it, what went wrong, and what you changed because of it |
+| **Demo Day** (20%) | Two minutes of story, then visitors use it for two minutes |
+| **Doc 1** (15%) | 1,000 to 1,500 words with the same parts, and the thing itself: the object, clear photos of it, or the working app |
+
+**How it is marked.** We mark the question, the evidence and the thinking, not how finished it looks. Something that fails, with a clear reason why, can get full marks.
+
+**The rules**
+
+- **Studio projects are welcome as a starting point.** Here we mark the research, not the studio design. Don't hand in the same work for two courses, and tell both teachers.
+- **Your own idea.** If another product gave you the idea, say so. Don't rebuild someone's unreleased work.
+- **Test it on yourself first.** Want other people to test it for your project? Ask in Week 6, like everyone else.
+- **Spending more does not earn marks.** Write in your log what it cost: hours and money.
+
+::: {.callout-warning}
+## Making an app? Read this first
+
+- **You use your own tools and pay your own bills.** The HKU GenAI App does not cover the newest tools, such as coding agents and voice control.
+- **You may not get the money back.** We can discuss reimbursement, but nothing is guaranteed. Only spend what you can afford to lose.
+- **Bills can grow fast.** Set a spending limit before you start. Pay by the month, not the year.
+- **Your account can be blocked or closed,** sometimes without warning. The lists of supported places from [OpenAI](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) and [Anthropic](https://www.anthropic.com/supported-countries) do not include Hong Kong, and OpenAI says that accounts used from other places may be blocked or suspended. Read the terms before you pay. We can't get an account back for you.
+- **Save every version outside the tool:** the code, your prompts and a screenshot.
+- **No logins, and no private data** in your app. Use invented names and numbers.
+- **Know what it does.** You can't read all the code, but you must be able to say what it does, what it does not do and how you checked.
+:::
+
+**Tools you could look at first** (checked in December 2026, so check again before you pay)
+
+| Tool | What it is for | Cost |
+|---|---|---|
+| [Gemini, with Canvas](https://support.google.com/gemini/answer/16047321?hl=en) | Makes a small web app in your browser. The easiest start | A free account to start |
+| [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | Google's stronger model, for bigger apps. Use it in the Gemini app or in [Antigravity](https://antigravity.google/docs/faq), Google's coding tool. For Antigravity you must be 18 or over | Needs Google AI Pro, [HK$158 a month](https://apps.apple.com/hk/app/google-gemini/id6477489729?l=en) in Hong Kong's App Store. Try the free version first, to check that your account works |
+| [Grok](https://apps.apple.com/hk/app/grok/id6670324846?l=en) | Chat, voice and Grok Build, a coding agent for more confident users | Free to start. In Hong Kong's App Store, plans are HK$88 and more. Check that your plan includes what you need |
+
+**If the app, the account or the money stops,** tell us. Finish it by hand, as a paper version, or move to Find Out. You lose no marks for this. Your question, your sources and your build log all still count.
+
+On the Find Out path you can also show a small prototype. It is a choice, not a bonus. Everyone makes one small tool in class in Week 9, as practice.
 
 ---
 
@@ -306,11 +342,11 @@ You are welcome to use AI tools. You are responsible for what you hand in.
 | Finding search words | Being a source. Open the real one | Paste in names, interviews or private data |
 | Questioning your idea | Answering for the people you study | Hand in a source you did not open |
 | Improving your English | Deciding what your evidence means | Hide that you used it |
-| A first version of a tool or a chart | Checking its own work | Pay for a tool because of this course |
+| A first version of a tool or a chart | Checking its own work | Buy a tool to get a better mark. It won't |
 
 Add **two lines** at the end of each document: what you used it for, and what you checked. If you built something with AI, say what it made and what you decided. You must be able to **explain everything** you hand in.
 
-Use the HKU GenAI App or another tool that is open to you in Hong Kong. No part of this course needs a paid tool.
+Use the HKU GenAI App or another tool that is open to you in Hong Kong. Everything we do in class can be done without paying. [Building your own app](#the-build-path) may cost you money.
 
 ---
 

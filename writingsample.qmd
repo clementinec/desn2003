@@ -144,6 +144,30 @@ On Demo Day, you write one thing that worked and one question or suggestion for 
 
 ---
 
+## Build Path: A Page From A Build Log
+
+*The same topic, as an app: a page that shows which seats in the courtyard are in shade now. A log for a model or a mock-up looks the same: what you made, how you tested it, what you changed and why.*
+
+**Weak**
+
+> Version 1 was basic. Version 2 looked much better. Version 3 has a map, a chat and dark mode.
+
+**Stronger**
+
+| Version | What I asked for | How I tested it | What I changed, and why |
+|:---:|---|---|---|
+| 1 | A list of six benches: "sun" or "shade" at each hour | Stood in the courtyard at 12:30 and compared | Two of six were wrong. I had forgotten the tree, so I added it by hand |
+| 2 | The same list, with the tree | Compared on three days | All right on two sunny days. On the cloudy day "sun" meant nothing, so I added "cloudy: sit anywhere" |
+| 3 | A drawing instead of a list | Timed myself finding a shaded seat, five times each | List: 9 seconds. Drawing: 4 seconds. I kept the drawing |
+
+> **What it can't tell me:** whether anyone else would open it. People may just look up. That is my question for Demo Day.
+>
+> **Cost:** seven hours and HK$88 for one month of a paid tool. My limit was HK$100. My account was locked for two days before version 3. I had saved the code, so I could go on.
+
+**Why this works:** every change has a reason that came from a test, the student says what the app can't show, and a locked account did not end the project.
+
+---
+
 ## About AI
 
 **If you used it to search or write, two lines are enough:**

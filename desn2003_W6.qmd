@@ -46,7 +46,7 @@ Kramer, Guillory and Hancock (2014), [*PNAS*](https://pmc.ncbi.nlm.nih.gov/artic
 ::: {.notes}
 Bring: activity sheet 6, a red, a yellow and a green card for each group.
 
-Plan for 108 minutes. Opening: 7. Why rules exist and the HKU rule: 11. Committee: 20. Break: 10. Two clinics: 5. Question clinic: 20. Methods and match: 16. Plan: 9. Doc 0 and homework: 10.
+Plan for 110 minutes. Opening: 7. Why rules exist and the HKU rule: 11. Committee: 20. Break: 10. Two clinics: 5. Question clinic: 20. Methods and match: 16. Plan: 8. Two ways, Doc 0 and homework: 13.
 
 5 min. Let both sides speak. Then add: the paper said people had agreed by accepting Facebook's data policy. The journal later published a note saying it was concerned about consent. Ask if anyone has read a data policy.
 :::
@@ -347,28 +347,88 @@ Look at every sheet today and mark who needs approval, because three weeks from 
 ::::: {.cards .four}
 
 :::: {}
-**Frontier Research**
+**Find Out**
 
-You find out something new. You write it up like a research paper.
+You find out something new.
 
 *"What don't we know yet?"*
 ::::
 
 :::: {}
-**Applied Research**
+**Build**
 
-You use evidence to decide what to make. You write it up like a design case study.
+You make something, for **your studio project** or your own idea, and use evidence to make it better.
 
-*"What should we build, and why?"*
+*"What should I make, and does it work?"*
 ::::
 :::::
 
 ::: {.key}
-Same steps, same marking. Tell us your choice in Doc 0.2.
+Same dates, same weights. Write your path at the bottom of Doc 0.
 :::
 
 ::: {.notes}
-2 min. Ask which one the empty benches is. It can be both: "which seats fill first" is frontier, "should we buy more benches" is applied.
+2 min. The empty benches could be both: which seats fill first (find out), or a cardboard shade over one bench, or a page that shows which seats are in shade (build). Studio projects are a good starting point for Build, but the same work can't be handed in for two courses. Studying something by making it is called research through design.
+:::
+
+## The Build Path
+| | You hand in |
+|---|---|
+| **Doc 0** | your question, and the **one job** your thing does |
+| **Doc 0.1** | six sources, three of them **things you tried or visited** |
+| **Doc 0.2** | a **build log**: three versions, and why you changed each one |
+| **Demo Day** | two minutes of story, then **visitors use it** |
+| **Doc 1** | 1,000 to 1,500 words, and **the thing itself** |
+
+A drawing, a cardboard model, a full-size mock-up or an app. All are marked the same.
+
+::: {.key}
+Something that fails, with a clear reason why, can get full marks. A beautiful thing with no question can't.
+:::
+
+::: {.notes}
+3 min. Show a paper version before you start. Nobody gets marks for spending more. Interested students stay for five minutes after class: agree on the one job and the test, and for apps, the spending limit.
+:::
+
+## Making An App? Read This First
+
+::::: {.cards .four}
+
+:::: {}
+**You pay**
+
+Set a limit first. We can discuss reimbursement, but **nothing is guaranteed**.
+::::
+
+:::: {}
+**HKU tools won't do it**
+
+The HKU GenAI App does not cover coding agents or voice control.
+::::
+
+:::: {}
+**Accounts can close**
+
+OpenAI and Anthropic don't list Hong Kong as a supported place.
+::::
+
+:::: {}
+**Save everything**
+
+Keep the code and your prompts **outside** the tool, every version.
+::::
+:::::
+
+::: {.key}
+Account closed, or money gone? Finish it on paper. You lose no marks.
+:::
+
+::: {.caption}
+Tools to look at first are in the Assessment Guide. Supported places: [OpenAI](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries), [Anthropic](https://www.anthropic.com/supported-countries).
+:::
+
+::: {.notes}
+2 min. Say this slowly and don't sell the app. The guide lists three tools to look at first: Gemini with Canvas, which is free to start, Gemini 4 Neon, which needs a paid plan, and Grok. OpenAI writes that accounts used from places outside its list may be blocked or suspended. Don't tell students to get around a block, and don't promise to get an account or money back. Check the lists and prices again before class.
 :::
 
 ## Doc 0: The Question Page
@@ -400,6 +460,7 @@ Same steps, same marking. Tell us your choice in Doc 0.2.
 
 ## Before Week 7
 - **Finish Doc 0**, your Question Page. One page, due **before class in Week 7**.
+- **Building?** Draw it on paper first. For an app, one page for each screen. Show me this week.
 - **Need approval?** Bring your plan to office hours **this week**. We fill in the form together.
 - **Bring** a ruler or a tape measure. We are going to throw things.
 

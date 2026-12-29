@@ -118,7 +118,7 @@ The semester has three parts:
 | | Weight | |
 |:--|:--:|:--|
 | **Professional Discovery** | 30% | Weeks 2 to 6. In a team, talk to working designers and find out how they decide |
-| **Your research project** | 40% | One topic that puzzles you, in four short documents |
+| **Your research project** | 40% | One topic that puzzles you, in four short documents. Find something out, or build something: a model, a studio idea or an app |
 | **Demo Day** | 20% | Your project at your own table, and useful comments for classmates |
 | **Taking part** | 10% | One activity sheet a week. Done is full credit |
 

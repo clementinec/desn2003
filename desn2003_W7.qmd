@@ -348,7 +348,7 @@ Made-up numbers from the first of four lunch times.
 :::
 
 ## Before Week 8
-- **Make your tool** and try it once, for ten minutes. If it involves people, ask me first.
+- **Make your tool** and try it once, for ten minutes. If it involves people, ask me first. **Building?** Make version 1. It only has to do one job.
 - **Ask a friend to count with you.** Same number? Then your rule is good.
 - **Collect ten one-star reviews** of one product, place or app. No names.
 - **Bring** your sixteen plane numbers.

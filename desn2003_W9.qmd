@@ -55,24 +55,33 @@ Who did not answer? What might they have said?
 4 min. Write the two things on the board before class. Open the sealed guess next to the real answers. One class and a few questions prove nothing about AI in general, and that is worth saying.
 :::
 
-## One Person, One Word Game {.photo background-image="assets/cases/v-wordle.jpg" background-size="contain" background-position="50% 50%" background-color="#ffffff" aria-label="A grid of green, yellow and gray letter tiles that ends in the word REBUS."}
+## It Used To Take A Lab
 
-::: {.place}
-Wordle, 2021
-:::
+::::: {.pics .p2}
 
-Josh Wardle made a small word game for his partner. On November 1, 2021, **90 people** played it. About ten weeks later, it was more than **2 million**.
+:::: {}
+![](assets/cases/m-mocap2.jpg){fig-alt="Two people in black suits move in a green studio while a computer screen shows them as two gray figures." style="object-position: 60% 40%"}
+**The lab.** Special suits, many cameras and people who know how to use them.
+::::
+
+:::: {}
+![](assets/cases/m-kinect.jpg){fig-alt="A long black Kinect sensor with three round lenses." style="object-position: 50% 50%"}
+**Kinect, 2010.** A $150 game camera that follows a body. Researchers used it too.
+::::
+:::::
+
+**xQc, 2026.** Green stickers on a black bodysuit, and a webcam.
 
 ::: {.look}
-What did he already know, that you may not?
+What did the lab have that the stickers don't?
 :::
 
 ::: {.credit}
-Image: [Josh Wardle, Berrely](https://commons.wikimedia.org/wiki/File:Wordle_196_example.svg), public domain. Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/Wordle).
+Images: [Raíssa Ruschel](https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); [James Pfaff](https://commons.wikimedia.org/wiki/File:Kinect_Sensor_at_E3_2010_%28front%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/Kinect). Stickers: [a fan archive](https://xqcworld.com/).
 :::
 
 ::: {.notes}
-3 min. He was already a software engineer, and his partner, Palak Shah, helped with the game. So it was small, but not made from nothing. The New York Times bought it in January 2022.
+3 min. Good answers: many cameras, a known error, the same setup every time, permission from the person in the suit. The fan archive says the stickers fell off while he moved. It was still good enough to make a game character play table tennis. It is not good enough to tell a doctor how a knee bends. So the equipment got cheap, but somebody still has to ask: how good is this, and good enough for what? That question is research.
 :::
 
 ## Say It, Don't Code It
@@ -201,9 +210,11 @@ Can't describe it? **Show it**, as in Week 1: give the tool a sketch or a photo.
 ::: {.notes}
 **Show steps 1 to 3 once on the screen, whatever the level of the class.** Saving the file is where beginners get stuck.
 
-Check before class which tools students may use and what the limits are: the HKU GenAI App with the Portal login, or Gemini, which opened to Hong Kong users in March 2026. ChatGPT and Claude do not officially serve Hong Kong. Never ask students to pay or to get around a block.
+Check before class which tools students may use and what the limits are: the HKU GenAI App with the Portal login, or Gemini, which opened to Hong Kong users in March 2026. ChatGPT and Claude do not officially serve Hong Kong. For this exercise, never ask students to pay or to get around a block. Students who make an app for their project may use their own tools, at their own cost and risk, as explained in Week 6.
 
 Common problems: the file is really called tool.html.txt; the page is empty because only half of the code was copied; the tool adds ten features nobody asked for.
+
+**Build path:** these students bring version 1, an object or an app, and use the time for version 2. Pair them with someone who has never seen it.
 
 Stop everyone at 30 minutes, finished or not. Write the real minutes next to the guess.
 :::

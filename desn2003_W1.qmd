@@ -128,7 +128,7 @@ Made-up examples.
 He wanted a knight to **roll** away from danger. He did not know the right words. So he rolled across his own floor, on camera, and gave the AI the video. Minutes later, the knight rolled.
 
 ::: {.key}
-Designers have a word for this loop: **prototyping**.
+Designers call acting it out **bodystorming**. The whole loop is **prototyping**.
 :::
 
 ::: {.caption}
@@ -136,7 +136,7 @@ Story: [More Good Hours](https://moregoodhours.substack.com/p/you-dont-need-to-b
 :::
 
 ::: {.notes}
-2 min. Ask who has done this in studio: acted something out, or made a quick model because words were not enough. It is the strongest part of his method, and they already have it.
+2 min. Ask who has done this in studio: acted something out, or made a quick model because words were not enough. He did it without knowing it had a name, and so do they. The course gives them the names, so that they can do it on purpose. Strictly, bodystorming means acting out a situation to understand it; he used it to explain a movement, which is a close cousin.
 :::
 
 ## Say It, Show It, Let It
@@ -255,6 +255,7 @@ Quote: [More Good Hours](https://moregoodhours.substack.com/p/you-dont-need-to-b
 | a beautiful picture | if it works for real people |
 | a confident answer | if it is true |
 | something like what exists | who made it first, and what is missing |
+| a lab at home, with a webcam | if it is good enough, and for what |
 
 ::: {.key}
 **Research is finding out something you don't know, in a way that other people can check.**
@@ -401,7 +402,7 @@ Image: [Steve Jurvetson](https://commons.wikimedia.org/wiki/File:Peering_into_th
 | **Who needs this?** | talk to people, and ask a good question | 2, 3, 5, 6 |
 | **What is already out there?** | find it, and say whose it is | 4 |
 | **How do you know?** | ask, watch and test, and be honest about luck | 6 to 8 |
-| **Can you make it?** | build one small thing with AI | 9, 10 |
+| **Can you make it?** | build one small thing with AI, and more if you choose to | 9, 10 |
 | **So what?** | show it, decide, and say what you still don't know | 11, 12 |
 
 ::: {.key}

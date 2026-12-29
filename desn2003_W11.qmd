@@ -301,11 +301,11 @@ Write your **four lines**. Then read them to a partner, who asks only: **"How do
 :::::
 
 ::: {.caption}
-Frontier project? Because we found…, **we now know**…, **the next question is**…, and we are still not sure…
+Find Out project? Because we found…, **we now know**…, **the next question is**…, and we are still not sure…
 :::
 
 ::: {.notes}
-Frontier students can use the version in the small print. Walk around and ask the same question yourself: how do you know?
+Find Out students can use the version in the small print. Walk around and ask the same question yourself: how do you know?
 :::
 
 ## Doc 1: The Full Story
@@ -321,6 +321,10 @@ Frontier students can use the version in the small print. Walk around and ask th
 You have already written half of it.
 :::
 
+::: {.caption}
+Build path: 1,000 to 1,500 words, and the thing you made.
+:::
+
 ::: {.notes}
 4 min. No separate written draft: Demo Day is the draft. Reuse your own text and improve it.
 :::
@@ -331,6 +335,10 @@ You have already written half of it.
 - You stand at a table with **one poster or laptop** and **one real thing**: your tool, your sketch, your data sheet.
 - Visitors come to you. You tell your story **five times**. It gets better each time.
 - **So what:** also say what you still don't know.
+
+::: {.caption}
+Build path: tell it in two minutes, then let the visitor use it for two.
+:::
 
 ::: {.notes}
 4 min. Ten people show in each round. Draw names for the two rounds now. Tell nervous students that they talk to one or two visitors, never to the whole room.

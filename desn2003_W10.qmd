@@ -165,20 +165,22 @@ When building gets easy, choosing gets more important.
 8 min. This is why a research course belongs in a design degree now. Ask which line they disagree with. Things may have changed since these slides were written.
 :::
 
-## Want To Build Your Project?
-You can hand in a **small working prototype** as part of an **Applied** project. It is a choice, not a bonus.
+## Build Path: Are You On Track?
+- **Version 2 exists**, and still does only one job.
+- You changed something **because of a test**, not because it looked nicer.
+- **An app?** It passes our checklist, or you know which line it fails.
+- Your **build log** says what it cost: hours and money.
 
-- You still need a question, evidence and limits. **We mark the research, not the code.**
-- Test it **on yourself**. Testing on others needs approval, and it is now too late to apply.
-- **No real names, passwords or private data.** Use invented ones.
-- Say what the AI made, what you changed and what you checked.
+::: {.key}
+Stop adding. Use the last week to find out if it answers your question.
+:::
 
 ::: {.caption}
-Paper, cardboard and wood count too.
+Account closed, or money gone? Finish it on paper. You lose no marks.
 :::
 
 ::: {.notes}
-3 min. Say clearly that nobody loses marks for not building. Students who want this come to office hours this week.
+3 min. If you have several builders, meet them together this week. The usual problem is a project that keeps growing. If someone's account is closed or the money has run out, help them finish it on paper, or move to Find Out, today. Their build log still counts. Testing on other people still needs a yes from you, agreed in Week 6. Nobody loses marks for not building.
 :::
 
 ## Before Week 11
