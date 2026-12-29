@@ -4,46 +4,14 @@ subtitle: "DESN2003 | Research for Innovation"
 toc: false
 ---
 
-## Overview
+## The Short Version
 
-This course assesses your ability to conduct independent research, synthesize knowledge, and communicate findings effectively. The assessment is **cumulative** — each document builds on the previous one, culminating in a complete research paper.
-
----
-
-## Key Deadlines (Spring 2026)
-
-All written submissions are due **Tuesday before class** (by 12:00 PM noon) — no midnight scrambling.
-
-| Teaching Week | Calendar Date | Assessment / In-Class Milestone |
-|---------------|---------------|---------------------------------|
-| 3 | Feb 10 | **Doc 0** — Extended Abstract |
-| 5 | Mar 3 | **Doc 0.1** — Literature Review |
-| 9 | Mar 31 | **Professional Discovery Presentations** (Part 1, in class) |
-| — | Apr 7 | **No class** |
-| 10 | Apr 14 | **Professional Discovery Presentations** (Part 2, in class) + **Doc 0.2** — Collecting Evidence + **Professional Discovery Documentation** |
-| 11 | Apr 21 | **Doc 1** — Research Paper Draft + **Final Presentations & Peer Evaluation** begin |
-| 12 | Apr 28 | **Final Presentations & Peer Evaluation** continue, if needed |
-| — | May 5 | **Final Doc 1 Submission** — revised final version due by **12:00 PM noon** |
-
-::: {.callout-note}
-## Spring Festival Break
-No class on Feb 17. Teaching resumes Week 4 (Feb 24).
-:::
-
-::: {.callout-note}
-## Late-Semester Calendar Shift
-Teaching weeks and calendar weeks diverge after **Mar 31**. There is **no class on Apr 7**, so the teaching sequence resumes on **Apr 14 (Teaching Week 10)**. Final presentations begin on **Apr 21 (Teaching Week 11)**, with **Apr 28 (Teaching Week 12)** reserved as in-class overflow if needed.
-:::
-
-::: {.callout-tip}
-## About Doc 1
-This is the most substantial submission. If you need extra time, talk to the instructor before the deadline — we can work something out. Don't wait until you're stuck.
-:::
+You choose **one thing that puzzles you** and find out more about it all semester. You collect a little evidence of your own, and you tell us what it means for design. You also talk to **working designers** and learn how they make decisions.
 
 ```{=html}
 <div class="course-info">
   <div class="course-info-item">
-    <span class="course-info-label">Individual Research</span>
+    <span class="course-info-label">Your research project</span>
     <span class="course-info-value">40%</span>
   </div>
   <div class="course-info-item">
@@ -51,308 +19,307 @@ This is the most substantial submission. If you need extra time, talk to the ins
     <span class="course-info-value">30%</span>
   </div>
   <div class="course-info-item">
-    <span class="course-info-label">Peer Evaluation</span>
+    <span class="course-info-label">Demo Day</span>
     <span class="course-info-value">20%</span>
   </div>
   <div class="course-info-item">
-    <span class="course-info-label">Class Participation</span>
+    <span class="course-info-label">Taking part</span>
     <span class="course-info-value">10%</span>
   </div>
 </div>
 ```
 
+You do **not** need research or coding experience. Everything you hand in is practiced in class first.
+
 ---
 
-## Before You Begin
+## What Is Due, And When
 
-You might feel like you don't know enough to do research. That's normal — and it's also backwards.
+Written work is due **at 12:00 noon on class day**, before class. Calendar dates for 2027 will be added when the class day is confirmed.
 
-Research isn't a demonstration of what you already know. It's the practice of *building* knowledge in directions you're curious about. You start from where you are, not from where you think you should be. The whole point is to end up somewhere new.
+| Week | Due | Size | Weight |
+|:---:|---|---|:---:|
+| 5 | **Professional Discovery: talk** (team) | 5 minutes | 15% |
+| 6 | **Professional Discovery: booklet** (team) | 4 to 8 small pages | 15% |
+| 7 | **Doc 0: The Question Page** | 1 page | 5% |
+| 9 | **Doc 0.1: What Is Already Known** | 2 pages and a map | 10% |
+| 11 | **Doc 0.2: Your Evidence Kit** | 2 pages and your materials | 10% |
+| 12 | **Demo Day:** your story and your feedback | 4 minutes, told five times | 20% |
+| One week after class 12 | **Doc 1: The Full Story** | 1,500 to 2,000 words | 15% |
+| 1 to 11 | **Activity sheets** (in class) | 1 page each | 10% |
 
-Every researcher — including your instructors, including published scholars — began by not knowing. The difference isn't innate ability; it's the willingness to sit with uncertainty and work through it systematically. That's what this course teaches.
-
-::: {.callout-tip}
-## You are building your own curriculum
-Research is one of the few spaces where you set the agenda. You choose the question. You decide what matters. You develop expertise in a direction *you* find meaningful — not one handed to you. That's uncomfortable at first, but it's also where the real learning happens.
-:::
-
-Don't wait until you feel "ready." You become ready by doing the work.
-
-If you hit a wall — you know *what* you want to investigate but not *how* to get there — that's exactly what office hours are for. Bring your confusion. Bring your half-formed ideas. That's not a sign of failure; it's the normal state of research in progress. AI tools can help too, but sometimes a conversation cuts through faster.
+The team part comes first. By Week 6 it is finished, and your own project takes over.
 
 ---
 
 ## Choosing Your Topic
 
-::: {.callout-note}
-## This is your research.
-You have full agency in selecting a topic that genuinely interests you. The best research comes from authentic curiosity — not from trying to guess what the instructor wants.
-:::
+Pick something you can **go and look at**. A door, a queue, a bench, a kitchen, a bus stop, a uniform, a menu, an app. Small is good.
 
-Follow your curiosity. What problems, questions, or phenomena do you find yourself thinking about? What would you want to understand better even if it weren't for a grade?
+| Too big | Too small | About right |
+|---|---|---|
+| Sustainability in design | Do people press this one button? | Why do people throw clean cups in the wrong bin in our canteen? |
+| Social media and mental health | Which blue is best? | What makes students mute a group chat? |
+| Public space in Hong Kong | Is this bench 45 cm high? | Which seats in this courtyard fill up first at lunch, and why? |
 
-Your topic should be **narrow enough** to investigate meaningfully in one semester, but **broad enough** to find existing literature and evidence. It should connect to design, innovation, or the built environment — though this can be interpreted broadly.
+Your topic can change until Week 7. After that you can still improve the question.
 
-Embrace uncertainty. You don't need all the answers at the start. Research is a process of discovery, and your understanding will evolve. There is no "correct" topic. What matters is how rigorously you investigate it.
-
----
-
-## Two Tracks, One Methodology
-
-You'll follow the same document sequence regardless of track. The difference is in framing and output style.
+### Two ways to do it
 
 ```{=html}
 <div class="two-col">
   <div class="info-block">
-    <h3>Frontier Research (Technologist)</h3>
-    <p>For students who want to push the frontier: research questions at the edge of design, science, or engineering, written in peer-review style with rigorous methods and clear contributions.</p>
-    <p><strong>Output style:</strong> Academic paper suitable for conference submission or journal review.</p>
+    <h3>Frontier Research</h3>
+    <p>You find out something that was not known before. You write it like a short research paper.</p>
+    <p><strong>Ends with:</strong> "This is what we now know, and what we still don't."</p>
   </div>
   <div class="info-block">
-    <h3>Applied Research (Builder-Maker)</h3>
-    <p>For students who want to turn research into something buildable: evidence → insight → recommendation → validation plan. Same rigor, different audience.</p>
-    <p><strong>Output style:</strong> Design case study or product research brief with actionable recommendations.</p>
+    <h3>Applied Research</h3>
+    <p>You use evidence to decide what to make. You write it like a design case study.</p>
+    <p><strong>Ends with:</strong> "This is what I would change, and how I would check that it worked."</p>
   </div>
 </div>
 ```
 
-::: {.callout-note}
-## Same documents, different emphasis
-Both tracks submit Doc 0 through Doc 1. The difference is how you frame your contribution: Frontier Research emphasizes knowledge contribution to a field; Applied Research emphasizes decision support for building something.
-:::
+Both do the same four documents and are marked the same way. Tell us which one you chose in Doc 0.2.
 
 ---
 
-## Document Progression
+## Before You Collect Anything From People
 
-Your individual research develops through four sequential documents, each worth **10%** of your final grade. Think of these as checkpoints in a larger journey — each one builds on what came before.
+::: {.callout-important}
+## The HKU rule
+If your project collects information **from people**, for example by interviewing, surveying, testing or recording them, you need **ethics approval first**. It usually takes about **three weeks**. Work collected without approval cannot be used.
+:::
+
+You can do a very good project **without** collecting anything from people:
+
+| You can usually start with | You need approval first for |
+|---|---|
+| Measuring things and places: size, light, sound, temperature, wear | Interviews and surveys for your project |
+| Testing objects and prototypes yourself | Testing a prototype on other people |
+| Books, papers, maps, archives and open data | Photos, video or notes in which someone could be recognized |
+| Products, signs, menus and floor plans | Private posts, or records about people |
+
+**Watching or counting people? Ask first**, even in a public place. Show your plan to the instructor in Week 6. The instructor decides if you need approval, fills in the form with you and sends it.
+
+A quick first look to find a topic is fine. It helps you ask a question. It is not evidence for your paper.
+
+Class exercises are practice. Do not use what classmates tell you in class as evidence in your project.
+
+---
+
+## Your Research Project (40%)
+
+Four documents about one topic. Each one grows out of the one before, so nothing is wasted. We aim to return comments within one week, so you can use them in the next one.
 
 ```{=html}
 <div class="doc-progression">
   <div class="doc-step">
-    <span class="doc-label">Doc 0</span>
-    <span class="doc-name">Extended Abstract</span>
+    <span class="doc-label">Doc 0 · 5%</span>
+    <span class="doc-name">The Question Page</span>
   </div>
   <div class="doc-arrow">→</div>
   <div class="doc-step">
-    <span class="doc-label">Doc 0.1</span>
-    <span class="doc-name">Literature Review</span>
+    <span class="doc-label">Doc 0.1 · 10%</span>
+    <span class="doc-name">What Is Already Known</span>
   </div>
   <div class="doc-arrow">→</div>
   <div class="doc-step">
-    <span class="doc-label">Doc 0.2</span>
-    <span class="doc-name">Collecting Evidence</span>
+    <span class="doc-label">Doc 0.2 · 10%</span>
+    <span class="doc-name">Your Evidence Kit</span>
   </div>
   <div class="doc-arrow">→</div>
   <div class="doc-step">
-    <span class="doc-label">Doc 1</span>
-    <span class="doc-name">Research Paper</span>
+    <span class="doc-label">Doc 1 · 15%</span>
+    <span class="doc-name">The Full Story</span>
   </div>
 </div>
 ```
 
----
+### When do I collect my evidence?
 
-### Document 0: Extended Abstract
+| Week | Do this |
+|:---:|---|
+| 6 | Plan it, and ask if you need approval |
+| 7 | Make your tool. Try it once, for ten minutes |
+| 8 to 10 | Collect. You need **at least three sessions** by Week 11 |
+| 11 | Bring your results to class. We draw them |
 
-Your initial research scope and direction. This is where you stake out your territory — articulating the problem you want to investigate and why it matters.
+One visit, one test run or one conversation is one session. Waiting for approval? Collect what does not involve people, and talk to us.
 
-::: {.callout-note}
-## Track-specific framing
-**Frontier Research:** Stakes out a knowledge gap — what don't we know yet that matters to your field?
+### Doc 0: The Question Page (5%, Week 7)
 
-**Applied Research:** Stakes out a design opportunity — what problem is worth solving, and why now?
-:::
+**One page**, 300 words at most, with one picture.
 
-Write clearly and concisely (≤500 words). State the problem, explain its significance (both personally and broadly), and sketch your initial approach. If relevant, connect to sustainability or design implications.
+1. **One photo or sketch you made** of the thing that puzzles you.
+2. **What you noticed.** Say what you saw and what you are only guessing.
+3. **Your question**, in one sentence.
+4. **Why it matters**, and to whom.
+5. **What would prove you wrong?**
 
-::: {.callout-warning}
-## Common pitfalls
-Abstracts should be **plain text** — no citations. Avoid being too broad ("I want to study sustainability") or too narrow to find literature. Don't just describe *what* you'll study; explain *why it matters*.
-:::
+No references needed. *You practice this in Weeks 3 and 6.*
 
-**Success looks like:** A clearly articulated, appropriately scoped problem. Genuine engagement with the topic. Logical connection between the problem and its significance.
+### Doc 0.1: What Is Already Known (10%, Week 9)
 
----
+**Two pages**, about 700 words, plus one map.
 
-### Document 0.1: Literature Review
+- **Six sources you have opened yourself:** at least three pieces of research (papers, books, reports) and at least two real examples (products, places, services).
+- **One map** that places them side by side, so we can see the empty area.
+- **Text in two or three groups of ideas**, not source by source.
+- **One paragraph on what is still missing**, and how your question fits there.
+- A reference list with working links.
 
-A synthesis of existing research relevant to your topic. This is not a list of summaries — it's an argument about the state of knowledge in your area.
+*You practice this in Week 4.*
 
-::: {.callout-note}
-## Track-specific framing
-**Frontier Research:** Surveys the scholarly conversation. Where does your question fit in the existing literature? What have others found?
+### Doc 0.2: Your Evidence Kit (10%, Week 11)
 
-**Applied Research:** Surveys both research and market landscape. What exists (products, studies, precedents)? What's missing or underserved?
-:::
+**Two pages**, plus your materials.
 
-Identify key sources (academic papers, books, reports). Summarize and critically evaluate each. Then synthesize: How do these sources relate to each other? Where do they agree or disagree? What patterns emerge? Most importantly — what's missing? The gap you identify may be where your research contributes.
+- **Your plan in four lines:** my question; what I will do; why this fits; what it cannot tell me.
+- **The tool you made:** a counting sheet, a measuring plan, an interview guide, a survey or a test.
+- **Your raw notes or numbers**, from the first try and from the sessions after it.
+- **What went wrong**, and what you changed.
+- **The ethics answer:** approval not needed (agreed with the instructor), or approval received, with the date.
+- **Your choice:** Frontier or Applied.
 
-::: {.callout-tip}
-## What makes a strong literature review
-Organization matters. Structure your review thematically, chronologically, or methodologically — not just source-by-source. Show that you understand the landscape, not just individual papers.
-:::
+Still waiting for approval? Hand in the kit and a first try that does not involve people. *You practice this in Weeks 6 to 8.*
 
-**Success looks like:** Relevant, credible, diverse sources. Demonstration of understanding, not just summary. Clear organizational logic. Identification of gaps. Proper citations.
+### Doc 1: The Full Story (15%, one week after the last class)
 
----
+**1,500 to 2,000 words** and **at least three figures**. At least one figure must show evidence you collected.
 
-### Document 0.2: Collecting Evidence
+| Part | What it answers |
+|---|---|
+| Question | What puzzled you, and why does it matter? |
+| Background | What was already known? *(from Doc 0.1)* |
+| Method | What did you do, and why that way? *(from Doc 0.2)* |
+| Findings | What did you find? |
+| So what? | What should we now know, or do differently? |
+| Limits | What can your evidence not tell us? |
+| Looking back | What would you do differently next time? *(a short paragraph)* |
 
-Your plan for gathering and analyzing data. Here you move from "what others have said" to "what I will find out."
+You may reuse and improve text from your earlier documents. There is **no separate written draft**: Demo Day is the draft, and your classmates' feedback helps you finish the paper.
 
-::: {.callout-note}
-## Track-specific framing
-**Frontier Research:** Primary data to test a hypothesis or answer a research question. Methods should align with your field's standards.
+### Can I build something?
 
-**Applied Research:** Primary data to validate assumptions and inform design decisions. Focus on methods that reduce risk before building.
-:::
+Yes, if you want to. An **Applied** project may include a small working prototype: paper, cardboard, wood, or a tool you make with AI.
 
-Describe your methodology — qualitative, quantitative, or mixed. Specify your methods: interviews, surveys, observations, archival research, experiments. Justify why these methods suit your research question. If you have preliminary data or pilot results, include them.
+- It is a choice. You lose nothing if you don't build.
+- We mark the **question, the evidence and the thinking**, not the code or the finish.
+- Test it on yourself first. Testing on other people needs approval, so ask in Week 6.
+- Use invented names and data. **No real names, passwords or private data.**
+- Say what the AI made, what you decided and how you checked it.
 
-Be honest about limitations. Every method has trade-offs. Acknowledging them shows sophistication, not weakness.
-
-::: {.callout-warning}
-## Common pitfalls
-Don't choose methods because they're easy — choose them because they're appropriate. Vague analysis plans ("I will analyze the data") don't demonstrate understanding. Address ethical considerations where relevant.
-:::
-
-**Success looks like:** Methods appropriate for the question. Clear understanding of strengths and limitations. Concrete plan for collection and analysis. Honest engagement with potential biases.
-
----
-
-### Document 1: Research Paper Draft
-
-A near-complete research paper integrating all previous work. This is the culmination of your semester-long investigation.
-
-::: {.callout-note}
-## Track-specific framing
-**Frontier Research:** Contributes new knowledge to a field — structured like a conference paper or journal article with clear academic contribution.
-
-**Applied Research:** Makes a case for a design direction — a design case study that shows how evidence informed your recommendation.
-:::
-
-Your paper should have a clear narrative arc: Introduction → Literature Review → Methodology → Findings → Discussion → Conclusion. Each section should build on and connect to the others. Include personal reflection on what you learned through the process.
-
-> **The goal is not to have all the answers.** Research often raises more questions than it answers. What matters is the rigor of your thinking and the honesty of your engagement with complexity.
-
-**Success looks like:** Clear narrative from question to conclusion. Strong integration of literature, methods, and findings. Quality writing and presentation. Thoughtful reflection on limitations and lessons learned.
+In Weeks 9 and 10, everyone tries this once in class. It is practice and is not graded.
 
 ---
 
 ## Professional Discovery (30%)
 
-*Previously called "Group/Interview Project" or "Informational Interviews" — same thing, better name.*
+In a **team of three** (two is fine if the numbers need it), talk to people who design for a living and find out **how they decide things**. You can also do this alone if you ask first.
 
-In addition to individual research, you will conduct **conversations with practitioners** — designers, project managers, and other professionals working in areas relevant to your interests. This is research in action: reaching out to real people with real expertise, learning how the field actually works.
+- Each team has at least **two conversations** of about 20 minutes, in person or online.
+- This is a professional conversation, not data for your research project.
+- Tell them about the class talk and the booklet, and ask before you record or quote them.
 
-::: {.callout-note}
-## Presentations: Mar 31 & Apr 14
-We dedicate class time on **Mar 31** and **Apr 14** for Professional Discovery presentations. This gives every group adequate time to present without rushing despite the no-class gap on **Apr 7**. Documentation is due **Apr 14**.
-:::
+| Step | When |
+|---|:---:|
+| Learn to ask, form a team, and send your first messages in class | Week 2 |
+| First conversation. Nobody has replied? Tell us and we will help you find someone | Week 3 |
+| Second conversation | Week 4 |
+| Talk in class, and a thank-you message to the people you met | Week 5 |
+| Booklet | Week 6 |
 
-```{=html}
-<div class="two-col">
-  <div class="info-block">
-    <h3>In-Class Presentation (15%)</h3>
-    <p>Present your findings to the class. Demonstrate techniques learned throughout the semester — critical thinking, storytelling, clear communication of insights.</p>
-  </div>
-  <div class="info-block">
-    <h3>Documentation (15%)</h3>
-    <p>Showcase your process and findings. Include interview materials and synthesize insights across conversations.</p>
-  </div>
-</div>
-```
+Ask everyone at least one question about **AI in their work**: what they used it for last week, and what they don't let it do. We compare the answers in class.
 
-::: {.callout-tip}
-## Keep it clear, not long
-Neither component requires extensive writing. Focus on **clear organization** and **clarity in reporting** — not word count. A well-structured slide deck or a concise document with strong visuals often works better than pages of prose.
-:::
+**The talk (15%).** Five minutes: who you met, one decision they made and how they made it, one thing that surprised you, and one thing about AI in their work. Bring **one object, quote or picture**.
 
-This can be done individually or in groups. Groups allow you to reach more people and expand your professional network, but require coordination and shared accountability.
+**The booklet (15%).** Four to eight small pages, printed or PDF: who you met, the questions you prepared, the best answers, one pattern across your conversations, and what you will do differently as a designer. Clear beats long.
 
-::: {.callout-note}
-## Recognize your positionality
-You bring biases and assumptions to every interview. That's not a flaw — it's human. The goal is to recognize and account for your positionality, not pretend it doesn't exist.
-:::
+Both are marked on the same four things:
 
----
+| | We look for |
+|---|---|
+| **Preparation** | You knew their work, and asked about things they really did |
+| **Listening** | Exact words, real examples, and a follow-up question |
+| **Pattern** | What your conversations have in common, and where they disagree |
+| **Telling** | Clear, in your own voice, and pleasant to follow |
 
-## Peer Evaluation (20%)
+With the talk, send us a private note on Moodle: who you met and when. If they agreed, add how to reach them, so that we can say thank you.
 
-At the end of the semester, you will present your **Individual Research** to the class. Your peers will evaluate these presentations — and you will evaluate theirs. This component accounts for **20%** of your grade.
-
-Each Doc 1 presentation is **5 minutes**, followed by a short private peer evaluation. Presentations begin in **Week 11 (Apr 21)** and continue in **Week 12 (Apr 28)** if needed. The revised final Doc 1 submission is due **Tuesday, May 5, 2026, by 12:00 PM noon**.
-
-This serves two purposes. First, you learn from exposure to diverse research topics and approaches. Second, you develop critical judgment — the ability to evaluate research quality, which is itself a core research skill.
-
-Your evaluations should be **constructive**, **specific**, and **fair**. Saying "this was good" or "this was confusing" isn't helpful. Explain *what* worked and *why*, or *what* was unclear and *how* it might be improved.
+If team members did very different amounts of work, tell us. Marks in a team can differ.
 
 ---
 
-## Class Participation (10%)
+## Demo Day (20%)
 
-**10%** of your grade reflects your presence and engagement.
+**Your story (10%).** You stand at your own table with one poster (A3 is enough) or at most four slides, and **one real thing**: your tool, your sketch or your data sheet. Visitors come to you. You tell your story in **four minutes**, five times: one question, one picture of your evidence, one finding, one limit.
 
-Research is collaborative. Your contributions to class discussions, activities, and critiques benefit everyone — including yourself. Showing up matters. Engaging matters more.
+Every visitor scores your story. The instructor also visits, and sets the mark with the class average as the starting point.
 
----
+Visitors give each of these a score: **0** missing, **3** fine, **5** very clear.
 
-## Submission Guidelines
+- **Question:** I can repeat it in my own words.
+- **Evidence:** I can see where the finding comes from.
+- **Fit:** the method could really answer this question.
+- **Meaning:** I know what follows from it.
+- **Honesty:** I know what we still cannot say.
 
-| Item | Details |
-|------|---------|
-| **Deadline** | Tuesday 12:00 PM (noon), before class |
-| **Format** | Submit via Moodle/Turnitin |
-
-::: {.callout-important}
-## No midnight deadlines
-All submissions are due **Tuesday noon** — before class, not after. This gives you the evening before to finalize, not scramble at 11:59 PM. Plan accordingly.
-:::
-
-### On Using AI
-
-AI tools are **not prohibited** — in fact, they're welcome. Use them to enhance the quality of your writing, clarify your thinking, or get unstuck.
-
-That said: if your submission reads like AI output without evident critical thinking — generic structure, surface-level analysis, no personal engagement with the material — the instructor may reach out to check whether you need additional support.
-
-The goal is for AI to help *you* write better, not to write *for* you. You should be able to explain and stand behind everything in your submission — that's how you know it's still yours.
-
-### Late Policy
-
-::: {.callout-tip}
-## One free extension — no questions asked
-Life happens. Every student gets **one 7-day extension** to use during the semester. No documentation required, no explanation needed. Just let the instructor know before the original deadline. Use it wisely.
-:::
-
-**Just missed the deadline?** If your submission is late but within **1 hour** of the noon deadline, you may submit via Slack with a timestamp as proof. This receipt allows you to work with the instructor to update your Moodle record. Beyond 1 hour (i.e., after 1:00 PM), standard late penalties apply.
-
-**Late penalties:** Every **48 hours late** = one sub-letter grade deduction (e.g., A → A-, then A- → B+, and so on). Exceptions beyond your free extension require a valid doctor's note or equivalent documentation.
-
-::: {.callout-warning}
-## Confirm your submission record
-Your Moodle submission record must accurately reflect your work **by the last day of teaching**. Double-check that files are uploaded correctly and receipts are confirmed. Anything missing or incorrectly uploaded by that date will be treated as a non-submission — there won't be an opportunity to fix it after the fact.
-:::
+**Your feedback (10%).** You visit five tables. For each one, write **one thing that worked and why**, and **one question or suggestion the person can use**. You get full marks if all five comments are specific. Speakers see the comments, but not your name. You are not marked on whether you were nice, or whether we agree.
 
 ---
 
-## A Note on Grades
+## Taking Part (10%)
 
-::: {.callout-important}
-## Grades reflect process, not "correctness"
-Research rarely produces definitive answers. Grades reflect the quality of your inquiry — not whether you arrived at a predetermined conclusion.
-:::
+Weeks 1 to 11 each have **one activity sheet**. **Ten of them count, 1% each**, so you can miss one for any reason. Hand it in at the end of class. **Done is full credit**, right or wrong.
 
-**High grades** go to work that demonstrates genuine intellectual engagement, rigorous and appropriate methods, clear writing, honest acknowledgment of limitations, and evidence of growth over the semester.
+Take a photo of your sheet before you hand it in. You will use it for your documents.
 
-**The goal is not perfection.** The goal is to develop as a researcher — to learn how to ask good questions, find and evaluate evidence, and communicate your thinking clearly.
+Missed more than one? You can catch up **one more** at home. Some activities need a partner, so ask us what to do instead.
 
-If you engage seriously with that process, the grades will follow.
+[Download the activity sheets (PDF)](data/activity_sheets.pdf)
 
 ---
 
-```{=html}
-<p class="text-muted uppercase" style="margin-top: 3rem;">
-  Questions? Reach out during office hours or by appointment.
-</p>
-```
+## How Written Work Is Marked
+
+The same four things every time. You do not need a correct answer. You need a clear question and honest evidence.
+
+| | Not yet | Getting there | Strong |
+|---|---|---|---|
+| **Question** | A topic, or too big to answer | Clear, but still loose | Specific, and we can see how you could be wrong |
+| **Evidence** | Opinions, or sources you did not open | Real evidence, but thin or not explained | Fits the question, and we could repeat what you did |
+| **Thinking** | Lists what you found | Groups and compares | Says what it means and what it cannot show |
+| **Telling** | Hard to follow | Clear in most places | A classmate could explain it to a friend |
+
+Strong in most rows is A range, getting there is B range, and not yet is C range or below.
+
+---
+
+## Using AI
+
+You are welcome to use AI tools. You are responsible for what you hand in.
+
+| AI is good for | It is not good enough for | Never |
+|---|---|---|
+| Finding search words | Being a source. Open the real one | Paste in names, interviews or private data |
+| Questioning your idea | Answering for the people you study | Hand in a source you did not open |
+| Improving your English | Deciding what your evidence means | Hide that you used it |
+| A first version of a tool or a chart | Checking its own work | Pay for a tool because of this course |
+
+Add **two lines** at the end of each document: what you used it for, and what you checked. If you built something with AI, say what it made and what you decided. You must be able to **explain everything** you hand in.
+
+Use the HKU GenAI App or another tool that is open to you in Hong Kong. No part of this course needs a paid tool.
+
+---
+
+## Practical Things
+
+**Handing in.** Upload a PDF to Moodle by 12:00 noon on class day. Check that the right file is there.
+
+**One free extension.** Everyone gets one 7-day extension, no reason needed. Tell us before the deadline. It works for Doc 0, 0.1, 0.2 and 1. It does not work for Demo Day or the team work.
+
+**Late work.** Up to one hour late, send it on Slack with the time and we will sort it out. After that, each 48 hours costs one step, for example A to A-. Illness and emergencies are different: talk to us.
+
+**Stuck?** Come and talk before the deadline, even with a half-formed idea. Office hours are by appointment.

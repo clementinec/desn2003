@@ -11,88 +11,152 @@ format:
       margin-width: 0px
 ---
 
-![](data/DallEWireframe.webp)
+![](assets/cases/w1-toulouse-path.jpg){fig-alt="A paved campus path with a second path worn into the grass beside it."}
 
-A foundational course in research methodology for design practice. We explore how rigorous inquiry informs innovation—from framing questions to gathering evidence and communicating findings.
+Nobody drew the path on the right. People made it by walking. In this course you learn to notice things like this, find out what is really going on, and decide what to design because of it.
 
 ::: {.callout-note icon=false}
-## The Course's Core Question
-Can you distinguish **incremental improvement** from **genuine innovation**? Research methodology gives you the tools to tell the difference — and to pursue whichever path you choose deliberately.
+## One question, all semester
+**How do you know?** You will ask it about famous design stories, about your classmates' ideas, and about your own project.
 :::
 
-**Two Tracks, One Methodology:**
+You do not need any research or coding experience. Every class has something to do: walks, games, tests and debates. Bring a pen.
 
-| **Frontier Research (Technologist)** | **Applied Research (Builder-Maker)** |
-|:--|:--|
-| For students who want to push the frontier: research questions at the edge of design, science, or engineering, written in peer-review style with rigorous methods and clear contributions. | For students who want to turn research into something buildable: evidence → insight → recommendation → validation plan. Same rigor, different audience. |
+The semester has three parts:
 
-Choose based on your interests. Same methodology. Same skills. Different framing. See the [Assessment Guide](assessment.qmd) for how each document applies to your track.
+1. **Weeks 1 to 6: meet people.** Talk to working designers, find a topic and ask a good question.
+2. **Weeks 7 to 10: find out and build.** Test things, collect evidence, and make one small tool with AI.
+3. **Weeks 11 and 12: show it.** Decide what your evidence means, and tell your story.
 
-## Lectures & Materials
+## Week By Week
 
-- [Week 1: Introduction](desn2003_W1.qmd)
-- [Week 2: Research Frameworks](desn2003_W2.qmd)
-- [Week 3: Landscape Intelligence](desn2003_W3.qmd)
-- [Week 4: Research Questions](desn2003_W4.qmd)
-- [Week 5: Methods I](desn2003_W5.qmd)
-- [Week 6: Methods II](desn2003_W6.qmd)
-- [Week 7: Data Collection & Analysis](desn2003_W6_P.qmd)
-  - [Part 1: Collection Methods](desn2003_W6_P.qmd)
-  - [Part 2: KYC & Analysis](desn2003_W7.qmd)
-- [Week 8: Research Paradigms & Methods](desn2003_W8.qmd)
-- [Week 9: Writing & Synthesis](desn2003_W9.qmd)
-- [Week 10: Data Visualization](desn2003_W10.qmd)
-- [Week 11: Doc 1 Presentations & Peer Evaluation](desn2003_W11.qmd)
-- [Week 12: Presentations Continue](W12.qmd)
+```{=html}
+<div class="weeks">
+  <a class="week" href="desn2003_W1.html">
+    <img src="assets/thumbs/week-01.jpg" alt="" loading="lazy">
+    <span class="wk">Week 1</span>
+    <span class="wt">What Is Research Now?</span>
+    <span class="wd">Study a streamer who builds games by talking to AI. What did he forget to ask?</span>
+  </a>
+  <a class="week" href="desn2003_W2.html">
+    <img src="assets/thumbs/week-02.jpg" alt="" loading="lazy">
+    <span class="wk">Week 2</span>
+    <span class="wt">Talk To A Designer</span>
+    <span class="wd">Survive the worst interview ever. Write to a real designer, and press send.</span>
+  </a>
+  <a class="week" href="desn2003_W3.html">
+    <img src="assets/thumbs/week-03.jpg" alt="" loading="lazy">
+    <span class="wk">Week 3</span>
+    <span class="wt">Go And Look</span>
+    <span class="wd">Take a photo walk. Bid in a question auction. Find your topic.</span>
+  </a>
+  <a class="week" href="desn2003_W4.html">
+    <img src="assets/thumbs/week-04.jpg" alt="" loading="lazy">
+    <span class="wk">Week 4</span>
+    <span class="wt">What Is Already Known?</span>
+    <span class="wd">Hunt for the oldest version. Ask AI for five studies. How many are real?</span>
+  </a>
+  <a class="week" href="desn2003_W5.html">
+    <img src="assets/thumbs/week-05.jpg" alt="" loading="lazy">
+    <span class="wk">Week 5</span>
+    <span class="wt">Meet The Designers</span>
+    <span class="wd">Tell us who you met, how they decide, and what they let AI do.</span>
+    <span class="wx">Due: Professional Discovery talk</span>
+  </a>
+  <a class="week" href="desn2003_W6.html">
+    <img src="assets/thumbs/week-06.jpg" alt="" loading="lazy">
+    <span class="wk">Week 6</span>
+    <span class="wt">Choose A Method, Do No Harm</span>
+    <span class="wd">Be the ethics committee. Take your question to the clinic.</span>
+    <span class="wx">Due: Professional Discovery booklet</span>
+  </a>
+  <a class="week" href="desn2003_W7.html">
+    <img src="assets/thumbs/week-07.jpg" alt="" loading="lazy">
+    <span class="wk">Week 7</span>
+    <span class="wt">Ask, Watch, Test</span>
+    <span class="wd">Repair a terrible survey. Run the paper plane lab.</span>
+    <span class="wx">Due: Doc 0</span>
+  </a>
+  <a class="week" href="desn2003_W8.html">
+    <img src="assets/thumbs/week-08.jpg" alt="" loading="lazy">
+    <span class="wk">Week 8</span>
+    <span class="wt">Make Sense Of It</span>
+    <span class="wd">Find out if your result is luck. Sort one-star reviews, then let AI try.</span>
+  </a>
+  <a class="week" href="desn2003_W9.html">
+    <img src="assets/thumbs/week-09.jpg" alt="" loading="lazy" style="object-position: 50% 12%">
+    <span class="wk">Week 9</span>
+    <span class="wt">What Can One Person Build?</span>
+    <span class="wd">Build one small thing with AI. Then watch a stranger break it.</span>
+    <span class="wx">Due: Doc 0.1</span>
+  </a>
+  <a class="week" href="desn2003_W10.html">
+    <img src="assets/thumbs/week-10.jpg" alt="" loading="lazy">
+    <span class="wk">Week 10</span>
+    <span class="wt">Teach Us One Thing</span>
+    <span class="wd">What stands between your tool and a hundred strangers? Your team explains.</span>
+  </a>
+  <a class="week" href="desn2003_W11.html">
+    <img src="assets/thumbs/week-11.jpg" alt="" loading="lazy">
+    <span class="wk">Week 11</span>
+    <span class="wt">Show It, And Decide</span>
+    <span class="wd">Draw one finding three ways. Argue about an escalator.</span>
+    <span class="wx">Due: Doc 0.2</span>
+  </a>
+  <a class="week" href="desn2003_W12.html">
+    <img src="assets/thumbs/week-12.jpg" alt="" loading="lazy">
+    <span class="wk">Week 12</span>
+    <span class="wt">Demo Day</span>
+    <span class="wd">Your table, your story, five visitors. And the question from Week 1 again.</span>
+    <span class="wx">Due: Your story. One week later: Doc 1</span>
+  </a>
+</div>
+```
 
----
+## What You Make
 
-## Resources
+| | Weight | |
+|:--|:--:|:--|
+| **Professional Discovery** | 30% | Weeks 2 to 6. In a team, talk to working designers and find out how they decide |
+| **Your research project** | 40% | One topic that puzzles you, in four short documents |
+| **Demo Day** | 20% | Your project at your own table, and useful comments for classmates |
+| **Taking part** | 10% | One activity sheet a week. Done is full credit |
 
-### Grab-and-Go Artifacts
+Everything is explained in the [Assessment Guide](assessment.qmd). The [Writing Samples](writingsample.qmd) show what each document can look like.
 
-Printable PDF toolkits — each includes a blank template on page 1 and a worked example on page 2.
+## Handouts And Tools
 
-| Week | Toolkit | Description |
-|:-----|:--------|:------------|
-| 3 | [Landscape Intelligence Canvas](data/landscape_canvas.pdf) | Competitive + academic research synthesis |
-| 4 | [Research Question Builder](data/research_question_builder.pdf) | FINER criteria, scope check, question types |
-| 5 | [Interview Protocol Template](data/interview_protocol_template.pdf) | Opening script, probes, anti-patterns |
-| 6 | [Survey Design Checklist](data/survey_design_checklist.pdf) | Bias checks, Likert scales, sample size guide |
-| 9 | [Synthesis Canvas](data/synthesis_canvas.pdf) | Qual→themes, quant patterns, triangulation |
-| 9 | [Research to Decision Canvas](data/research_to_decision_canvas.pdf) | For Applied Research: evidence → recommendation |
+- [Activity sheets, Weeks 1 to 11 (PDF)](data/activity_sheets.pdf)
+- [HKU ethics guidelines (PDF)](data/guidelines.pdf) and [application form (DOCX)](data/ethical-approval-application-form.docx), for Week 6
+- [Data visualization notebook](DataVisualization_Notebook.ipynb), also on [Google Colab](https://colab.research.google.com/github/clementinec/desn2003/blob/main/DataVisualization_Notebook.ipynb), for Week 11
+- [Example tap counter](handouts/tap_counter.html), a small tool made with AI, for Week 9
 
-### Course Materials
+**Extra templates, if you want more structure.** Each has a blank page and a filled-in example.
 
-- [Assessment Guide](assessment.qmd) — Grading breakdown, document progression, submission guidelines
-- [Writing Samples](writingsample.qmd) — Examples of strong student work
-- [Week 9 Workshop Sheet](data/week9_workshop_sheet.pdf) — Method roast verdict + peer review lite prompts
-- [Worksheet: Qualitative Methods](data/worksheet.pdf) — Quick-reference interview guide
-- [Example Writeup](write.qmd) — Sample research writeup
-- [Peer Review Guide](data/TMP.pdf) — Evaluation criteria for peer feedback
-
-### Ethics & Approval
-
-- [Week 7: KYC, Ethics Approval & Analysis](desn2003_W7.qmd) — Slide deck with the ethics walk-through
-- [HREC Operational Guidelines (PDF)](data/guidelines.pdf) — Official HKU guidance referenced in Week 7
-- [Ethical Approval Application Form (DOCX)](data/ethical-approval-application-form.docx) — HKU TPg and UG application form used in the walk-through
-
-**Week 10 Data Files:**
-
-- [Data Visualization Notebook](DataVisualization_Notebook.ipynb) | [Google Colab](https://colab.research.google.com/github/clementinec/desn2003/blob/main/DataVisualization_Notebook.ipynb)
-- [Survey Data](data/survey_data.csv) | [Transcripts](data/transcripts.json) | [Tabular Data](data/example_data.csv)
+| Useful from | Template | For |
+|:--|:--|:--|
+| Week 2 | [Interview Guide](data/interview_protocol_template.pdf) | Planning a conversation |
+| Week 4 | [Landscape Canvas](data/landscape_canvas.pdf) | Mapping what already exists |
+| Week 6 | [Research Question Builder](data/research_question_builder.pdf) | Checking your question |
+| Week 7 | [Survey Checklist](data/survey_design_checklist.pdf) | Checking a survey |
+| Week 8 | [Synthesis Canvas](data/synthesis_canvas.pdf) | Bringing numbers and words together |
+| Week 11 | [Research to Decision Canvas](data/research_to_decision_canvas.pdf) | Getting from evidence to a decision |
 
 ## Course Info
 
 ::: {.grid}
 ::: {.g-col-6}
-**Schedule**
-Tuesday, 1:00–2:50 PM
+**When**
+Class day and time for 2027 to be confirmed
 :::
 ::: {.g-col-6}
-**Location**
-KKLG101
+**Where**
+Room to be confirmed
 :::
 :::
 
 Office hours by appointment.
+
+::: {.credits}
+Pictures, by week: 1: [FiP](https://commons.wikimedia.org/wiki/File:Ligne_de_d%C3%A9sir_%C3%A0_Toulouse_%28universit%C3%A9_Jean-Jaur%C3%A8s%29_%28paysage%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); 2: [Apzhe2chow](https://commons.wikimedia.org/wiki/File:HK_Ap_Lei_Chau_Wind_Tower_Park_%E9%B4%A8%E8%84%B7%E6%B4%B2%E9%A2%A8%E4%B9%8B%E8%B0%B7%E5%85%AC%E5%9C%92_outdoor_bench_chair_April-2012.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); 3: [Mk2010](https://commons.wikimedia.org/wiki/File:Table_sharing_etiquette_sign_in_a_Cha_chaan_teng_%28Hong_Kong%29.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); 4: [adactio](https://commons.wikimedia.org/wiki/File:Sinclair_C5.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); 5: [New editing editor](https://commons.wikimedia.org/wiki/File:Wall_of_sticky_note_are_seen_in_cafe.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); 6: [Andreas Bohnenstengel](https://commons.wikimedia.org/wiki/File:Usability_Lab_02.jpg), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en); 7: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:Papierflieger_--_2021_--_7215.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); 8: [Russell Elbert](https://commons.wikimedia.org/wiki/File:Postitmosiac.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); 9: [Adam Cuerden](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg), public domain; 10: [Ed Uthman](https://commons.wikimedia.org/wiki/File:Apple_I_Computer.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); 11: [Mx. Granger](https://commons.wikimedia.org/wiki/File:Inside_the_Central-Mid-Levels_escalators.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); 12: [Jonathan Lin](https://www.flickr.com/photos/46635911@N00/297398113), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Cropped.
+:::

@@ -1,664 +1,358 @@
 ---
-title: "Know Your Client (KYC), Ethics Approval & Thematic Analysis"
-subtitle: "DESN2003: Research for Innovation, Week Seven"
-author: Hongshan Guo
+title: "Ask, Watch, Test"
+subtitle: "DESN2003 Research for Innovation, Week 7"
+author: "Dr. Hongshan Guo"
 format:
   revealjs:
+    theme: [default, desn.scss]
     slide-level: 2
-    center: true
     slide-number: true
-    theme: simple
-    width: 1600
-    height: 1200
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
     preview-links: auto
-    embed-resources: true
-    incremental: true
 ---
 
-# Where We Are {background-color="#4ECDC4"}
+## 2.38 Million Answers, Wrong Winner {.photo background-image="assets/cases/d-1936.jpg" background-size="contain" background-position="50% 50%" background-color="#ffffff" aria-label="Map of the United States. Forty-six states voted for Roosevelt and two for Landon."}
 
-## The Toolkit Is Complete — Now You Use It
-
-::: {.columns}
-::: {.column width="33%"}
-**Weeks 1–4**
-
-Found the problem, mapped the landscape, sharpened your question
-
-*You know **what** to investigate*
+::: {.place}
+US presidential election, 1936
 :::
 
-::: {.column width="33%"}
-**Weeks 5–6**
+A magazine mailed ten million ballots and got 2.38 million back. It said Landon would win. He won **two states**.
 
-Learned qualitative, quantitative, and mixed methods
-
-*You know **how** to investigate*
+::: {.look}
+With so many answers, how could it be wrong?
 :::
 
-::: {.column width="33%"}
-**Week 7 (Today)**
-
-Talk to real people — and learn what must be in place before you collect data
-
-*You learn **what it's actually like** and **what's required***
-:::
-:::
-
-. . .
-
-::: {.callout-important icon=false}
-## Today's Shift
-We've been building research skills in the classroom. Today we take them outside — into real conversations with practitioners. But first: if your project involves talking to people as research participants, there are things you **must** have in place before you start.
-:::
-
----
-
-## Where You Should Be Right Now
-
-::: {.callout-note icon=false}
-## Week 7 Checkpoint
-
-**You should have:**
-
-1. A refined research question (evolved since W4 — that's normal)
-2. Doc 0.1 submitted (feedback coming)
-3. A sense of your methodology: qualitative, quantitative, or mixed
-
-**Coming up fast:**
-
-- Professional Discovery presentations: **Mar 31 and Apr 14** (group, in-class)
-- Doc 0.2 (Methodology): **Apr 14**
-- Doc 1 (Research Paper): **Apr 21** — this is the big one (contains upgraded versions of Doc 0, 0.1, and 0.2)
-
-**If you're behind on any of these:** office hours this week. Don't wait.
-:::
-
----
-
-## Doc 0.1 Feedback: Quick Patterns
-
-**What worked well:**
-
-- Clear articulation of research focus
-- Adequate number of sources
-
-**Common areas for improvement:**
-
-::: {.nonincremental}
-- **Synthesis still reads as summary** — remember: theme first, sources as evidence (not paper-by-paper)
-- **Formatting off** — check discipline conventions
-- **Theoretical framework underdeveloped** — connect your work to existing theory
-- **Conclusions included** — lit reviews don't conclude; they set up *your* contribution
-:::
-
-This is v0.2 — you'll upgrade all of this for Doc 1.
-
-::: {.notes}
-Update with cohort-specific stats each semester if desired.
-:::
-
----
-
-## Quick Reminder: Doc 1 Is the Release Candidate
-
-::: {.nonincremental}
-- Research paper format (~80% of a full paper)
-- Contains: Abstract, Literature Review, Methodology, Hypothesis/Anticipated Conclusions, References
-- **This is where your upgraded Doc 0 + 0.1 + 0.2 come together** — same components, better execution
-- How is this different from a research proposal? (We'll discuss)
-:::
-
----
-
-## Learning Objectives
-
-By the end of this session, you will be able to:
-
-1. **Prepare** for informational interviews through professional research
-2. **Identify** whether your project requires ethics approval and what documents you must prepare
-3. **Walk through** the HKU ethics application form and connect it to your methodology
-4. **Apply** thematic analysis to qualitative data (raw quotes → codes → themes)
-
-# Informational Interview/Coffee Chat {background-color="#A8DADC"}
-
-## Informational Interview/Coffee Chat
-  - What they are:
-    - Professional/Casual Networking tools
-      - Potential mentors, collaborators, future job opportunities
-    - Sitting down with people who have started a career
-    - _Gather insights and build professional relationships_
-  - Learning Opportunity
-    - Someone's firsthand experience
-    - challenges & successes
-    - career paths
-    - realistic picture of what to expect in a particular **field or role** (Not an ask, but preferably something that we can look at)
-
-## Setting Expectation
-  - Neither should bear agenda to secure job offer
-  - Learn and build connections
-  - Experience informational interview as a long-term investment
-  - Start building/expanding professional network
-  - The group project is a teaser of what you will likely experience going further into your career (regardless of discipline)
-
-## Quick Q&A on Information interviews
-  - Do you think you have a better idea of what these are by now?
-  - Any questions that you may have before we dive deeper into how to design/prepare for one?
-
-## Identify Persons of Interest
-
-  - Who to reach out to?
-    - Industry Leaders and Role Models
-    - Alumni Network
-    - Professional Associations
-  - Utilizing LinkedIn:
-    - Advanced Search Features
-      - Filter professionals by industry, company, role and even location
-    - LinkedIn Groups: Join groups of related interests.
-  - How to narrow scope of search?
-    - Finding Common Grounds
-      - Shared Interests
-      - Recent Publications or Talks
-    - Leverage Existing Connections: Academic/Industry
-  - Demo
-
-## Crafting Effective Cold Messages
-
-### Key Components:
-
-  1. Subject Line: Clear and engaging subject line that conveys the purpose of the message.
-  2. Personalized Greetings: Use the recipient's name and personalized remark/compliment on recent accomplishments;
-  3. Introduction and Purpose: brief but effective.
-  4. Purpose Statement: seek advice, insights, experiences related to field of interest;
-  5. Make Connection: highlight commonalities shared with recipient
-  6. Express Genuine Interest
-  7. Specific Request: Call to Action with Flexibility
-  8. Politeness and Conciseness
-  9. Closing and Signature
-
-### Let's check out some examples. Give a probability that you will respond to a message that you receive on LinkedIn. (3 Examples)
-
-
-## Reaching Out
-
-::: {.columns}
-::: {.column width="50%"}
-#### Choosing the Right Platform
-  - **Platform Etiquette**: Norms and best practices differ across LinkedIn, email, professional forums
-  - **Professional Channels**: make sure your profiles are up-to-date and professional
-  - **Timing**: avoid weekends, late nights, and major holidays
-  - **Follow-up**: wait 1-2 weeks, then a polite follow-up if no response
-:::
-
-::: {.column width="50%"}
-#### Managing Volume & Responses
-  - **Track** who you've contacted and when (simple spreadsheet)
-  - **Quality over quantity** — no mass messaging
-  - **Positive reply?** Respond promptly, express gratitude, propose times
-  - **No reply?** Not personal. Consider adjusting your message or trying a different channel
-  - **Rejection?** Part of the process. Learn and move on
-:::
-:::
-
-
-## Know Your Client (KYC)
-
-Do your homework so that you do not make mistakes.
-
-::: {.columns}
-::: {.column width="50%"}
-#### Research Basics
-  - Background Check: LinkedIn profile, professional bios, recent publications, news
-  - Understanding their work: role, projects, contributions, context and significance
-
-#### Contextual Understanding
-  - Know the Industry: major trends, challenges and opportunities
-  - Company Culture: culture and values for talking points
-:::
-
-::: {.column width="50%"}
-#### Preparing Questions
-  - **Informed and Open-Ended**: reflecting your research and curiosity
-  - **Personalized Inquiry**: avoid overly general or easily Google-able questions
-  - **Object-Oriented**: what do you want to achieve?
-    - first-hand critique on the discipline
-    - day-to-day reality of the role/industry
-  - **Set an agenda**: what happens if you don't have one?
-:::
-:::
-
-
-## Activity: Research a Professional (10 min)
-  - Do background research on a potential interviewee you might be interested in reaching out to
-  - you should cover at least the following:
-    - their professional role
-    - list out companies they worked for
-    - their career highlight/work most proud of
-    - identify interviews/podcasts/presentation where they gave public opinion and based on those
-    - come up with **two questions that you think is relevant to ask**
-
-::: {.callout-tip icon=false}
-## Your Toolkits (from earlier weeks — use them now)
-
-- **[Interview Protocol Template (PDF)](data/interview_protocol_template.pdf)** — Structure your Professional Discovery conversations the same way you'd structure a research interview. Opening, warm-up, core questions, closing.
-- **[Worksheet: Qualitative Methods (PDF)](data/worksheet.pdf)** — Quick-reference for interview best practices.
-
-These are the same tools from Week 5. The difference: now you're using them on real professionals, not classmates.
-:::
-
-## Meet Your Client
-
-::: {.columns}
-::: {.column width="50%"}
-#### During the Conversation
-  - **Active Engagement**: active listening, body language, follow-up questions
-  - **Note-taking**: brief notes with permission — shows engagement and respect
-  - **Time Management**: stick to agreed time; don't overextend
-  - **Confidentiality**: respect any sensitive information shared
-:::
-
-::: {.column width="50%"}
-#### After the Conversation
-  - **Review and Reflect**: review notes soon after; identify key learnings and follow-ups
-  - **Feedback Loop**: what went well? What could improve for next time?
-  - **Thank You**: always send a follow-up thank you note
-:::
-:::
-
-## Mock Interview (If we have time ~ 15min)
-
-  - one-on-one practice: professional vs. student interviewer
-  - work together and determine who the professional will shadow (a real person)
-  - KYC on industry/persona individually
-  - student interviewer to come up with 3 questions as structured interview and one follow-up during the conversation
-  - student/professional to swap (if we have time)
-
-
-# Before You Collect Data: Ethics Approval {background-color="#FF6B6B"}
-
-## The Rule
-
-::: {.nonincremental}
-The informational interviews we just practiced? Those are **networking** — casual, professional conversations.
-
-But when you start collecting data **for your research project** — interviewing users, running surveys, observing people, conducting user tests — **different rules apply.**
-:::
-
-. . .
-
-::: {.callout-warning icon=false}
-## HKU Policy
-<span style="color: red; font-size: 1.1em">**No data can be collected or analysed before ethics approval is obtained from the relevant committee.**</span>
-
-This is not a suggestion. Failure to comply can result in <span style="color: red">**rejection of your work**</span>, required recollection of data, and <span style="color: red">**disciplinary action**</span>.
-:::
-
-## Why This Matters Right Now
-
-::: {.nonincremental}
-**Your timeline:**
-
-| Milestone | When | Implication |
-|:---|:---|:---|
-| Doc 0.2 (Methodology) | **Apr 14** | Must describe your data collection plan in detail |
-| Ethics approval processing | <span style="color: red">**~3 weeks**</span> | If you need approval, start the application **now** |
-| Data collection | <span style="color: red">**After approval only**</span> | Cannot begin until you have the green light |
-:::
-
-If your research involves human participants, you are already behind if you haven't started thinking about this.
-
----
-
-## The Ethics Form = Your Methodology Draft
-
-::: {.nonincremental}
-The ethics application form asks you the **exact same questions** as Doc 0.2:
-
-| Ethics Form Asks | Doc 0.2 Asks |
-|:---|:---|
-| How will participants be recruited? | Sampling strategy |
-| What data will you collect and how? | Data collection method |
-| What are the risks to participants? | Risk assessment |
-| How will you obtain consent? | Consent procedure |
-| How will data be stored and destroyed? | Data management plan |
-:::
-
-. . .
-
-<span style="color: red">**This is not extra work. This IS the work.**</span> Figure it out now, not the night before you test.
-
-## Does YOUR Project Need Ethics Approval?
-
-**Quick decision tree:**
-
-::: {.nonincremental}
-1. Does your research involve **collecting new data from people**?
-   - Interviews, surveys, user tests, observations of identifiable individuals
-   - <span style="color: red">**Yes → You need ethics approval. Full stop.**</span>
-
-2. Does your research use **pre-existing personal data**?
-   - Student records, health data, identifiable social media posts
-   - <span style="color: red">**Yes → You still need ethics approval**</span>
-
-3. Is it **only** an anonymous internal teaching survey (not for research/publication)?
-   - **Yes** → Exempt. <span style="color: red">Everything else → **not exempt.**</span>
-:::
-
-. . .
-
-::: {.callout-note icon=false}
-**For this course:** If you are unsure, **assume you need it.** I am responsible for endorsing your application as your supervisor. Come talk to me.
-:::
-
-## The HKU Pathway for Undergraduate Students
-
-::: {.nonincremental}
-```
-┌──────────────────┐
-│   YOU (Student)   │  ← Fill out the application form
-│                   │  ← Prepare: consent form, info sheet,
-│                   │    interview script / questionnaire
-└────────┬─────────┘
-         ▼
-┌──────────────────┐
-│ Your Supervisor   │  ← Reviews & endorses as Principal Investigator
-│ (i.e., Me)       │
-└────────┬─────────┘
-         ▼
-┌──────────────────┐
-│ Head of Dept /    │  ← Submits to Faculty or HREC
-│ Dean of Faculty   │
-└────────┬─────────┘
-         ▼
-┌──────────────────┐
-│ Ethics Committee  │  ← Reviews (~3 weeks)
-│ (FREC or HREC)   │  ← Approved / Conditionally Approved / Not Approved
-└──────────────────┘
-```
-
-You don't submit directly to HREC. But **you** do the thinking and fill out the form.
-:::
-
-## Core Principles: What the Committee Evaluates
-
-::: {.nonincremental}
-Every ethics application is assessed against the **Belmont Report** principles:
-
-| Principle | What It Means | <span style="color: #457B9D">Ask Yourself</span> |
-|:---|:---|:---|
-| **Minimal risk** | Risk ≤ what participants face in daily life | Could your questions cause distress? |
-| **Informed consent** | Participants know what they agree to | Do they know what happens to their data? |
-| **No coercion** | Participation is truly voluntary | Any grade or payment pressure? |
-| **Protect vulnerable groups** | Extra care for minors, elderly, at-risk | <span style="color: red">Anyone under 18? → Parental consent</span> |
-| **Confidentiality** | Data protected, eventually destroyed | How will you anonymize and store? |
-| **Proportionate benefit** | Research value justifies the intrusion | Why THIS data from THESE people? |
+::: {.credit}
+Image: [AndyHogan14](https://commons.wikimedia.org/wiki/File:ElectoralCollege1936.svg), public domain. Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/The_Literary_Digest).
 :::
 
 ::: {.notes}
-Reference: HKU HREC Operational Guidelines, Section V (Item 13). Full document linked on next slide.
+Bring: activity sheet 7, one sheet of A4 and one paper clip for each team, tape measures, masking tape.
+
+Plan for 108 minutes. Asking: 37. Break: 10. Testing cases: 10. Plane lab and debrief: 40. Counting: 7. Homework: 4.
+
+3 min. The red states are the two that Landon won, Maine and Vermont. Do not give the answer yet.
 :::
 
-## Walk-Through: The Application Form
+## Who Did Not Answer?
 
-::: {.callout-tip icon=false}
-## Download These Now
-- **[Ethical Approval Application Form (DOCX)](data/ethical-approval-application-form.docx)** — The actual HKU form for TPg and UG students.
-- **[HREC Operational Guidelines (PDF)](data/guidelines.pdf)** — Full HKU guidelines on principles, procedures, and requirements.
+::::: {.cards}
 
-Open both as we walk through this.
+:::: {}
+**Who got a ballot?**
+
+The magazine's own readers, and owners of cars and telephones. In 1936, they were richer than most.
+::::
+
+:::: {}
+**Who sent it back?**
+
+Only about one in four. Roosevelt's supporters were less likely to reply. This was probably the biggest problem.
+::::
+
+:::: {}
+**Who got it right?**
+
+George Gallup asked about 50,000 people, chosen to look like the country. He was still almost 7 points off.
+::::
+:::::
+
+::: {.key}
+Who answers matters more than how many answer.
 :::
 
-::: {.nonincremental}
-**Part B — Your Project** (in plain language, no jargon)
-
-- What is your research about? What are your objectives? What is your methodology?
-- *Think of it as your Doc 0 abstract + Doc 0.2 summary, written so a non-specialist can understand.*
+::: {.caption}
+A 2012 study looked again at [what went wrong](https://doi.org/10.1017/s014555320001035x).
 :::
-
----
-
-## Walk-Through: Part C — Data Collection
-
-This is the detailed, important part. The committee wants to know *exactly* how you will interact with participants:
-
-::: {.nonincremental}
-| Section | What They Ask |
-|:---|:---|
-| **(a) Recruitment** | How will you find participants? Inclusion/exclusion criteria? |
-| **(b–d) Logistics** | Who collects data? Where? How long per participant? |
-| **(e–j) Risks** | Physical discomfort? Psychological stress? <span style="color: red">Deception involved?</span> |
-| **(k) Vulnerable participants** | <span style="color: red">Anyone under 18? Other vulnerabilities?</span> |
-| **(l) Conflict of interest** | Are you in a position of power over participants? |
-| **Section 12 — Consent** | How will you record consent? Written? Online? Oral? |
-| **Section 13–14 — Data retention** | How long kept? How anonymized? When destroyed? |
-:::
-
-## What You MUST Prepare (Beyond the Form)
-
-::: {.nonincremental}
-The form alone is not enough. You also submit these supporting documents:
-
-| Document | What It Is |
-|:---|:---|
-| **Information Sheet** | 1-2 pages explaining the study, participant rights, data usage, your contact info |
-| **Informed Consent Form** | A form participants sign confirming voluntary participation |
-| **Interview Script / Questionnaire** | Your actual questions — committee checks these match your stated risk level |
-| **Research Proposal** | Summary of background, objectives, and design |
-:::
-
-. . .
-
-<span style="color: red">**Without these documents, your application is incomplete and will not be reviewed.**</span>
-
----
-
-## Connect the Dots
-
-::: {.callout-important icon=false}
-You cannot write a **consent form** without knowing your methodology.
-
-You cannot design an **information sheet** without knowing your recruitment plan.
-
-You cannot assess **risks** without knowing your data collection method.
-:::
-
-. . .
-
-**Ethics planning and methodology planning are the same work.** If you haven't figured out these details, you are not ready to collect data — and that's the entire point of requiring approval first.
-
-<span style="color: #457B9D">*Start now → ethics form draft → Doc 0.2 becomes easy → Doc 1 has a real methodology section.*</span>
-
-## Activity: Ethics Self-Check (5 min)
-
-::: {.nonincremental}
-Open the [application form](data/ethical-approval-application-form.docx) and think through these for **your** project:
-
-1. **Do you need ethics approval?** (Use the decision tree)
-2. **Recruitment (Part C, Q-a):** How will you find participants? Can you write 2 sentences about who qualifies?
-3. **Risks (Part C, Q10):** Could your research cause any discomfort — physical, psychological, or privacy-related?
-4. **Consent (Part C, Section 12):** How will you record informed consent?
-5. **What documents do you still need to prepare?** (Information sheet? Consent form? Interview script?)
-:::
-
-. . .
-
-If you can't answer these yet — **that's fine.** It tells you exactly what you need to figure out for Doc 0.2. Come to office hours and we'll work through it.
 
 ::: {.notes}
-Reference documents linked in these slides:
-
-- [HREC Operational Guidelines (PDF)](data/guidelines.pdf)
-- [Ethical Approval Application Form (DOCX)](data/ethical-approval-application-form.docx)
-
-Standard templates for consent forms and information sheets can be downloaded from the HREC section of the Research Services website: https://www.rss.hku.hk/integrity/ethics-compliance/hrec
+3 min. Many books blame the car and telephone owners. Later studies say the bigger problem was who stayed silent. Turn it to them: if you send a survey to your group chat, who never answers?
 :::
 
+## 200,000 Taste Tests {.photo background-image="assets/cases/d-newcoke.jpg" background-size="contain" background-position="50% 50%" background-color="#ffffff" aria-label="A red and white New Coke can from 1985."}
 
-# From Data to Insights {background-color="#4ECDC4"}
-
-## The Analysis Gap
-
-You've collected data. Now what?
-
-- **Interviews completed** → pile of transcripts
-- **Survey closed** → spreadsheet of responses
-- **Observations done** → pages of field notes
-
-**The hard part isn't collecting data. It's making sense of it.**
-
-## Thematic Analysis: The 5-Step Process
-
-The most common approach for qualitative data:
-
-| Step | What You Do | Output |
-|:-----|:------------|:-------|
-| 1. **Familiarize** | Read everything twice. Note first impressions. | Margin notes |
-| 2. **Code** | Label meaningful chunks (phrases, sentences) | Code list |
-| 3. **Search for themes** | Group related codes together | Theme candidates |
-| 4. **Review themes** | Check if themes hold up across data | Refined themes |
-| 5. **Define & name** | Write 1-sentence definition for each theme | Final themes |
-
-. . .
-
-Let's walk through this on **real data**, step by step.
-
-## Worked Example: The Raw Data
-
-**Research question:** How do HKU students experience Instagram like-checking?
-
-**The data:** 12 semi-structured interviews. Here are 4 representative excerpts:
-
-::: {.nonincremental}
-> **P3:** "I check my likes within 10 minutes of posting. I literally can't help it. It's like my thumb just goes there."
-
-> **P7:** "If I get less than 50 likes I feel like the post failed. My friends all get way more. It makes me feel like I'm not interesting enough."
-
-> **P2:** "I deleted a photo because it only got 12 likes in an hour. I reposted it at 8pm because that's when more people are online."
-
-> **P11:** "Right after I see the likes go up I feel good, like a little rush. But it wears off in 20 minutes and then I'm checking again."
+::: {.place}
+New Coke, 1985
 :::
 
-## Step 1: Familiarize — What Jumps Out?
+The company ran nearly 200,000 taste tests. Most people liked the new recipe better. Then the angry calls began. After **79 days**, the old Coke was back.
 
-Read all 4 quotes. Before coding anything, notice patterns:
-
-::: {.nonincremental}
-- Checking feels **automatic**, not deliberate ("can't help it", "thumb just goes there")
-- There's a **number threshold** that defines success/failure ("less than 50")
-- Participants **compare** themselves to friends ("friends all get way more")
-- The good feeling is **temporary** ("wears off in 20 minutes")
-- Some participants **actively manage** their posts ("deleted... reposted at 8pm")
+::: {.look}
+What did they hear, and ignore?
 :::
 
-**Anti-pattern:** Jumping straight to coding. Read first, absorb the whole picture.
-
-## Step 2: Code — Label Each Quote
-
-A <span style="color: #457B9D">**code**</span> = a short label for a meaningful chunk of data.
-
-| Quote | <span style="color: #457B9D">Codes Applied</span> |
-|:---|:---|
-| **P3:** "I check my likes within 10 minutes... can't help it... thumb just goes there" | `compulsive checking` · `loss of agency` · `automatic behavior` |
-| **P7:** "less than 50 likes... post failed... friends get way more... not interesting enough" | `like threshold` · `peer comparison` · `negative self-evaluation` |
-| **P2:** "deleted a photo... reposted at 8pm... more people are online" | `deletion behavior` · `strategic timing` · `engagement optimization` |
-| **P11:** "feel good, like a rush... wears off in 20 minutes... checking again" | `temporary validation` · `diminishing returns` · `checking cycle` |
-
-**11 codes from 4 quotes.** Across all 12 interviews: 47 codes total.
+::: {.credit}
+Image: [Can by The Coca-Cola Company](https://commons.wikimedia.org/wiki/File:New_Coke_can.jpg), public domain. Cropped. Facts: [Coca-Cola](https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever), [Wikipedia](https://en.wikipedia.org/wiki/New_Coke).
+:::
 
 ::: {.notes}
-Code types to mention: descriptive (what's happening), in-vivo (participant's own words), process (actions), emotion (feelings). P3's "thumb just goes there" is a good in-vivo code example.
+3 min. April 23 to July 11, 1985. Testers were also asked if they would buy it as Coca-Cola. About one in ten was angry at the idea. The company knew, and played it down. The average was good, and the angry few turned out to matter.
 :::
 
-## Steps 3–5: Cluster → Review → Define
+## Fix This Survey {.activity}
 
-Group related codes, check they hold up across participants, write definitions:
-
-::: {.nonincremental}
-**<span style="color: #457B9D">Theme 1: Compulsive checking loop</span>** (10/12 participants)
-: Codes: `compulsive checking` · `loss of agency` · `automatic behavior` · `checking cycle`
-: *"Like-checking as automatic habit they feel unable to control"*
-
-**<span style="color: #457B9D">Theme 2: Like thresholds as self-worth</span>** (8/12 participants)
-: Codes: `like threshold` · `negative self-evaluation` · `temporary validation` · `diminishing returns`
-: *"Mental benchmarks for 'acceptable' likes; falling short triggers negative feelings"*
-
-**<span style="color: #457B9D">Theme 3: Social comparison with peers</span>** (9/12 participants)
-: Codes: `peer comparison`
-: *"Evaluating engagement relative to friends, leading to feelings of inadequacy"*
-
-**<span style="color: #457B9D">Theme 4: Performance management</span>** (7/12 participants)
-: Codes: `deletion behavior` · `strategic timing` · `engagement optimization`
-: *"Actively curating posts (timing, deletion) to maximize engagement metrics"*
+::: {.time}
+10 minutes, in groups of four
 :::
 
-**Review check:** Each theme appears in 7+ of 12 interviews. Each is distinct. Each answers the research question.
+::::: {.side .wide}
 
-## The "So What?" Test
+:::: {}
+Find what is wrong with each question.
 
-For every finding, ask: **Why should anyone care?**
+**Write a better one.**
 
-| Theme | <span style="color: #457B9D">So What?</span> |
-|:--------|:---------|
-| **Compulsive checking loop** (10/12) | Design friction (delays, nudges) might break the automatic loop |
-| **Like thresholds as self-worth** (8/12) | Users tie identity to metrics — removing visible counts could reduce this |
-| **Social comparison with peers** (9/12) | Hiding like counts removes the comparison trigger entirely |
-| **Performance management** (7/12) | Users doing unpaid labor to optimize engagement — a <span style="color: red">design problem</span>, not a user problem |
+Then ask another group to break it.
+::::
 
-If you can't answer "so what?" — the finding isn't ready.
+:::: {}
+![](assets/figures/bad-survey.svg){fig-alt="A form. 1. Don't you agree that the classes are well organized? Yes or no. 2. How happy are you with the speed and difficulty of the course? 1 to 5. 3. Rate the course: good, okay or bad."}
 
-. . .
-
-**The whole process:** <span style="color: #457B9D">4 raw quotes → 11 codes → 4 themes → 4 actionable insights.</span>
-
-
-# Seminar Time: Doc 0.1 Peer Review {background-color="#FFE66D"}
-
-## Activities
-
-1. Vote to review one literature review that was submitted (anonymized on mentimeter).
-2. Selected literature reviewed by peers with the following criteria:
-  - **Objective**: Does the literature review sufficiently present its objective?
-  - **Landscape**: Do you think the literature review presented a clear theoretical framework of what are the relevant studies and state-of-the art research landscape?
-  - **Caveat/Importance**: Does the literature review present any clear indication that there is room for investigation of any existing caveats?
-  - **Citations**: Do you think the number of citations included is enough/adequate?
-  - **Improvements**: Anything that the author can do to strengthen the literature review?
-  - **Challenge**: <span style="color: red">_On the topics that were discussed in the literature review, can you quickly leverage google scholar to find additional ones that investigates similar things?_</span>
-
-3. We will review the remainder three of the five documents (so long as time permits) for this week.
+::::
+:::::
 
 ::: {.notes}
-Refer back to the literature review checklist criteria from the Doc 0.1 briefing if students need a refresher on what makes a strong lit review.
+Leave the slide up while they work. The next slide has the answers.
 :::
 
----
+## What Was Wrong?
+| | Problem | Better |
+|---|---|---|
+| **1** | It pushes you to say yes | How easy or hard is it to follow what we do in class? |
+| **2** | Two questions in one | Ask about speed. Then ask about difficulty |
+| **3** | Only three answers, and "okay" could mean anything | Use five steps, with a word for each |
 
-## Artifact Output: What You Leave With
-
-::: {.nonincremental}
-**From Part 1 — KYC/Informational Interviews:**
-
-- Professional research profile for 1 potential interviewee
-- 2 informed questions ready to ask
-
-**From Part 2 — Ethics Approval:**
-
-- Completed ethics self-check: do you need approval? What documents do you need?
-- If yes: start the [application form](data/ethical-approval-application-form.docx) with the [HREC guidelines](data/guidelines.pdf)
-
-**From Part 3 — Thematic Analysis:**
-
-- Understanding of the 5-step process, demonstrated on real data
-- Ability to go from raw quotes → codes → themes → "so what?"
+::: {.key}
+For your project, **get approval first**. Then try the survey on two people before you send it. They will find the mistake.
 :::
 
----
+## Build Our Class Survey {.activity}
 
-## Take-Home Actions
+::: {.time}
+15 minutes
+:::
 
-::: {.callout-important icon=false}
-## Before Next Week
+We are past halfway. I want to know **what helps you, and what to change**. You write the questions.
 
-1. If your project involves human participants: <span style="color: red">**begin drafting your ethics application, information sheet, and consent form this week.**</span> Don't wait until Doc 0.2 is due.
-2. Start coding any interview/observation data you've collected. Bring your draft codebook to the next workshop session.
-3. Bring a draft ethics form to **office hours** — I'll review it with you before submission.
+1. Each group writes **one question**. One group writes an open question.
+2. Swap with another group. They check: Does it push you to one answer? Is it two questions in one? Could an answer mean two things?
+3. Fix it, and write the final version on activity sheet 7.
+4. **When all questions are finished**, one group asks an AI tool to **guess how our class will answer**. Seal the guess.
+
+We all answer **at the start of next week**, with no names. In Week 9, we open the guess.
+
+::: {.notes}
+This is a real survey, so really change something. HKU's guideline makes an exception for anonymous surveys used only to improve teaching inside the university, so we can do this one without approval. Use the results only for the course. The AI guess matters: some companies now ask AI tools to play their users. Here students can check how well that works. Before next week, copy the questions into an anonymous form and put the link on Moodle.
+:::
+
+## Interview Or Survey?
+| Interview | Survey |
+|---|---|
+| You don't know the answers yet | You know the possible answers |
+| You want stories and reasons | You want to know how many |
+| Five to ten good conversations | As many of the **right** people as you can |
+| Hard to compare | Easy to compare |
+
+::: {.key}
+Often: interview first to learn the words, then survey to count. **For your project, both need approval.**
+:::
+
+::: {.notes}
+2 min. In this course both need approval first, except for Professional Discovery and today's class survey.
+:::
+
+## Break {.photo background-image="assets/cases/d-paperplane.jpg" background-size="cover" background-position="50% 50%" aria-label="A folded paper plane on a table."}
+
+::: {.place}
+Not one of ours
+:::
+
+Ten minutes. After the break, we throw things.
+
+::: {.look}
+Would this plane fly farther with a paper clip on its nose? How would you find out?
+:::
+
+::: {.credit}
+Image: [Dietmar Rabich](https://commons.wikimedia.org/wiki/File:Papierflieger_--_2021_--_7215.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+Take a show of hands: yes or no? Write the numbers on the board. They find out in ten minutes.
+:::
+
+## The Most Famous Fly In Design {.photo background-image="assets/cases/d-fly.jpg" background-size="cover" background-position="50% 50%" aria-label="Three urinals in a restroom."}
+
+::: {.place}
+An ordinary restroom, with no fly
+:::
+
+In the early 1990s, Amsterdam's airport put a picture of a fly in its urinals. People aimed at it. Design books say it cut spills by **80%**.
+
+::: {.look}
+How do you know?
+:::
+
+::: {.credit}
+Image: [MarkBuckawicki](https://commons.wikimedia.org/wiki/File:Men%E2%80%99s_Room_Urinals.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped. Facts: [Works That Work](https://worksthatwork.com/1/urinal-fly).
+:::
+
+::: {.notes}
+2 min. Laugh first, then ask the question seriously. The idea came from a cleaning manager, Jos van Bedaf.
+:::
+
+## Nobody Can Find The Study
+The man who brought the fly to the airport called the 80% figure **"very empirical"**. That usually means "based on evidence", but he probably meant a rough guess. The inventor of a waterless urinal guesses **50%**. A magazine looked for a real study and **found none**.
+
+::: {.key}
+It may still work. We just don't know how well.
+:::
+
+::: {.look}
+How would you test it, cheaply, in one afternoon?
+:::
+
+::: {.notes}
+4 min in pairs, then two ideas aloud. Listen for: compare with and without the fly, same room, same hours, measure something real such as the time needed to clean, and repeat on other days.
+:::
+
+## Stand On Both Sides {.photo background-image="assets/cases/d-mtr2.jpg" background-size="cover" background-position="30% 50%" aria-label="A long bank of escalators in a Hong Kong MTR station."}
+
+::: {.place}
+Shown: Hong Kong. The test: Holborn station, London, 2015
+:::
+
+Staff in London asked everyone to **stand on both sides** of the escalator. In a three-week trial, about **30% more** people could use it. When the staff left, people went back to their old habit.
+
+::: {.look}
+Would it work in Hong Kong? What could go wrong?
+:::
+
+::: {.credit}
+Image: [Sylvain Kalache](https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E9%90%B5%E7%AB%99%E6%89%B6%E6%89%8B%E9%9B%BB%E6%A2%AF_%283515288800%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped. Facts: [London Underground's trial report](https://foi.tfl.gov.uk/FOI-2590-1920/2590-1920-Report%20on%20Holborn%20Station%20Pilot_Redacted.pdf) and [Wikipedia](https://en.wikipedia.org/wiki/Escalator_etiquette).
+:::
+
+::: {.notes}
+3 min. The report says it worked best when the station was crowded, and only while staff were there to ask people. It was never made permanent. Also ask what else was different: a nearby station was partly closed that year, so Holborn was unusually full. So a test can "work" and still not be the right decision. Hong Kong also stands on the right and walks on the left.
+:::
+
+## A Fair Test
+
+::::: {.cards .four}
+
+:::: {}
+**Change one thing**
+
+Only one. Everything else stays the same.
+::::
+
+:::: {}
+**Compare**
+
+With it and without it.
+::::
+
+:::: {}
+**Repeat**
+
+Once is luck. Eight times is a start.
+::::
+
+:::: {}
+**Decide first**
+
+Before you begin, say what would count as "better".
+::::
+:::::
+
+::: {.notes}
+2 min. Researchers call the thing you change the independent variable, and the thing you measure the dependent variable. A/B testing on websites is the same idea.
+:::
+
+## Paper Plane Lab {.activity}
+
+::: {.time}
+30 minutes, in teams of four
+:::
+
+Question: **does a paper clip on the nose make a plane fly farther?**
+
+1. Fold **one** plane. Plane A is without the clip, plane B is the **same plane** with it.
+2. Write down your guess, and how much farther would matter to you.
+3. Throw A, then B, then A, then B, until you have **eight throws each**.
+4. **Same thrower, same line.** Measure to where it lands, in centimeters.
+5. Write down **every** throw, including the terrible ones.
+
+::: {.notes}
+Use a corridor or the lobby. Roles: thrower, measurer, writer, and a referee who watches for unfairness. Provide paper, clips, tape and measuring tapes. Keep all the numbers: next week depends on them. Taking turns between A and B matters because throwers get better, or tired.
+:::
+
+## What Went Wrong?
+
+::: {.time}
+8 minutes
+:::
+
+- Which throws did you want to **throw away**? Why?
+- Did the **thrower change** over time?
+- Did anything else change: wind, angle, a bent wing?
+- Was the difference as big as you hoped?
+
+::: {.key}
+Write your sixteen numbers on activity sheet 7. **Keep them for next week.**
+:::
+
+::: {.notes}
+The honest answer to the first question is the most valuable part. If you delete the throws you don't like, you can prove anything.
+:::
+
+## A Counting Rule Anyone Could Follow
+| Vague | Clear |
+|---|---|
+| People using the bench | Anyone sitting on it at the moment I look, every ten minutes |
+| People on their phones | Phone in hand, screen lit, at the moment I look |
+| Busy | More than half of the seats are taken |
+
+::: {.key}
+If two people get the same number, your rule is good.
+:::
+
+::: {.notes}
+4 min. Researchers call this reliability. Each student writes one rule for their own project on activity sheet 7.
+:::
+
+## Our Example Counts Seats
+| Time | Steps | Tree ledge | Shaded bench | Five sunny benches |
+|---|:---:|:---:|:---:|:---:|
+| 12:30 | 4 | 2 | 1 | 0 |
+| 12:40 | 6 | 4 | 1 | 0 |
+| 12:50 | 7 | 4 | 1 | 1 |
+| … | | | | |
+
+::: {.look}
+It counts seats, not people with names. **Now sketch your own tool** in box 4 of activity sheet 7.
+:::
+
+::: {.caption}
+Made-up numbers from the first of four lunch times.
+:::
+
+::: {.notes}
+3 min. Useful extras: sun or shade, air temperature, rain, anything special such as an event. Our example student shows an empty copy of this sheet to the instructor before starting.
+:::
+
+## Before Week 8
+- **Make your tool** and try it once, for ten minutes. If it involves people, ask me first.
+- **Ask a friend to count with you.** Same number? Then your rule is good.
+- **Collect ten one-star reviews** of one product, place or app. No names.
+- **Bring** your sixteen plane numbers.
+
+::: {.caption}
+Extra template: [Survey checklist (PDF)](data/survey_design_checklist.pdf).
 :::

@@ -1,783 +1,541 @@
 ---
-title: "DESN2003: Research for Innovation"
-subtitle: "Week 1: Why Research Matters (And Why You Can't Skip It)"
+title: "What Is Research Now?"
+subtitle: "DESN2003 Research for Innovation, Week 1"
 author: "Dr. Hongshan Guo"
 format:
   revealjs:
+    theme: [default, desn.scss]
     slide-level: 2
-    center: true
     slide-number: true
-    theme: simple
-    width: 1600
-    height: 1200
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
     preview-links: auto
-    embed-resources: true
-    incremental: true
-    footer: "DESN2003 Research for Innovation"
 ---
 
-# 💥 Design Disasters {background-color="#FF6B6B"}
+## Stand On The Line {.activity}
 
-## Guess What Went Wrong?
-
-::: {.nonincremental}
-- **[Snapchat's 2018 Redesign](https://www.bbc.com/news/technology-43740284):** Lost $1.3 billion in market value in one day
-- **[Instagram's 2022 TikTok Clone](https://techcrunch.com/2022/07/28/instagram-walks-back-recent-changes-after-kim-kardashian-kylie-jenner-condemn-the-apps-tiktok-like-pivots/):** Adam Mosseri had to publicly apologize and rollback
-- **[Twitter → X Rebrand (2023)](https://www.bbc.com/news/business-66305869):** Confusion, backlash, brand value erosion
+::: {.time}
+5 minutes, everyone standing
 :::
 
-. . .
+> **"With AI, I could build something that strangers would really use."**
 
-::: {.callout-important icon=false}
-## What Do These Have in Common?
+One wall is **0, no way**. The other wall is **10, easily**. Stand where you are today.
 
-<span style="font-size: 1.5em; color: #E63946;">**They ignored user research.**</span>
+Then write your number on activity sheet 1. **How do you know?**
+
+::: {.notes}
+Bring: activity sheet 1, a timer, both video clips open in browser tabs and already played once.
+
+Plan for 109 minutes. Line: 5. Clip, method and seen or guessed: 21. How he works: 4. What allowed him: 12. The fun part and research now: 6. Break: 10. Ways to find out: 3. Rocket game: 9. Investor test, juicer and course: 13. Fact-check: 13. Marks, AI and poll: 8. Line again and homework: 5.
+
+Short of time? Do only claims B and D in the fact-check. Collect the sheets and keep them until Week 12, when students stand on this line again.
+
+Ask one person at each end and one in the middle: how do you know? Do not correct anyone.
+:::
+
+## He Writes No Code
+```{=html}
+<div style="display:grid;grid-template-columns:1.75fr 1fr;gap:1.6rem;align-items:center">
+<iframe data-src="https://www.youtube-nocookie.com/embed/4G2yx7JB-ww?start=138&end=304" title="Video clip: xQc acts out ping-pong moves on camera for an AI tool" style="width:100%;height:410px;border:0;margin:0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<div>
+<p style="margin-top:0">This is <strong>xQc</strong>, a streamer. In December 2026 he started to build games, live, by talking to AI. Here he makes a ping-pong game.</p>
+<p><strong>What is he doing instead of typing?</strong></p>
+</div>
+</div>
+```
+
+::: {.caption}
+[Open the clip on YouTube](https://www.youtube.com/watch?v=4G2yx7JB-ww&t=138s), from 2:18. He says he works with "zero knowledge, zero lines of code".
 :::
 
 ::: {.notes}
-- Start with failures to grab attention
-- Students love seeing big companies mess up
-- Sets up the stakes: research isn't optional, it's survival
+3 min. Play about one minute. Watch both clips before class: strong language is likely, and you may prefer another minute. It looks funny, and that is fine. Laugh, then take the method seriously.
 :::
 
----
+## Study The Method {.activity}
 
-## Today's Roadmap 🗺️
+::: {.time}
+13 minutes, in groups of four
+:::
 
-::: {.nonincremental}
-1. 🎯 **Why Research?** Real examples from apps you actually use
-2. 💡 **Success Stories** vs **Epic Fails**
-3. ⚡ **Interactive Activities** Your turn to analyze
-4. 🎭 **Hands-On Practice** Reverse engineering personas
-5. 🚀 **Your First Assignment** Start your research journey
+Watch the **same three minutes twice**. Make a mark each time he:
+
+::::: {.cards .four}
+
+:::: {}
+**Says it**
+
+in words
+::::
+
+:::: {}
+**Shows it**
+
+with his body, a picture or a video
+::::
+
+:::: {}
+**Tries it**
+
+plays it, or checks the result
+::::
+
+:::: {}
+**Corrects it**
+
+says what is wrong
+::::
+:::::
+
+**Two people count separately.** Same numbers? If not, what did you count differently?
+
+::: {.caption}
+Clip: [xQc's own compilation](https://www.youtube.com/watch?v=cDvkGrQkSs4), "City and map design", 0:00 to 3:07.
 :::
 
 ::: {.notes}
-- Clear overview so students know what's coming
-- Mix of learning and doing
+This is a real research method. People who study video decide what to count, count it separately, and then compare. The disagreement is the useful part: does pointing at the screen count as showing? Write the best rule on the board. Any three minutes will work, so choose the part you like best.
 :::
 
----
-
-## What You'll Learn in This Course 🎓
-
-::: {.callout-note icon=false}
-## One Goal, Two Paths
-
-**The Course's Goal:** Learn to distinguish incremental changes from genuine innovation — using research methodology.
-
-**Two paths to get there:**
-
-| **Research/Technologist Track** | **Product Designer Track** |
+## Did You See It, Or Guess It?
+| We wrote | Really? |
 |---|---|
-| Shape the field with new knowledge | Ship research-backed features |
-| Academic rigor → publications | Industry rigor → portfolio pieces |
-| "What should the world know?" | "What should we build?" |
+| "He is angry." | **A guess** |
+| "He said the same sentence again, louder." | **Seen** |
+| "The AI understood him." | **A guess** |
+| "It worked on the third try." | **Seen, and counted** |
 
-**Same methodology. Same rigor. Different outputs.**
+::: {.key}
+Mark every line in your notes: **S** for seen, **G** for guessed.
 :::
 
-. . .
-
-::: {.columns}
-::: {.column width="50%"}
-**Academic Research:**
-
-- Systematic literature reviews
-- Rigorous methodology
-- Peer review standards
-- Theoretical frameworks
-:::
-
-::: {.column width="50%"}
-**↓ Translates to Product Research:**
-
-- Competitive analysis
-- User testing protocols
-- Design critique
-- Research-driven decisions
-:::
+::: {.caption}
+Made-up examples.
 :::
 
 ::: {.notes}
-- Set expectations: This is academically rigorous
-- But show the connection to practice
-- Academic thinking = better product research
+4 min. Ask each group for one S and one G from the clip. Guesses are useful too: each one is a question you could check. They use S and G again before Week 3.
 :::
 
-# 🎯 Part 1: Why Research Exists {background-color="#4ECDC4"}
+## He Could Not Say It, So He Showed It
+![](assets/figures/say-show-loop.svg){fig-alt="A loop in four steps. Say it, show it, try it, correct it, and back to the start."}
 
-## The Brutal Truth
+He wanted a knight to **roll** away from danger. He did not know the right words. So he rolled across his own floor, on camera, and gave the AI the video. Minutes later, the knight rolled.
 
-::: {.r-fit-text}
-Your assumptions are probably wrong.
+::: {.key}
+Designers have a word for this loop: **prototyping**.
 :::
 
-. . .
-
-**Research helps you:**
-
-::: {.incremental}
-- <span style="color: #F77F00;">**Identify opportunities**</span> you didn't know existed
-- <span style="color: #06A77D;">**Validate ideas**</span> before wasting months building
-- <span style="color: #9B59B6;">**Refine designs**</span> based on actual human behavior
-:::
-
----
-
-## 📊 Quick Poll: What's Your Design Superpower?
-
-**Open Mentimeter/Poll Everywhere now**
-
-::: {.nonincremental}
-1. "What type of designer are you aiming to be?"
-   - UI/UX Designer
-   - Product Designer
-   - Service Designer
-   - Creative Technologist
-   - Still exploring!
-
-2. "In one word: What does 'research' mean to you?"
+::: {.caption}
+Story: [More Good Hours](https://moregoodhours.substack.com/p/you-dont-need-to-be-technical-you), December 14, 2026.
 :::
 
 ::: {.notes}
-- Use Mentimeter for live word cloud
-- Revisit the word cloud at the end to see if perceptions changed
-- Connect examples to what students picked
+2 min. Ask who has done this in studio: acted something out, or made a quick model because words were not enough. It is the strongest part of his method, and they already have it.
 :::
 
-# 💡 Research Success Stories {background-color="#FFE66D"}
+## Say It, Show It, Let It
 
-## Spotify Wrapped: Research-Driven Virality 🎵
+::::: {.cards}
 
-**[Behind the design of Wrapped →](https://newsroom.spotify.com/2021-12-01/the-wait-is-over-your-spotify-2021-wrapped-is-here/)**
+:::: {}
+**Say it**
 
-::: {.columns}
-::: {.column width="60%"}
-**The Strategy:**
+You describe a tool. AI writes the code. This is **vibe coding**.
+::::
 
-- **User Behavior Analysis:** People love sharing personal data when it's beautifully visualized
-- **Social Psychology Research:** FOMO + identity expression = virality
-- **A/B Testing:** Cards vs. stories vs. videos (tested 50+ formats)
+:::: {}
+**Show it**
 
-**The Result:**
+You give it a sketch, a photo, or a video of yourself on the floor.
+::::
 
-- <span style="color: #1DB954; font-weight: bold;">120M+ shares</span> annually
-- Became a **cultural moment** (memes, TikTok trends, news coverage)
-- Competitors scrambled to copy it (Apple Music Replay, YouTube Recap)
+:::: {}
+**Let it**
+
+You talk, and the AI moves the mouse on **your** computer. OpenAI's **Skydive** does this.
+::::
+:::::
+
+::: {.look}
+What does each step make easier? What can go wrong more easily?
 :::
 
-::: {.column width="40%"}
-::: {.callout-tip icon=false}
-## 🎨 Designer Takeaway
-
-Research revealed: Users don't just want to consume music—they want to **perform their taste** publicly.
-
-This insight drove every design decision.
-:::
-:::
+::: {.caption}
+Skydive came out in December 2026: [Help Net Security](https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/).
 :::
 
 ::: {.notes}
-- Students use Spotify daily—they know Wrapped
-- Connect design decisions to research insights
-- Show actual Wrapped examples if possible
+3 min. Nobody needs Skydive for this course. It is a paid Mac feature, and ChatGPT is not officially offered in Hong Kong. A story for "what can go wrong": fans report that a viewer paid five dollars to have a message read aloud on his stream, telling Skydive to restart the computer. It did not restart. The blue screen in the famous clip was added by an editor. So who checks what is true?
 :::
 
----
+## What Allowed Him? {.activity}
 
-## TikTok: The Algorithm That Knows You Too Well 📱
-
-::: {.columns}
-::: {.column width="50%"}
-**The Research:**
-
-- Tracks: watch time, re-watches, completion rate, shares, comments, profile visits
-- A/B tests **EVERYTHING**: video length, sound, thumbnails, posting time
-- Ethnographic insight: Gen Z consumes content differently than Millennials (no patience for intros)
-
-**The Impact:**
-
-- Most engaging feed in social media history
-- Average user: <span style="font-size: 1.3em; color: #FE2C55;">**95 minutes/day**</span>
-- Changed how ALL platforms design feeds (Instagram Reels, YouTube Shorts)
+::: {.time}
+12 minutes, same groups
 :::
 
-::: {.column width="50%"}
-::: {.callout-warning icon=false}
-## ⚠️ Ethical Question
+From no experience to playable demos in days. Here are six possible reasons.
 
-TikTok's research made their product **TOO** engaging. Where's the line between good UX and manipulation?
+::::: {.cards}
 
-*We'll discuss research ethics throughout the semester.*
+:::: {}
+**The tool**
+
+AI wrote the code.
+::::
+
+:::: {}
+**Years of games**
+
+He was a professional player.
+::::
+
+:::: {}
+**Showing**
+
+When words fail, he acts it out.
+::::
+
+:::: {}
+**Help**
+
+AI engineers coached him, live.
+::::
+
+:::: {}
+**Money**
+
+His screen showed over $8,000 of AI use.
+::::
+
+:::: {}
+**No fear**
+
+"I just ask it to do it anyway."
+::::
+:::::
+
+Choose **two**. Then the hard part: **how could you find out if you are right?**
+
+::: {.notes}
+The last quote is from the [same article](https://moregoodhours.substack.com/p/you-dont-need-to-be-technical-you) as the rolling knight. Let groups disagree. Then push on the last question. Good answers: give the same tool to ten people who play games and ten who don't; find someone who did it with no help and no money; ask him; look at people who tried and gave up. One famous person can't tell us, because nobody made a video about those who stopped. We meet this again in Week 8.
 :::
+
+## One Question Stopped Him
+A coach on his stream asked: *what is the fun part of your game?*
+
+::: {.big}
+"The fun part, I didn't think about that."
 :::
+
+He could make almost anything. He had not decided **what was worth making**.
+
+::: {.key}
+By December 29, 2026, he had started 33 games. The public could not play any of them yet.
+:::
+
+::: {.caption}
+Quote: [More Good Hours](https://moregoodhours.substack.com/p/you-dont-need-to-be-technical-you). Count: [a fan archive](https://xqcworld.com/games). Check it again: it may have changed.
 :::
 
 ::: {.notes}
-- Students are on TikTok—they FEEL the algorithm
-- Introduce ethics early: research has consequences
-- Micro-interactions matter more than demographics
+3 min. Don't let the class laugh at him here. He said it honestly, in front of thousands of people, and then changed his plan. Most of us find out much later. Update the numbers on the day.
 :::
 
----
+## What Is Research Now?
+| AI makes this quick | You still have to find out |
+|---|---|
+| a first version | if anybody needs it |
+| a beautiful picture | if it works for real people |
+| a confident answer | if it is true |
+| something like what exists | who made it first, and what is missing |
 
-## Airbnb: The $8,000 Photo That Changed Everything 📸
-
-[Read the full story →](https://www.fastcompany.com/3026472/the-airbnb-founders-on-the-1000-project-that-saved-their-company)
-
-::: {.columns}
-::: {.column width="50%"}
-**The Problem (2009):**
-
-- Beautiful website
-- Zero bookings
-- About to shut down
-
-**The Research:**
-
-- Founders flew to New York, knocked on doors
-- Interviewed hosts in person
-- **Key observation:** All listing photos were terrible (blurry, dark, weird angles)
-:::
-
-::: {.column width="50%"}
-**The Experiment:**
-
-- Borrowed a $5,000 camera
-- Spent $3,000 on a weekend trip
-- Took professional photos themselves
-- Revenue in NYC <span style="color: #FF5A5F; font-weight: bold;">doubled overnight</span>
-
-**The Scale:**
-
-- Now: Professional photography service in 6,000+ cities
-- One research insight → Core business strategy
-:::
-:::
-
-. . .
-
-::: {.callout-note icon=false}
-## 💡 The Lesson
-Sometimes the research finding is **obvious**... after you bother to look.
-:::
-
----
-
-## Figma: Research That Killed Sketch 🎨
-
-[Dylan Field's story on how Figma started →](https://www.figma.com/blog/design-on-a-deadline-how-figma-built-a-product-design-team/)
-
-**The Gap They Found (2016):**
-
-::: {.incremental}
-- Interviewed 100+ designers about workflow pain points
-- **Universal complaint:** "I email design files back and forth all day"
-- Insight: Design tools needed to work like **Google Docs**, not Photoshop
-:::
-
-. . .
-
-**Research-Driven Decisions:**
-
-::: {.columns}
-::: {.column width="50%"}
-✅ Browser-based (controversial!)
-✅ Real-time collaboration
-✅ Free tier for network effects
-✅ Comments directly on designs
-:::
-
-::: {.column width="50%"}
-❌ Native app (slower to build)
-❌ Paid-only (limits growth)
-❌ Traditional licensing
-:::
-:::
-
-. . .
-
-**The Outcome:** 0 → Industry standard in 6 years | <span style="color: #0ACF83; font-weight: bold;">$20B Adobe acquisition</span>
-
-::: {.notes}
-- Students use Figma—they get it
-- They didn't build a better design tool, they researched the design PROCESS
-- Show how research challenges assumptions (browser vs native)
-:::
-
-# 💥 Epic Research Fails {background-color="#FF6B6B"}
-
-## When Designers Skip Research...
-
-::: {.fragment}
-### Juicero: The $120 Million Juice Mistake 🧃
-
-**[Watch the infamous Bloomberg video →](https://www.youtube.com/watch?v=_Cp-BGQfpHQ)** | **[Full story →](https://www.theguardian.com/technology/2017/sep/01/juicero-silicon-valley-shutting-down)**
-
-::: {.columns}
-::: {.column width="60%"}
-**The Product:**
-
-- $400 WiFi-connected juicer
-- Sleek design, beautiful branding
-- VC funding: $120 million
-
-**The Research They Skipped:**
-
-- "Do people want this?"
-- "Is a $400 juicer solving a real problem?"
-- "Can users just... squeeze the packets by hand?"
-:::
-
-::: {.column width="40%"}
-**The Reality:**
-
-Bloomberg tested it: Yes, you can squeeze the packets by hand. Same juice.
-
-**The Outcome:**
-
-- Company shut down 16 months later
-- Became a Silicon Valley punchline
-:::
-:::
+::: {.key}
+**Research is finding out something you don't know, in a way that other people can check.**
 :::
 
 ::: {.notes}
-- Show the Bloomberg video (30 seconds) - it's hilarious
-- Students find this memorable—failure is entertaining
-- Lesson: Research isn't just "make it pretty"
+3 min. Ask what they thought research was this morning. Usual answers: reading papers, long reports, being right. Keep two on the board. When making was slow, you had time to think while you made. Now you have to make time to think.
 :::
 
----
+## Break {.photo background-image="assets/cases/w1-toulouse-path.jpg" background-size="cover" background-position="60% 50%" aria-label="A paved campus path, with a second path worn into the grass beside it."}
 
-## More Fails You Can Learn From
-
-::: {.columns}
-::: {.column width="50%"}
-**[Theranos: Design Without Function →](https://www.wsj.com/articles/theranos-has-struggled-with-blood-tests-1444881901)**
-
-- Sleek design, great branding
-- Problem: Product didn't work
-- Research fabrication → fraud → collapse
-- **Lesson:** Research ≠ making it look good
+::: {.place}
+University campus, Toulouse, France, 2026
 :::
 
-::: {.column width="50%"}
-**[Zoom Fatigue (2020) →](https://news.stanford.edu/2021/02/23/four-causes-zoom-fatigue-solutions/)**
+Ten minutes.
 
-- Initial design: Great for 1-hour meetings
-- Didn't anticipate: 8-hour Zoom days
-- Had to retrofit: Virtual backgrounds, touch-up appearance, "hide self-view"
-- **Lesson:** Test edge cases and extreme usage
-:::
+A designer drew the paved path. People made the other one with their feet.
+
+::: {.look}
+What did the designer believe? What do the feet tell you?
 :::
 
-. . .
-
-::: {.callout-important icon=false}
-## The Pattern
-All of these teams had **designers**. What they lacked was **research**.
-:::
-
-# ⚡ Interactive Time {background-color="#A8DADC"}
-
-## 🎮 Activity: Reverse Engineer Your Favorite Apps
-
-**Pick ONE app you use daily. Discuss in pairs (3 minutes):**
-
-::: {.nonincremental}
-1. What problem does it solve?
-2. What user need did they discover through research?
-3. What's ONE design decision that clearly came from user testing?
-:::
-
-. . .
-
-::: {.callout-tip icon=false}
-## Examples to Consider
-**Notion** (flexibility research) | **BeReal** (authenticity fatigue) | **Duolingo** (habit loop gamification) | **Discord** (community vs. chat)
+::: {.credit}
+Image: [FiP](https://commons.wikimedia.org/wiki/File:Ligne_de_d%C3%A9sir_%C3%A0_Toulouse_%28universit%C3%A9_Jean-Jaur%C3%A8s%29_%28paysage%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
 :::
 
 ::: {.notes}
-- Students share out after 3 minutes
-- Validate their observations
-- Show how research is everywhere once you look for it
+These are called desire paths. Ask who has made one on this campus. The worn path is evidence: many people made the same choice, and nobody asked them. No AI tool could have told the designer about it before people walked there. It comes back in Week 12.
 :::
 
----
+## Three Ways To Find Out
 
-## ⚡ Lightning Round: Spot the Research
+::::: {.cards}
 
-**What was researched to create these features?**
+:::: {}
+**Ask**
 
-::: {.incremental}
-1. **Instagram's Double-Tap to Like**
-   - *Answer: Thumb reach zones, one-handed phone use*
+What people **say** they do, want or remember.
 
-2. **Spotify's "Made For You" Playlists**
-   - *Answer: Music discovery is stressful, users want curation*
+*"What is the fun part?"*
+::::
 
-3. **Dark Mode (iOS, Twitter, Apps)**
-   - *Answer: Eye strain studies, battery life data, user preference surveys*
+:::: {}
+**Watch**
 
-4. **TikTok's Infinite Scroll (vs. "Are You Still Watching?")**
-   - *Answer: Deliberate friction reduces engagement (they researched both!)*
-:::
+What people **really do**.
 
-. . .
+*Your marks on the clip. The path in the grass.*
+::::
 
-**Takeaway:** <span style="color: #E63946; font-weight: bold;">Every pixel can be a research decision.</span>
+:::: {}
+**Test**
 
-# 🛑 Break Time (10 Minutes) {background-color="#457B9D"}
+What **changes** when you change one thing.
 
-Take a break! Stretch, check your phone, grab water.
+*Make it, play it, change it.*
+::::
+:::::
 
-We'll do hands-on activities when you return.
-
----
-
-## Bridging Academic & Practice 🌉
-
-**You might be thinking:** *"Why learn academic research methods when I want to design products?"*
-
-::: {.columns}
-::: {.column width="50%"}
-### The Academic Toolkit
-
-- **Systematic thinking:** How to frame research questions
-- **Methodology selection:** Choosing the right approach
-- **Analysis frameworks:** Making sense of data
-- **Critical evaluation:** Assessing quality and bias
-- **Clear communication:** Writing and presenting findings
-:::
-
-::: {.column width="50%"}
-### Applied in the Real World
-
-When Airbnb flew to New York, they used **ethnographic methods** (academic)
-
-When Figma interviewed 100 designers, they did **qualitative research** (academic)
-
-When Spotify A/B tests Wrapped, they use **experimental design** (academic)
-
-**The difference?** Speed and scope—not the underlying thinking.
-:::
-:::
-
-. . .
-
-::: {.callout-tip icon=false}
-## 💡 Bottom Line
-Learn the rigorous academic approach, adapt it for the fast-paced product world. The thinking stays the same.
-:::
-
-# 🎭 Part 2: Types of Research {background-color="#4ECDC4"}
-
-## Three Main Approaches
-
-::: {.columns}
-::: {.column width="33%"}
-### 🔍 Primary Research
-
-**You gather the data**
-
-- Interviews
-- Observations
-- Surveys
-- Usability tests
-- Ethnography
-
-<span style="color: #06A77D;">**Best for:** Specific product questions</span>
-:::
-
-::: {.column width="33%"}
-### 📚 Secondary Research
-
-**Others gathered the data**
-
-- Market reports
-- Competitor analysis
-- Trend studies
-- Academic papers
-- User reviews
-
-<span style="color: #F77F00;">**Best for:** Understanding landscape</span>
-:::
-
-::: {.column width="33%"}
-### 🔀 Mixed Methods
-
-**Combine both**
-
-- Surveys + Interviews
-- Analytics + User testing
-- Quantitative + Qualitative
-
-<span style="color: #9B59B6;">**Best for:** Complex problems</span>
-:::
+::: {.look}
+In the clips, he tests again and again. Did you see him **ask** or **watch** a player?
 :::
 
 ::: {.notes}
-- Week 2 will dive deeper into methodologies
-- Today: Just know they exist and serve different purposes
+3 min. Thousands of viewers told him what they thought, all the time. Is that asking? Are they the people who would play it? Let the class argue. We only know what the clips show.
 :::
 
----
+## The Rocket Game {.activity}
 
-## Real Designers Use Research
-
-::: {.columns}
-::: {.column width="50%"}
-**Jake Knapp (Google Ventures)**
-
-- Created the "Design Sprint" method
-- Research insight: Teams waste months debating
-- Solution: Compress research + design + testing into 5 days
-- **Used by:** Slack, Airbnb, LEGO, Uber
-
-<span style="color: #4285F4;">Learn it: "Sprint" by Jake Knapp</span>
+::: {.time}
+9 minutes, move to a side
 :::
 
-::: {.column width="50%"}
-**Julie Zhuo (Meta/Facebook)**
+He liked the demo of a game that is **not out yet**. On December 21, he used AI to make a similar one, live, in about **20 minutes**.
 
-- Teen user research: "Parents on Facebook = uncool"
-- Led to: Separate features, stricter privacy controls
-- **Design principle:** "Design for the user you want, not the one you have"
+::::: {.cards .four}
 
-<span style="color: #1877F2;">Learn it: "The Making of a Manager" by Julie Zhuo</span>
-:::
-:::
+:::: {}
+**The developer**
 
-::: {.notes}
-- Show that research is a career skill, not just academic
-- These are people they could work with/for
-- Give them resources to learn more
-:::
+Worked on it alone for more than a year. "Really disappointed and stressed out." Afraid of copies before it comes out in 2027.
+::::
 
-# 🎭 Hands-On Activity {background-color="#FFE66D"}
+:::: {}
+**The streamer**
 
-## Reverse Engineer a Persona
+Says he used his own prompts and will not release it. "I'm testing the new model."
+::::
+:::::
 
-**Scenario:** You're redesigning Instagram for 2026
+Left wall: **fair**. Right wall: **not fair**. Then: **what should he have asked first?**
 
-::: {.nonincremental}
-**Step 1** (5 min): Pick a real person you know
-
-- How do they ACTUALLY use Instagram right now?
-- What do they complain about?
-- What keeps them scrolling?
-
-**Step 2** (5 min): Create a "Love/Hate" persona
-
-- 3 things they **hate** about current Instagram
-- 3 things they **can't live without**
-- 1 feature they **wish existed**
-
-**Step 3** (5 min): Share & find patterns
-
-- What's common across personas?
-- What surprised you?
-- What would you need to research to validate these insights?
+::: {.caption}
+Reports: [Dexerto](https://www.dexerto.com/entertainment/xqc-responds-to-backlash-over-ai-recreation-of-unreleased-indie-game-3438827/) and [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow), December 2026.
 :::
 
 ::: {.notes}
-- Use real people, not imaginary users
-- Focus on behaviors, not demographics
-- Look for patterns = research insights
-- What do we NOT know? = research gaps
+The game is called *Basement to the Sky*. Give both sides fairly. We are not a court, and there may be news since these slides were written. Ask people to move if they change their mind. Then link it to the course: finding what exists is research, and so is saying whose idea it was. In studio, when does learning from a project become copying it?
 :::
 
----
+## The Investor Test {.activity}
 
-## Debrief: What Did You Learn?
-
-**Discussion questions:**
-
-::: {.incremental}
-- What assumptions did you have that turned out wrong?
-- What would you research first to validate your persona?
-- How would this change your design approach?
+::: {.time}
+8 minutes, in pairs
 :::
 
-. . .
+You have a great demo: one of his games, or an idea of your own. Your partner has money for **one** project and may only ask:
 
-::: {.callout-note icon=false}
-## 🎯 The Meta-Lesson
+1. **Who needs this?**
+2. **What is already out there?**
+3. **How do you know?**
+4. **What don't you know yet?**
 
-You just did **primary research** (interviewing someone) and **synthesis** (finding patterns). That's the core research loop.
-:::
-
-# 🤔 The Big Question {background-color="#F1FAEE"}
-
-## Can Research Kill Creativity?
-
-::: {.r-fit-text}
-"If I'd asked people what they wanted, they'd say faster horses."
-
-— Often attributed to Henry Ford
-:::
-
-. . .
-
-::: {.columns}
-::: {.column width="50%"}
-### ❌ The Myth
-
-Ford ignored users and invented cars through genius alone
-:::
-
-::: {.column width="50%"}
-### ✅ The Reality
-
-Ford DID extensive research:
-
-- Road conditions
-- Driver behavior
-- Manufacturing workflows
-- Competitor teardowns
-:::
-:::
-
----
-
-## The Research-Creativity Balance
-
-::: {.callout-important icon=false}
-## Here's The Truth
-
-- **Research** tells you the **problems**
-- **Design** solves them **creatively**
-- **Research** validates if you **actually solved it**
-:::
-
-. . .
-
-**Research doesn't kill creativity—it focuses it.**
-
-::: {.incremental}
-- Bad research: "What color should this button be?" *(incremental)*
-- Good research: "Why aren't users completing checkout?" *(validation)*
-- Great research: "What's the emotional journey of buying online?" *(discovery)*
-:::
-
----
-
-## Innovation vs. Incremental: The Course's Core Theme
-
-::: {.callout-note icon=false}
-## What This Course Teaches You
-
-**Not just how to do research — but how to use research to distinguish:**
-
-| Incremental | Innovation |
-|-------------|------------|
-| 10% better | 10x different |
-| Optimize existing | Create new category |
-| A/B test button colors | Discover unmet need |
-| Iteration | Invention |
-:::
-
-. . .
-
-Both are valuable. But **knowing which you're doing** is the mark of a sophisticated designer/researcher.
-
-Throughout this semester, we'll return to this question: **Is what you're working on incremental improvement or genuine innovation?**
+Two minutes, then swap. Which question **hurt** most? Write it on your sheet.
 
 ::: {.notes}
-- Address the common fear: "Research will make everything boring"
-- Research + creativity are partners, not enemies
-- Next week we'll learn HOW to do good research
+A good demo might get you the meeting. These questions come next. Ask for hands: which number hurt most? It is usually 3. Keep the count, because the next slide answers it.
 :::
 
-# 🚀 Wrap-Up & Assignment {background-color="#457B9D"}
+## This One Got The Money {.photo background-image="assets/cases/w1-juicero-parts.jpg" background-size="cover" background-position="40% 50%" aria-label="A juice machine taken apart, with dozens of metal and plastic parts laid out in rows."}
 
-## Today's Key Takeaways
-
-::: {.nonincremental}
-1. **Research drives innovation** by uncovering insights you'd never guess
-2. **Skipping research is expensive** (Juicero lost $120M, Snapchat lost $1.3B)
-3. **Every successful product** started with understanding users
-4. **Research ≠ boring** — it makes design more creative and effective
-5. **You already do research** — now you'll learn to do it systematically
-6. **Innovation ≠ Incremental** — this course teaches you to tell the difference
+::: {.place}
+Juicero Press, taken apart
 :::
 
----
+Investors gave this company about **$120 million**. The juicer first sold for $699. Then reporters showed that you could squeeze the juice packs **by hand**.
 
-## The Slide to Screenshot
-
-::: {.r-fit-text}
-**Juicero had designers.**
-
-**Theranos had designers.**
-
-**Snapchat had designers.**
-
-**What they didn't have was research.**
+::: {.look}
+Which of the four questions did nobody answer?
 :::
 
-. . .
-
-Don't be them.
-
----
-
-## Next Week: Research Classification & Methods
-
-**We'll dive into:**
-
-::: {.incremental}
-- **Classification of Research:** Applied vs. Fundamental, Quantitative vs. Qualitative
-- **Research Methodologies:** Specific methods for different types of questions
-- **A/B Testing Deep Dive:** The scientific approach to design decisions
-- **Research Gaps:** How to identify what hasn't been studied yet
+::: {.credit}
+Image: [Steve Jurvetson](https://commons.wikimedia.org/wiki/File:Peering_into_the_Black_Box,_Revisited_%2844738147682%29_-_Disassembled_Juicero_Press.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/Juicero).
 :::
-
-. . .
-
-::: {.callout-note icon=false}
-## Optional Reading
-- "Sprint" by Jake Knapp (Design Sprints)
-- "The Mom Test" by Rob Fitzpatrick (Customer interviews)
-- "Just Enough Research" by Erika Hall (Research for designers)
-:::
-
----
-
-## Try This Tonight (5 minutes)
-
-::: {.callout-tip icon=false}
-## Your First Research Micro-Exercise
-
-1. Open the App Store
-2. Find an app you use daily
-3. Read the **10 most recent 1-star reviews**
-4. Write down: What are users actually complaining about?
-
-**What you'll discover:** Real user pain points, in their own words, that no survey would capture. This is primary research. You just did it in 5 minutes.
-
-**Bring to next class:** One insight from your 1-star review mining.
-:::
-
-This is the beginning. By Week 12, you'll be dangerous.
-
----
-
-## Questions? 🙋
-
-::: {.r-fit-text}
-Let's discuss!
-:::
-
-**Office hours:** By appointment
-
-**Resources:** Check the course website for all links and materials
 
 ::: {.notes}
-- Open floor for questions
-- Encourage them to reach out during the week
-- Remind them about the assignment
-- Build excitement for next week
+2 min. So a great demo can win investors and still be the wrong thing to make. Launched in March 2016, cut to $399 in January 2017, hand-squeezing story in April 2017, sales stopped that September. Be careful with the lesson: we do not know that they did no research. We know the product did not need the machine.
+:::
+
+## This Course Is Those Questions
+| They ask | You learn to | Weeks |
+|---|---|:---:|
+| **Who needs this?** | talk to people, and ask a good question | 2, 3, 5, 6 |
+| **What is already out there?** | find it, and say whose it is | 4 |
+| **How do you know?** | ask, watch and test, and be honest about luck | 6 to 8 |
+| **Can you make it?** | build one small thing with AI | 9, 10 |
+| **So what?** | show it, decide, and say what you still don't know | 11, 12 |
+
+::: {.key}
+One topic, all semester, and you choose it.
+:::
+
+::: {.notes}
+3 min. It can be about an object, a space, a service or an app. Next week they write to a working designer, so the first question starts at once.
+:::
+
+## Fact-Check The Lecture {.activity}
+
+::: {.time}
+8 minutes, in groups, phones out
+:::
+
+::::: {.cards .four}
+
+:::: {}
+**A.** Adobe bought Figma for $20 billion.
+::::
+
+:::: {}
+**B.** Shouting at AI gets you better results.
+::::
+
+:::: {}
+**C.** Henry Ford said people would have asked for "faster horses".
+::::
+
+:::: {}
+**D.** xQc spent $8,215 on AI to make his games.
+::::
+:::::
+
+Take one. **True, false** or **not that simple**? Find the **earliest source** you can. Then ask an AI tool the same thing. **Do they agree?**
+
+::: {.notes}
+With five groups, two of them check the same claim and compare. They must show a source they have opened. Walk around and ask: who is saying this, and how would they know?
+:::
+
+## What Did You Find?
+| Claim | Verdict | What the source shows |
+|---|---|---|
+| **A.** Adobe and Figma | **False** | The deal was announced in 2022 and [abandoned in December 2023](https://en.wikipedia.org/wiki/Figma) |
+| **B.** Shouting at AI | **Not that simple** | In [one 2025 study](https://arxiv.org/abs/2510.04950), very rude questions got 84.8% right and very polite ones 80.8%. It was a quiz on an older model, not building |
+| **C.** Henry Ford | **No good evidence** | The quote is [first linked to Ford in 1999](https://quoteinvestigator.com/2011/07/28/ford-faster-horse/). He died in 1947 |
+| **D.** $8,215 | **We can't tell** | A meter on his screen showed it. [Nobody outside knows](https://ragecoding.dev/xqc-setup) what it counted or what he paid |
+
+::: {.key}
+Who is saying it? How do they know? When was it true? Who disagrees?
+:::
+
+::: {.notes}
+5 min. Optional, and fun: tell them that A and C were on this course's own slides in an earlier year. For B, 50 questions were each asked in five tones. For D, a number on a screen feels like proof. Use the four questions on AI answers too.
+:::
+
+## How You Are Marked
+| What | Weight | In short |
+|---|---:|---|
+| **Your research project** | 40% | one topic, four short documents, from one page to 2,000 words |
+| **Professional Discovery** | 30% | first six weeks: in a team, talk to working designers, then a talk and a small booklet |
+| **Demo Day** | 20% | show your project at your own table, and give useful comments to classmates |
+| **Taking part** | 10% | one activity sheet a week, Weeks 1 to 11. Ten count. Done is full credit |
+
+::: {.caption}
+Details and deadlines are in the [Assessment Guide](assessment.qmd).
+:::
+
+## Using AI Here
+- AI tools are **welcome**. Use them to search, to question your ideas, to improve your writing and to build.
+- You must be able to **explain and stand behind** everything you hand in.
+- An AI answer is a claim, not a source. **Open the source.**
+- **Never** paste in names, interviews or anything private.
+- **Say what is yours**, what the AI made, and whose work you learned from.
+
+::: {.key}
+You just fact-checked a lecture. Do the same to your chatbot.
+:::
+
+## What Have You Built With AI? {.activity}
+
+::: {.time}
+3 minutes, on your phone, no names
+:::
+
+::::: {.cards .four}
+
+:::: {}
+**0.** Not yet
+::::
+
+:::: {}
+**1.** I ask it for text, pictures or ideas
+::::
+
+:::: {}
+**2.** I made something that runs: a page, a game, a tool
+::::
+
+:::: {}
+**3.** Other people use something I made
+::::
+:::::
+
+Then finish this: *"If I could build anything by myself, I would build…"*
+
+::: {.caption}
+Every answer is fine. It decides how we run Weeks 9 and 10. The link is on Moodle.
+:::
+
+::: {.notes}
+Make an anonymous form with these two questions before class. Keep the numbers for Week 9, where the notes give three versions of the class for three kinds of result. It is for planning this course only.
+:::
+
+## Back On The Line {.activity}
+
+::: {.time}
+3 minutes, everyone standing
+:::
+
+> **"With AI, I could build something that strangers would really use."**
+
+1. Where do you stand **now**? Write the new number.
+2. **What would you need to see to change your mind?**
+
+::: {.notes}
+Collect the sheets, and keep them for Week 12. Ask someone who moved why they moved. Moving in either direction is fine. The answer to question 2 is the start of a research plan.
+:::
+
+## Before Week 2
+- **Find two people** who design something for a living, and whom you could write to. Find an email address, a website form or an Instagram account for each. Next week, you send the message.
+- **Look at** one thing each of them made. What would you like to ask about it?
+
+::: {.caption}
+Optional reading: Erika Hall, *Just Enough Research*. Rob Fitzpatrick, *The Mom Test*.
 :::

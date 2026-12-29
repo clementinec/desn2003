@@ -1,253 +1,346 @@
 ---
-title: "Doc 1 Presentations & Peer Evaluation"
+title: "Show It, And Decide"
+subtitle: "DESN2003 Research for Innovation, Week 11"
+author: "Dr. Hongshan Guo"
 format:
   revealjs:
+    theme: [default, desn.scss]
     slide-level: 2
-    center: true
     slide-number: true
-    theme: simple
-    width: 1600
-    height: 1200
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
     preview-links: auto
-    embed-resources: true
-    incremental: true
 ---
 
-# Week 11: Final Push
+## Every Bar Is A Death {.photo background-image="assets/cases/d-snow-center.jpg" background-size="cover" background-position="50% 50%" aria-label="Old street map of Soho in London with small black bars stacked along the streets."}
 
-## What We Are Doing Today
-
-- Quick recap: visualization skills from last week
-- Quick orientation: Colab, Anaconda, IDEs, and coding basics
-- Peer-evaluation walkthrough
-- Deadline update: final Doc 1 submission
-- Finish any leftover Professional Discovery presentations
-- Begin Doc 1 final presentations
-
-The goal is not to add another full lecture. The goal is to make your Doc 1 argument clearer, more visual, and easier for peers to evaluate fairly.
-
-## Deadline Update: Final Doc 1
-
-To give everyone time to revise after presentations and peer feedback:
-
-- **Doc 1 draft / presentation version:** used for the Apr 21 and Apr 28 presentation sessions
-- **Final Doc 1 submission:** due **Tuesday, May 5, 2026, by 12:00 PM noon**
-
-This is a generous revision window. Use it to tighten the argument, improve figures, clarify methods, and respond to the most useful feedback you receive.
-
-## Presentation Timing
-
-Each Doc 1 presentation gets:
-
-- **5 minutes** for the presentation
-- **1 minute** after each speaker for peer evaluation
-- Remaining presentations continue next class
-
-With two class sessions, 5 minutes is reasonable. Do not try to cover every detail of the paper. Present the argument clearly enough that a peer can understand the question, evidence, method, insight, and implication.
-
-## What Fits in 5 Minutes?
-
-Use this structure if you are unsure:
-
-| Time | Focus | What to say |
-|---:|---|---|
-| 0:00-0:45 | Question | What are you investigating, and why does it matter? |
-| 0:45-1:45 | Evidence base | What literature, cases, or context shaped your thinking? |
-| 1:45-2:45 | Method | What did you collect or analyze, and why was it appropriate? |
-| 2:45-4:15 | Main finding | What is the most important insight? Show one strong visual if possible. |
-| 4:15-5:00 | So what | What does this imply for design, innovation, or future work? |
-
-# Visualization Recap
-
-## Last Week's Core Skill
-
-Data visualization is not decoration. It is a way to make an argument visible.
-
-Ask:
-
-- What comparison am I trying to show?
-- What pattern, distribution, flow, or relationship matters?
-- What should the reader understand faster because of this figure?
-- Is the visual simpler than the paragraph it replaces?
-
-## Choosing the Right Visual
-
-| If your point is... | Use... |
-|---|---|
-| Comparing categories | Bar chart |
-| Showing spread or variation | Histogram or box plot |
-| Showing relationships across variables | Scatter plot or heatmap |
-| Showing parts of a whole | Stacked bar, treemap, or pie chart if very simple |
-| Showing movement or transformation | Sankey diagram or flow diagram |
-| Showing themes in text | Thematic table, quote matrix, or word cloud |
-| Showing geography | Map or choropleth, only if place matters |
-
-## Static vs Interactive
-
-- **Static figures** are best for Doc 1: clear, printable, and easy to cite.
-- **Plotly** is useful when hover labels, maps, treemaps, or Sankey diagrams help explain the data.
-- **D3.js** is for custom web-native storytelling. Powerful, but not the fastest path for most Doc 1 drafts.
-- **Flourish, Tableau, and Power BI** are practical if you want interactive visuals without writing much code.
-
-Rule of thumb: start static. Add interaction only when the interaction teaches something.
-
-## Mermaid: Diagrams Without Design Software
-
-Mermaid lets you write diagrams in Markdown-like text. It is useful for process maps, research workflows, decision trees, and concept relationships.
-
-```{mermaid}
-flowchart LR
-  RQ[Research question] --> Evidence[Evidence]
-  Evidence --> Method[Method]
-  Method --> Finding[Finding]
-  Finding --> Implication[Design implication]
-```
-
-Good use in Doc 1: show your research logic, not decorative complexity.
-
-# Tooling Recap
-
-## Colab, Anaconda, IDEs
-
-| Tool | What it is | Best use |
-|---|---|---|
-| Google Colab | Browser-based Jupyter notebook | Fastest way to run Python without setup |
-| Jupyter Notebook / JupyterLab | Notebook interface for code, text, and figures | Reproducible analysis and teaching demos |
-| Anaconda | Local Python distribution and environment manager | Running notebooks locally with installed packages |
-| IDE | Coding workspace such as VS Code or Spyder | Larger projects, file management, debugging |
-
-For this course, Colab is enough. Anaconda and IDEs matter if you want a more permanent local research workflow.
-
-## Coding Basics for Data Visualization
-
-Most notebook visualizations follow the same pattern:
-
-```python
-import pandas as pd
-import seaborn as sns
-import matplotlib.pyplot as plt
-
-df = pd.read_csv("data/survey_data.csv")
-summary = df.groupby("group")["score"].mean().reset_index()
-
-sns.barplot(data=summary, x="group", y="score")
-plt.title("Average score by group")
-plt.show()
-```
-
-The important idea: load data, summarize what matters, then choose a chart that matches the claim.
-
-## What Your Figure Needs
-
-Every figure should answer these four questions:
-
-- What am I looking at?
-- What do the axes, colors, or sizes mean?
-- What pattern should I notice?
-- Why does this matter for the research question?
-
-If a figure cannot answer those questions, revise it or remove it.
-
-# Peer Evaluation
-
-## Why Peer Evaluation Counts
-
-Peer evaluation is 20% of the course because evaluating research is itself a research skill.
-
-You are not judging personality, accent, confidence, or whether you personally like the topic. You are judging whether the research argument comes through clearly and fairly.
-
-## How We Record It
-
-Use the private Google Form after each speaker.
-
-- Submit one response per presenter
-- Do not evaluate your own presentation
-- Scores are not shown live
-- The required comment should help the presenter revise Doc 1
-
-Paper notes are optional. The Google Form is the official peer-evaluation record.
-
-## Peer Evaluation Form
-
-:::: {.columns}
-
-::: {.column width="55%"}
-
-Scan this after each Doc 1 presenter:
-
-- Submit one response per presenter
-- Keep the form open during presentations
-- Use the same QR code for every speaker
-- Direct link: <https://forms.gle/r1MMRVJQ3rRr4sFXA>
-
+::: {.place}
+Soho, London, 1854
 :::
 
-::: {.column width="45%"}
+Hundreds of people died of cholera in a few weeks. Doctor John Snow marked each death on a map, at the house where it happened.
 
-![](data/doc1_peer_eval_qr.png){fig-alt="QR code linking to the DESN2003 Doc 1 Final Presentation Peer Evaluation Google Form." width=80%}
-
+::: {.look}
+Where would you go first?
 :::
 
+::: {.credit}
+Image: [John Snow](https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg), public domain. Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak).
+:::
+
+::: {.notes}
+Bring: activity sheet 11, plain paper.
+
+Plan for 109 minutes. Opening charts: 12. Choosing and fixing: 14. Sketching: 20. Break: 10. Escalator debate: 24. Decision: 14. Doc 1 and Demo Day: 11. Homework: 4.
+
+3 min. People come up and point. The bars pile up around the water pump on Broad Street. He had already found the pump by talking to people who lived there. He drew the map later, to explain his case.
+:::
+
+## What Happened Next?
+Snow persuaded officials to **remove the pump handle**. The story usually ends there: the map saved London.
+
+The map came **three months later**.
+
+And Snow himself wrote that the outbreak was **already getting smaller** by then.
+
+::: {.key}
+A picture can point to the cause. It can't prove that your solution worked.
+:::
+
+::: {.notes}
+2 min. So was removing the handle the right decision? Yes: it was cheap, quick and based on good evidence. You rarely get certainty before you must decide.
+:::
+
+## Drawn By Hand In 1900 {.photo background-image="assets/cases/d-dubois.jpg" background-size="contain" background-position="50% 50%" background-color="#ffffff" aria-label="Hand-drawn bar chart from 1900. Five short bars and one bar so long that it folds back twice."}
+
+::: {.place}
+W. E. B. Du Bois and his students, for the Paris Exposition
+:::
+
+They made dozens of charts by hand about the lives of Black Americans, to show visitors facts that few people had seen.
+
+::: {.look}
+Why does the last bar bend?
+:::
+
+::: {.caption}
+The title uses a word from 1900 that we do not use today.
+:::
+
+::: {.credit}
+Image: [W. E. B. Du Bois and students, Library of Congress](https://commons.wikimedia.org/wiki/File:The_Georgia_Negro_LCCN2013650436.jpg), public domain. Cropped. More: [Wikipedia](https://en.wikipedia.org/wiki/The_Exhibit_of_American_Negroes).
+:::
+
+::: {.notes}
+3 min. It shows how many Black students in Georgia took each kind of course: 12 in business, 2,252 in industrial training. "Normal" means teacher training. The last bar is so long that they folded it instead of changing the scale, so its length is still honest. The title uses a word from 1900 that we do not use today. Say so once and move on to the design.
+:::
+
+## She Drew It For Politicians {.photo background-image="assets/cases/d-nightingale.jpg" background-size="cover" background-position="100% 40%" aria-label="Two round diagrams with blue, red and black wedges, one for each month."}
+
+::: {.place}
+Florence Nightingale, 1858
+:::
+
+Each wedge is one month of war. **Blue** is death from disease that could be prevented. **Red** is death from wounds.
+
+::: {.look}
+What should the army fix first?
+:::
+
+::: {.credit}
+Image: [Florence Nightingale](https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg), public domain. Cropped. More: [Wikipedia](https://en.wikipedia.org/wiki/Florence_Nightingale).
+:::
+
+::: {.notes}
+2 min. Blue is far bigger than red. She wanted people with power, who would not read tables, to see it at once. Black is death from other causes. The size of the area counts, not only the length.
+:::
+
+## Which Picture Fits Your Sentence?
+
+::::: {.cards .icons}
+
+:::: {}
+![](assets/figures/c-bars.svg){fig-alt="Bars"}
+
+"More people chose the steps than the benches."
 ::::
 
-## The 5 Criteria
+:::: {}
+![](assets/figures/c-line.svg){fig-alt="Line"}
 
-| # | Criterion | Listen for |
-|---|---|---|
-| 1 | Sharp problem statement | Clear, focused question that matters |
-| 2 | Evidence integration | Literature and data support one argument |
-| 3 | Method and tool fit | Methods are appropriate and justified |
-| 4 | Narrative flow and insight | Findings lead to a clear implication |
-| 5 | Delivery and visuals | Slides or visuals help rather than distract |
+"It got quieter through the afternoon."
+::::
 
-Use the full 0-5 range, but be fair.
+:::: {}
+![](assets/figures/c-dots.svg){fig-alt="Dots"}
 
-## Score Anchors
+"Most were close together, but one was far off."
+::::
 
-| Score | Meaning |
-|---:|---|
-| 0 | Missing or not enough information to evaluate |
-| 1 | Not yet clear |
-| 2 | Partly visible, but major gaps remain |
-| 3 | Understandable, but needs clearer evidence or structure |
-| 4 | Strong, with minor areas to improve |
-| 5 | Very clear, convincing, and well supported |
+:::: {}
+![](assets/figures/c-map.svg){fig-alt="Plan"}
 
-Do not give everyone the same score. Also do not punish someone for researching a difficult or unfamiliar topic.
+"It happens near the door."
+::::
 
-## Required Comment
+:::: {}
+![](assets/figures/c-steps.svg){fig-alt="Steps"}
 
-After each presentation, write one useful comment:
+"First they look, then they push, then they read the sign."
+::::
 
-- "The strongest part of this research argument was..."
-- "One thing that would make the Doc 1 draft clearer is..."
+:::: {}
+**Write the sentence first.**
 
-Avoid vague comments like "good job" or "confusing." Say what worked, what was unclear, and why.
+Then draw it.
+::::
+:::::
 
-# Presentation Checklist
+## Same Numbers, Two Charts
 
-## Before You Present
+:::::: {.pair .plain}
 
-- State the research question early
-- Show one clear visual, table, diagram, or evidence summary if possible
-- Explain method fit, not just method choice
-- Make the "so what" explicit
-- End with one limitation or next step
+::::: {}
+![](assets/figures/chart-cut.svg){fig-alt="Bar chart that starts at 60 percent. The 2026 bar looks more than twice as tall as 2025."}
 
-## While Listening
+**"Students love the new canteen!"**
+:::::
 
-For each presenter, ask:
+::::: {}
+![](assets/figures/chart-full.svg){fig-alt="The same numbers on a chart from 0 to 100 percent. The bars look almost equal."}
 
-- Can I repeat their research question?
-- Do I understand what evidence they used?
-- Do I understand why their method fits?
-- Can I identify their main finding?
-- Do I understand the implication?
+**"Not much changed."**
+:::::
+::::::
 
-If the answer is no, your comment should help them locate that gap.
+::: {.look}
+What did the first chart do?
+:::
 
-## Today Is a Draft Moment
+::: {.caption}
+Made-up numbers: 62% and 65%.
+:::
 
-This is not a performance contest. It is a structured way to test whether the Doc 1 argument is legible to another reader.
+::: {.notes}
+2 min. The first axis starts at 60. Bars must start at zero, because we compare their length. Ask them to look for this in the news this week. If an AI tool draws your chart, check the axis first.
+:::
 
-Good peer review helps the presenter revise. Good presenting helps the peer reviewer understand what rigorous research communication looks like.
+## Three Sketches {.activity}
+
+::: {.time}
+18 minutes, pen and paper
+:::
+
+Take **one finding** from your project. No findings yet? Use your plane numbers.
+
+1. Draw it **three different ways**. **Two minutes each.** Ugly is fine.
+2. Swap with someone from another group. **Don't explain anything.**
+3. They write under each one: *"I think the point is…"*
+4. Keep the one that worked. Give it a **title that says the point**.
+
+::: {.notes}
+Keep time strictly; the third sketch is usually the best. Example title: "People chose shade, not benches" instead of "Seating chart".
+:::
+
+## Our Example, Finished
+### People choose shade, not benches
+![](assets/figures/seats.svg){fig-alt="Bar chart. Steps in shade 118 people, ledge under the tree 71, one shaded bench 19, five sunny benches 4." width="780"}
+
+::: {.caption}
+People counted sitting, every ten minutes, four lunch times. Made-up numbers.
+:::
+
+::: {.look}
+Title, labels, how it was counted. What is still missing?
+:::
+
+::: {.notes}
+2 min. Missing: which month, what weather, and how many seats each place has. The same people may be counted twice, because we count seats every ten minutes. Say that in the paper.
+:::
+
+## Break {.photo background-image="assets/cases/s11-hk-ac-wall.jpg" background-size="cover" background-position="60% 50%" aria-label="Old white Hong Kong apartment wall with many windows and air conditioners."}
+
+::: {.place}
+Hong Kong
+:::
+
+Ten minutes. Then you argue about an escalator.
+
+::: {.look}
+Count something in this picture. What sentence could you write with it?
+:::
+
+::: {.credit}
+Image: [Dan Riñon](https://commons.wikimedia.org/wiki/File:Hong_Kong_%28Unsplash_IOE3kREzq08%29.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+:::
+
+::: {.notes}
+For example: "There are about as many air conditioners as window groups." Then ask how sure they are, and what is outside the frame.
+:::
+
+## Success Or Failure? {.photo background-image="assets/cases/w1-midlevels.jpg" background-size="cover" background-position="50% 50%" aria-label="A long covered outdoor escalator going uphill between buildings."}
+
+::: {.place}
+Central–Mid-Levels escalators, Hong Kong, opened 1993
+:::
+
+Built to **cut car traffic** on the hill. It went far over budget. A later study found **no obvious drop** in traffic, and the government's auditor criticized it. In its first years it carried about **34,000** trips a day. By 2024, about **99,000**.
+
+::: {.credit}
+Image: [Mx. Granger](https://commons.wikimedia.org/wiki/File:Inside_the_Central-Mid-Levels_escalators.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/Central%E2%80%93Mid-Levels_escalators).
+:::
+
+::: {.notes}
+2 min to read. Ask which of these numbers you would trust most, and why.
+:::
+
+## Take A Side {.activity}
+
+::: {.time}
+18 minutes
+:::
+
+Two debates at once, in two corners. In each one, **half say it failed, half say it worked**. You don't choose your side.
+
+1. Five minutes: find your **three best pieces of evidence**.
+2. Each side speaks for two minutes. Then one minute to answer.
+3. **Change sides** if you were convinced. Tell us which evidence moved you.
+
+::: {.look}
+It is 1996. Would you build another one?
+:::
+
+::: {.notes}
+The point: the answer depends on the question you test. Less traffic? It failed. A useful way to walk? It worked. Other evidence they may find: shops, rents, tourists, older people on the hill, and the later escalators at other sites.
+:::
+
+## From Evidence To Decision
+> **Because we found** that people choose shade over benches,
+>
+> **we should** put shade on one sunny bench before buying new ones.
+>
+> **We will know it worked if** that bench fills as early as the shaded one,
+>
+> **and we are still not sure** what happens in winter.
+
+::: {.key}
+A decision without the last two lines is only an opinion.
+:::
+
+## Write Yours {.activity}
+
+::: {.time}
+10 minutes, activity sheet 11
+:::
+
+Write your **four lines**. Then read them to a partner, who asks only: **"How do you know?"**
+
+::::: {.cards}
+
+:::: {}
+**Sure**
+
+"We found…"
+::::
+
+:::: {}
+**Fairly sure**
+
+"This suggests…"
+::::
+
+:::: {}
+**Not sure**
+
+"It may be that…"
+::::
+:::::
+
+::: {.caption}
+Frontier project? Because we found…, **we now know**…, **the next question is**…, and we are still not sure…
+:::
+
+::: {.notes}
+Frontier students can use the version in the small print. Walk around and ask the same question yourself: how do you know?
+:::
+
+## Doc 1: The Full Story
+**1,500 to 2,000 words, three figures or more.** Due **one week after our last class**, 15%.
+
+| Already done | Still to do |
+|---|---|
+| Question *(Doc 0)* | Findings, with your best sketch from today |
+| Background *(Doc 0.1)* | So what? *(your four lines)* |
+| Method *(Doc 0.2)* | Limits, and looking back |
+
+::: {.key}
+You have already written half of it.
+:::
+
+::: {.notes}
+4 min. No separate written draft: Demo Day is the draft. Reuse your own text and improve it.
+:::
+
+## Demo Day: Your Four-Minute Story
+![](assets/figures/four-minutes.svg){fig-alt="A bar in six parts. What I saw 35 seconds, my question 25, what was known 35, what I did 45, what I found 55, so what 45."}
+
+- You stand at a table with **one poster or laptop** and **one real thing**: your tool, your sketch, your data sheet.
+- Visitors come to you. You tell your story **five times**. It gets better each time.
+- **So what:** also say what you still don't know.
+
+::: {.notes}
+4 min. Ten people show in each round. Draw names for the two rounds now. Tell nervous students that they talk to one or two visitors, never to the whole room.
+:::
+
+## Before Demo Day
+- **Make your table:** one poster (A3 is enough) or at most four slides, and one real thing.
+- **Practice** twice with a friend and a timer. Four minutes.
+- **Want to make charts on a computer?** Try the [course notebook](https://colab.research.google.com/github/clementinec/desn2003/blob/main/DataVisualization_Notebook.ipynb), or any tool you know. A clean hand drawing is also fine.
+
+::: {.caption}
+Extra template: [Research to Decision Canvas (PDF)](data/research_to_decision_canvas.pdf).
+:::

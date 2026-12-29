@@ -1,968 +1,408 @@
 ---
-title: "DESN2003: Research for Innovation"
-subtitle: "Week 6: Methods II — Quantitative & Mixed Methods"
+title: "Choose A Method, Do No Harm"
+subtitle: "DESN2003 Research for Innovation, Week 6"
 author: "Dr. Hongshan Guo"
 format:
   revealjs:
+    theme: [default, desn.scss]
+    slide-level: 2
     slide-number: true
-    theme: simple
-    width: 1600
-    height: 1200
-    embed-resources: true
-    incremental: true
     center: true
-    footer: "DESN2003 Research for Innovation"
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
+    preview-links: auto
 ---
 
-# Carrying On {background-color="#4ECDC4"}
+## Nobody Asked Them
 
-## Last Week → This Week
+::::: {.side}
 
-::: {.columns}
-::: {.column width="50%"}
-**Week 5 gave you the "why" toolkit**
+:::: {}
 
-- Interviews, observation, ethnography
-- Rich, descriptive data
-- Understanding motivations and experiences
-- *"I now know how to explore my question in depth"*
+::: {.big}
+689,003
 :::
 
-::: {.column width="50%"}
-**Week 6 adds the "how much" toolkit**
+In 2012, Facebook changed the news feeds of 689,003 people for one week. The company wanted to know **if moods spread**.
 
-- Surveys, experiments, A/B tests
-- Numerical, measurable data
-- Testing patterns at scale
-- *"I now know how to validate what I found"*
+::: {.look}
+Is that OK? Stand on the left for yes, on the right for no.
 :::
-:::
-
-. . .
-
-By the end of today, you'll have the full methods toolkit — qual, quant, and how to combine them. This is the last piece before you start actually *doing* your research.
-
----
-
-## Where You Should Be Right Now
-
-::: {.callout-important icon=false}
-## Week 6 Checkpoint
-
-**You should have:**
-
-1. A research question you're committed to (refined since W4)
-2. A sense of whether your approach is qualitative, quantitative, or mixed (from W5)
-3. Doc 0.1 ready to submit (due today!)
-
-**Feeling behind?** That's okay — Doc 0.1 is v0.2 of your thinking. It doesn't need to be perfect. Submit your best current version and keep improving it for Doc 1.
-:::
-
----
-
-## Doc 0.1: Literature Review — Due Today
-
-::: {.callout-warning icon=false}
-## Tuesday, Mar 3, 12:00 PM noon
-
-Submit before class ends if you haven't already.
-:::
-
-Quick reminder on the synthesis pattern from last week:
-
-::: {.nonincremental}
-- **Theme first, then sources as evidence** — not paper-by-paper summaries
-- Show what's **known**, what **methods** others used, and where the **gaps** remain
-- This is v0.2 — you'll upgrade it for Doc 1 after you learn more
-:::
-
----
-
-## Today's Focus
-
-::: {.nonincremental}
-1. **Quantitative Methods Overview** — When numbers matter
-2. **Survey Design** — Creating effective questionnaires
-3. **Experimental Methods** — Testing cause and effect
-4. **Mixed Methods** — Combining qual and quant
-5. **Activity: Design Your Data Collection**
-6. **Co-Design Challenge** — Build our mid-semester pulse check survey together
-:::
-
----
-
-## Learning Objectives
-
-By the end of this session, you will be able to:
-
-::: {.incremental}
-1. **Identify** when quantitative methods are appropriate for your research question
-2. **Design** survey questions that avoid common pitfalls
-3. **Understand** the logic of experimental design and A/B testing
-4. **Plan** a mixed-methods approach that leverages both qual and quant strengths
-:::
-
-# Quantitative Methods Overview {background-color="#A8DADC"}
-
-## When Do You Need Numbers?
-
-Quantitative research is appropriate when you need to:
-
-::: {.incremental}
-- **Measure** the frequency, magnitude, or distribution of something
-- **Compare** groups or conditions systematically
-- **Test** whether a relationship or difference is "real" (statistically)
-- **Generalize** findings to a larger population
-- **Validate** something you discovered qualitatively
-:::
-
-. . .
-
-::: {.callout-note icon=false}
-## The Key Question
-"How many?" or "How much?" → Quantitative
-
-"Why?" or "How does it work?" → Qualitative (or start there first)
-:::
-
----
-
-## Common Quantitative Methods
-
-| Method | What It Does | Best For |
-|--------|--------------|----------|
-| **Survey/Questionnaire** | Collects self-reported data from many people | Measuring attitudes, behaviors, demographics at scale |
-| **Experiment** | Manipulates variables to test causation | Testing if an intervention causes an effect |
-| **A/B Test** | Compares two versions with random assignment | Testing design changes in real products |
-| **Analytics/Log Analysis** | Examines behavioral data from systems | Understanding actual usage patterns |
-| **Correlation Study** | Measures relationships between variables | Identifying what goes together (not causation) |
-
----
-
-## Real Paper Example: Survey Research
-
-::: {.callout-note icon=false}
-## Exploring the Impact of Publicness of Public Space in Hong Kong
-
-**Paper:** [Exploring the Impact of the Publicness of Public Space in Hong Kong: A Structural Equation Modelling Approach](https://www.mdpi.com/2073-445X/14/1/91) (Land, 2025)
-
-**Method:** Two questionnaire surveys (n=305) measuring five impact dimensions: effectiveness, fairness, sense of ease, meaningfulness, friendliness
-
-**What makes it work:**
-- Clear conceptual framework (publicness → impacts)
-- Rigorous statistical analysis (SEM)
-- Specific context (HK public spaces)
-- Actionable findings for urban designers
-:::
-
-Survey research can be publishable — but you need clear constructs and proper analysis.
-
----
-
-## Quantitative Data Types
-
-::: {.columns}
-::: {.column width="50%"}
-### Categorical (Nominal/Ordinal)
-
-**Nominal:** Categories without order
-- Gender, nationality, device type
-
-**Ordinal:** Categories with order
-- Likert scales (strongly disagree → strongly agree)
-- Education level, satisfaction ranking
-:::
-
-::: {.column width="50%"}
-### Numerical (Interval/Ratio)
-
-**Interval:** Equal intervals, no true zero
-- Temperature, dates
-
-**Ratio:** Equal intervals, true zero
-- Age, time on task, number of errors, revenue
-:::
-:::
-
-. . .
-
-::: {.callout-tip icon=false}
-## Why This Matters
-Your data type determines what statistics you can use. You can't calculate a meaningful average of "device type," but you can count frequencies.
-:::
-
-# Survey Design {background-color="#FFE66D"}
-
-## Your Toolkit for This Section
-
-::: {.callout-tip icon=false}
-## Grab This Now
-
-**[Survey Design Checklist (PDF)](data/survey_design_checklist.pdf)** — Bias checks, Likert scale guidance, sample size rules of thumb. Keep it open as we go through this section — you'll use it in the activity later. Page 1 is blank, page 2 is a worked example.
-:::
-
----
-
-## Surveys: Power and Pitfalls
-
-::: {.columns}
-::: {.column width="50%"}
-**Strengths:**
-
-- Reach many people efficiently
-- Standardized data collection
-- Can cover diverse topics
-- Relatively low cost
-- Anonymous → more honest?
-:::
-
-::: {.column width="50%"}
-**Limitations:**
-
-- Self-report bias (what people say ≠ what they do)
-- Question wording matters enormously
-- Low response rates common
-- Can't probe deeper
-- Misses context
-:::
-:::
-
----
-
-## Types of Survey Questions
-
-::: {.columns}
-::: {.column width="50%"}
-### Closed-Ended
-
-**Dichotomous:** Yes/No, True/False
-
-**Multiple Choice:** Select one option
-
-**Checkbox:** Select all that apply
-
-**Likert Scale:** Agreement/frequency rating
-
-**Ranking:** Order items by preference
-:::
-
-::: {.column width="50%"}
-### Open-Ended
-
-**Free text:** Short answer or paragraph
-
-- Richer data but harder to analyze
-- Good for "other" options
-- Use sparingly in large surveys
-:::
-:::
-
-. . .
-
-::: {.callout-note icon=false}
-## For Analysis
-Closed-ended → Easy to quantify, compare, graph
-
-Open-ended → Requires coding/thematic analysis (essentially qualitative data)
-:::
-
----
-
-## Designing Good Survey Questions
-
-::: {.columns}
-::: {.column width="50%"}
-**Do:**
-
-- Keep questions short and clear
-- Ask one thing at a time
-- Use neutral wording
-- Provide balanced response options
-- Include "N/A" or "Don't know" when appropriate
-- Pilot test with real users
-:::
-
-::: {.column width="50%"}
-**Don't:**
-
-- Use jargon or technical terms
-- Ask leading questions
-- Use double negatives
-- Assume knowledge
-- Force answers (when respondent may not have opinion)
-- Make surveys too long
-:::
-:::
-
----
-
-## Common Survey Mistakes
-
-::: {.columns}
-::: {.column width="50%"}
-### Leading Question
-
-"Don't you agree that our new feature is helpful?"
-
-**Better:** "How helpful do you find the new feature?"
-
-### Double-Barreled
-
-"How satisfied are you with the speed and design of the app?"
-
-**Better:** Ask about speed and design separately
-:::
-
-::: {.column width="50%"}
-### Loaded Language
-
-"How often do you waste time on social media?"
-
-**Better:** "How much time do you spend on social media daily?"
-
-### Unclear Scale
-
-"Rate your experience: Good / Bad"
-
-**Better:** 5-point scale with labeled endpoints
-:::
-:::
-
----
-
-## Likert Scales: Best Practices
-
-::: {.callout-note icon=false}
-## Standard 5-Point Agreement Scale
-1. Strongly disagree
-2. Disagree
-3. Neither agree nor disagree
-4. Agree
-5. Strongly agree
-:::
-
-**Tips:**
-
-::: {.incremental}
-- Use odd numbers (5 or 7) to allow neutral midpoint
-- Label all points, not just endpoints
-- Keep scale direction consistent throughout survey
-- Consider whether midpoint is meaningful for your question
-- 7-point scales capture more nuance; 5-point is simpler
-:::
-
----
-
-## Anti-Patterns: How Quantitative Research Goes Wrong
-
-::: {.columns}
-::: {.column width="50%"}
-### Survey Mistakes
-
-- **50 responses from friends** — not representative
-- **Leading questions** — get the answer you want, learn nothing
-- **Too long** — response quality drops after 10 minutes
-- **No pilot test** — ambiguous questions you didn't catch
-:::
-
-::: {.column width="50%"}
-### Analysis Mistakes
-
-- **Correlation ≠ causation** — finding patterns doesn't explain them
-- **p-hacking** — running tests until something is "significant"
-- **Ignoring effect size** — statistically significant but practically meaningless
-- **Cherry-picking results** — only reporting what supports your hypothesis
-:::
-:::
-
-. . .
-
-::: {.callout-warning icon=false}
-## The Worst Anti-Pattern
-**"My survey got 200 responses!"** — From whom? How did you recruit them? Are they representative of the population you're studying?
-:::
-
----
-
-## Survey Flow & Structure
-
-::: {.callout-tip icon=false}
-## A Logical Survey Structure
-
-1. **Introduction:** Purpose, time estimate, confidentiality
-2. **Screening questions:** Verify respondent eligibility
-3. **Easy warm-up questions:** Build engagement
-4. **Core questions:** The heart of your research
-5. **Sensitive/demographic questions:** At the end (reduces drop-off)
-6. **Thank you:** Appreciation, contact info for questions
-:::
-
-**Length matters:** Aim for 5-10 minutes max. Every additional question increases drop-off.
-
-# Experimental Methods {background-color="#4ECDC4"}
-
-## The Logic of Experiments
-
-::: {.callout-important icon=false}
-## Causation vs. Correlation
-
-**Correlation:** X and Y tend to go together (doesn't prove X causes Y)
-
-**Causation:** X actually produces Y (requires experimental control)
-
-Experiments let you make **causal claims** by manipulating one variable and measuring its effect.
-:::
-
----
-
-## Basic Experimental Design
-
-::: {.columns}
-::: {.column width="50%"}
-### Key Elements
-
-1. **Independent Variable (IV):** What you manipulate (e.g., button color)
-
-2. **Dependent Variable (DV):** What you measure (e.g., click rate)
-
-3. **Control Group:** Receives no treatment or standard treatment
-
-4. **Treatment Group:** Receives the intervention
-
-5. **Random Assignment:** Participants randomly placed in groups
-:::
-
-::: {.column width="50%"}
-### Why This Works
-
-- Random assignment distributes other variables evenly
-- Only difference between groups is the IV
-- If DV differs between groups → IV likely caused it
-- Statistical tests confirm if difference is "real" or chance
-:::
-:::
-
----
-
-## A/B Testing: Experiments in Product
-
-::: {.callout-note icon=false}
-## A/B Test Basics
-
-**Version A (Control):** Existing design
-
-**Version B (Treatment):** New design
-
-**Users randomly assigned** to A or B
-
-**Measure:** Key metric (conversion, engagement, time on task)
-
-**Analyze:** Is the difference statistically significant?
-:::
-
-**This is experimental design applied to real products at scale.**
-
----
-
-## A/B Testing Process
-
-::: {.nonincremental}
-1. **Hypothesis:** "Changing X will improve metric Y"
-
-2. **Design:** Create Version A and Version B (differ only in X)
-
-3. **Sample Size:** Calculate needed sample for statistical power
-
-4. **Randomize:** Assign users randomly to A or B
-
-5. **Run:** Let test run until you have enough data
-
-6. **Analyze:** Compare metrics, calculate statistical significance
-
-7. **Decide:** If significant, implement winner; if not, iterate
-:::
-
----
-
-## When A/B Testing Works (and Doesn't)
-
-::: {.columns}
-::: {.column width="50%"}
-**Good for:**
-
-- Testing small, specific changes
-- When you have high traffic/volume
-- Binary decisions (which is better?)
-- Measurable outcomes
-:::
-
-::: {.column width="50%"}
-**Not good for:**
-
-- Understanding *why* something works
-- Low-traffic situations
-- Complex, multi-variable changes
-- Brand-new products (no baseline)
-:::
-:::
-
-. . .
-
-::: {.callout-tip icon=false}
-## Complement with Qualitative
-A/B test shows *that* B is better. Interviews/observations explain *why*.
-:::
-
-# Mixed Methods {background-color="#A8DADC"}
-
-## Why Mix Methods?
-
-::: {.columns}
-::: {.column width="50%"}
-**Qualitative Alone:**
-
-- Rich understanding of "why"
-- But: Limited generalizability
-- But: "How common is this?"
-:::
-
-::: {.column width="50%"}
-**Quantitative Alone:**
-
-- Measures "how much/how many"
-- But: Misses the "why"
-- But: May miss unexpected findings
-:::
-:::
-
-. . .
-
-::: {.callout-important icon=false}
-## Mixed Methods = Best of Both
-- Qualitative explores → Quantitative validates
-- Quantitative identifies → Qualitative explains
-- Triangulation increases confidence
-:::
-
----
-
-## Common Mixed Methods Designs
-
-::: {.columns}
-::: {.column width="50%"}
-### Sequential Exploratory
-
-**Qual → Quant**
-
-1. Interviews explore the problem
-2. Themes inform survey design
-3. Survey tests how widespread themes are
-
-*Use when:* You don't know enough to design a survey yet
-:::
-
-::: {.column width="50%"}
-### Sequential Explanatory
-
-**Quant → Qual**
-
-1. Survey/analytics identify a pattern
-2. Interviews explain why the pattern exists
-3. Rich understanding of the numbers
-
-*Use when:* You see something in data but don't know why
-:::
-:::
-
----
-
-## Mixed Methods in Action
-
-::: {.callout-note icon=false}
-## Example: Studying AI Tool Adoption
-
-**Phase 1 (Qualitative):**
-Interview 10 students about their AI tool experiences → Identify themes: "time-saving," "uncertainty about accuracy," "guilt about using it"
-
-**Phase 2 (Quantitative):**
-Survey 200 students using questions based on themes → Find: 65% report time-saving, 78% express accuracy concerns, 45% report guilt
-
-**Result:**
-Rich understanding (Phase 1) + Prevalence data (Phase 2)
-:::
-
----
-
-## Real Paper Example: Computational + Qualitative
-
-::: {.callout-note icon=false}
-## Voice From the City: Public Sentiments Across Urban Open Spaces
-
-**Paper:** [Voice From the City: Public Sentiments Across Different Types of Urban Open Spaces in Hong Kong](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5554296) (SSRN, 2025)
-
-**Method:**
-- **Quantitative:** Sentiment analysis and NLP on public comments
-- **Qualitative:** Thematic analysis of comment content
-- **Spatial:** GIS mapping of sentiment across space types
-
-**What makes it work:**
-- Novel data source (public sentiment data)
-- Mixed methods triangulation
-- Connects computational analysis to design implications
-- Specific to HK context
-:::
-
-Computational methods + qualitative interpretation = publishable research.
-
----
-
-## Choosing Your Approach
-
-| Your Situation | Recommended Approach |
-|---------------|---------------------|
-| "I don't know what's happening" | Start qualitative, then quantify |
-| "I see a pattern but don't understand it" | Start quantitative, then explain with qual |
-| "I need both depth and breadth" | Concurrent or sequential mixed methods |
-| "I need to test a specific hypothesis" | Quantitative (experiment or survey) |
-| "I need to understand complex experiences" | Qualitative (interviews, ethnography) |
-
-# Activity: Design Your Data Collection {background-color="#FFE66D"}
-
-## Your Task (20 minutes)
-
-**Based on your research question and method thinking from Week 5:**
-
-::: {.nonincremental}
-1. **Decide:** Would quantitative methods help answer your question? What about mixed methods?
-
-2. **Design ONE of the following:**
-
-   **Option A: Survey Questions** (use the **[Survey Design Checklist (PDF)](data/survey_design_checklist.pdf)** as your guide)
-
-   - Draft 5 survey questions related to your research
-   - Include at least one Likert scale question
-   - Run each question through the checklist's bias checks
-
-   **Option B: Data Collection Plan**
-   - What data do you need?
-   - Who will you collect it from?
-   - What method(s) will you use?
-   - Qual first? Quant first? Both?
-
-3. **Identify:** What are the limitations of your approach?
-:::
-
----
-
-## Share & Feedback (10 minutes)
-
-**Exchange with a neighbor:**
-
-::: {.nonincremental}
-- Review their survey questions OR data collection plan
-- Check for: Clarity, bias, feasibility
-- For surveys: Are questions leading? Double-barreled? Clear?
-- For plans: Does the method match the question?
-:::
-
-. . .
-
-**Give one specific suggestion for improvement.**
-
----
-
-## Debrief
-
-::: {.incremental}
-- Who designed survey questions? What was hardest?
-- Who planned a mixed methods approach? How will you sequence them?
-- What limitations did you identify in your own approach?
-- How will your literature review (Doc 0.1) inform your final method choice?
-:::
-
-# Looking Ahead {background-color="#457B9D"}
-
-## Your Methods Journey
-
-::: {.callout-note icon=false}
-## Where You Are Now
-
-**You have:**
-- A research question (Week 4)
-- Understanding of qualitative methods (Week 5)
-- Understanding of quantitative & mixed methods (Today)
-- A literature review showing what others have done (Doc 0.1)
-
-**Coming up:**
-- Week 7: Analysis — How do you make sense of the data you collect?
-- Doc 0.2: Collecting Evidence — Your actual data collection plan
-:::
-
----
-
-## From Methods to Evidence
-
-::: {.columns}
-::: {.column width="50%"}
-**Doc 0.2: Collecting Evidence**
-
-Due: Week 10 (Apr 14)
-
-- Your methodology section
-- What data will you collect?
-- What method will you use?
-- How will you analyze it?
-- What are the limitations?
-:::
-
-::: {.column width="50%"}
-**Use the next few weeks to:**
-
-- Refine your method based on Doc 0.1 feedback
-- Start planning logistics (who to interview, what to survey)
-- Consider ethics and access
-- Think about your analysis approach
-:::
-:::
-
----
-
-## Connecting It All
-
-::: {.callout-important icon=false}
-## The Research Logic Chain
-
-**Question:** "How do [population] experience [phenomenon]?"
-
-↓
-
-**Method:** Interviews (if exploring) or Survey (if measuring prevalence)
+::::
 
-↓
+:::: {}
+![](assets/figures/two-feeds.svg){fig-alt="Drawing of two phones. One hides happy posts, the other hides sad posts."}
 
-**Data:** Transcripts (qual) or Responses (quant)
+::::
+:::::
 
-↓
-
-**Analysis:** Thematic analysis (qual) or Statistics (quant)
-
-↓
-
-**Findings:** Themes with quotes OR Percentages with significance tests
-
-Your method choice shapes everything downstream.
-:::
-
-# Key Takeaways {background-color="#457B9D"}
-
-## What We Learned Today
-
-::: {.nonincremental}
-1. **Quantitative methods** measure "how much/how many" — use when you need numbers, comparisons, or generalization
-
-2. **Survey design** requires careful attention to wording — avoid leading, double-barreled, and biased questions
-
-3. **Experiments** allow causal claims through manipulation and random assignment — A/B tests are experiments in product settings
-
-4. **Mixed methods** combine qual and quant strengths — explore then validate, or identify then explain
-
-5. **Method follows question** — choose based on what you need to know, not what seems easiest
-
-6. **Triangulation builds confidence** — multiple methods pointing to the same finding strengthens your conclusions
-:::
-
----
-
-## The Bridge
-
-::: {.columns}
-::: {.column width="50%"}
-**Today (Week 6)**
-
-Methods II: Quantitative & Mixed
-
-- Surveys, experiments, A/B tests
-- Combining qual and quant
-- Doc 0.1 due!
-:::
-
-::: {.column width="50%"}
-**Next Week (Week 7)**
-
-Analysis: Making Sense of Data
-
-- How do you analyze qualitative data?
-- How do you analyze quantitative data?
-- From data to findings
-:::
-:::
-
-. . .
-
-**Your research journey:**
-
-Instinct → Gap → Landscape → Question → **Methods** → Evidence → Analysis → Paper
-
----
-
----
-
-## The Slide to Screenshot
-
-::: {.r-fit-text}
-**Correlation is not causation.**
-
-**50 friends is not a sample.**
-
-**"Statistically significant"**
-
-**is not the same as "meaningful."**
-:::
-
-. . .
-
-Numbers lie all the time. Your job is to catch them.
-
----
-
-# Co-Design Challenge: Build Our Pulse Check {background-color="#FFE66D"}
-
-## You Just Learned Survey Design. Now Use It. (15 min)
-
-::: {.callout-important icon=false}
-## The Brief
-
-We're halfway through. The second half of this course — evidence gathering, analysis, synthesis, your final paper — is still ahead of us.
-
-**I want to know two things:**
-
-1. What's landed so far — what's working, what's not
-2. **What do you actually want to learn in the remaining weeks** — what skills, what support, what would make this course worth your time
-
-You've been learning survey design all session. So you're building this instrument yourselves. Here's a shared Google Doc with a starter draft. Improve it.
-:::
-
----
-
-## The Shared Doc
-
-::: {.callout-note icon=false}
-## Open the Link on Screen
-
-The doc has **5 question slots:**
-
-- **3 are pre-filled** with rough drafts that have deliberate problems — fix them
-- **2 are blank** — write new questions, but note the prompts:
-  - Slot 4 is tagged **"Forward-looking"** — this question should ask about what students want from the *remaining* weeks
-  - Slot 5 is tagged **"Open"** — your group decides what's worth asking
-
-Each question needs: question text, question type (Likert / open / multiple choice), and response options if applicable.
-:::
-
-. . .
-
-**Constraints:**
-
-::: {.nonincremental}
-- Exactly **5 questions** total (no scope creep — you know why)
-- At least **one Likert scale** and at least **one open-ended**
-- Must be **completable in under 3 minutes**
-- Must pass the anti-pattern check from today's lecture
-:::
-
----
-
-## How This Works (15 min total)
-
-::: {.nonincremental}
-**1. Open the doc and claim a question (2 min)**
-
-- Groups of 3-4 — each group picks one question slot to own
-- If a slot already has a starter draft, your job is to fix it
-- If it's blank, your job is to write it
-
-**2. Draft and revise in the doc (5 min)**
-
-- Write directly in the shared doc — you can see each other's work in real time
-- Use the [Survey Design Checklist (PDF)](data/survey_design_checklist.pdf) to check your question
-- If you see a problem in another group's question, leave a comment — that's peer review
-
-**3. Class review on screen (5 min)**
-
-- We project the doc and walk through all 5 questions together
-- Anti-pattern check: leading? double-barreled? vague? loaded?
-- Final tweaks as a class
-
-**4. Fill it out (3 min)**
-
-- I transfer the final 5 questions to a Google Form (pre-built template, takes 1 min)
-- You fill it out immediately — anonymous
-:::
-
----
-
-## The Starter Questions (Deliberately Imperfect)
-
-::: {.callout-warning icon=false}
-## These Are in the Doc — Can You Spot the Problems?
-
-**Q1:** "Don't you agree that the lectures are well-organized?"
-
-**Q2:** "How satisfied are you with the pace and difficulty of the course?"
-
-**Q3:** "Rate the course: Good / Okay / Bad"
-:::
-
-. . .
-
-::: {.nonincremental}
-- Q1 is **leading** — presupposes agreement
-- Q2 is **double-barreled** — pace and difficulty are two different things
-- Q3 has an **unbalanced scale** — no neutral, only 3 points, vague labels
-:::
-
-**Fix them. You know how — we just covered this.**
-
----
-
-## After We're Done
-
-::: {.callout-important icon=false}
-## What Just Happened
-
-You spotted bias in existing questions, rewrote them using design principles, wrote new questions from scratch, peer-reviewed each other's work in real time, and deployed a real survey instrument — in 15 minutes.
-
-That's the survey research cycle in miniature.
-
-But the bigger point: **this survey isn't about evaluating me. It's about you telling me what you need.** The second half of this course is not locked in. If you want more hands-on workshop time, more examples from industry, more feedback on drafts, more time on a specific method — this is how you say so.
-
-You have agency in what happens next. Use it.
-:::
-
----
-
-## Questions?
-
-::: {.r-fit-text}
-Let's discuss!
+::: {.caption}
+Kramer, Guillory and Hancock (2014), [*PNAS*](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473). The drawing is ours.
 :::
-
-**Office hours:** By appointment
-
-**Next week:** Know Your Client — Professional Discovery & Thematic Analysis
-
-**Doc 0.2 due:** Week 10 (Apr 14)
 
 ::: {.notes}
-- Check: Has everyone submitted Doc 0.1?
-- Co-design pulse check: have a blank Google Form ready to build live
-- Keep the class to 5 final questions — resist scope creep
-- If short on time, have 3 backup questions pre-written that you can offer
-  as "starter" options (e.g., one Likert on overall satisfaction, one open-ended
-  on what's confusing, one on what would help most). Groups can improve these
-  or replace them entirely.
-- The point is that students practice survey design on something real —
-  even if the final questions are similar to what you'd have written yourself
-- Encourage thinking about methods as they await Doc 0.1 feedback
-- Remind them that method choice will be refined based on lit review insights
+Bring: activity sheet 6, a red, a yellow and a green card for each group.
+
+Plan for 108 minutes. Opening: 7. Why rules exist and the HKU rule: 11. Committee: 20. Break: 10. Two clinics: 5. Question clinic: 20. Methods and match: 16. Plan: 9. Doc 0 and homework: 10.
+
+5 min. Let both sides speak. Then add: the paper said people had agreed by accepting Facebook's data policy. The journal later published a note saying it was concerned about consent. Ask if anyone has read a data policy.
+:::
+
+## Why We Have Rules {.photo background-image="assets/cases/d-tuskegee.jpg" background-size="cover" background-position="50% 40%" aria-label="Color photograph. A man in a white shirt draws blood from a Black man outdoors while two other men stand close by."}
+
+::: {.place}
+Tuskegee study, Alabama, USA, 1932 to 1972
+:::
+
+US health officials followed 600 Black men, 399 of them with syphilis. They never told the men they had it. When penicillin became the standard treatment, they did not offer it.
+
+::: {.look}
+What should the men have been told?
+:::
+
+::: {.credit}
+Image: [US National Archives](https://commons.wikimedia.org/wiki/File:Tuskegee_study.jpg), public domain. Cropped. Facts: [CDC](https://www.cdc.gov/tuskegee/about/timeline.html) and [Wikipedia](https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study).
+:::
+
+::: {.notes}
+3 min. Be quiet and factual here. The men were told they had "bad blood". A newspaper story ended the study in 1972. The rules universities use today grew partly out of this case. Design research is rarely this serious, but the promises are the same.
+:::
+
+## Four Promises
+
+::::: {.cards .four}
+
+:::: {}
+**Ask first**
+
+People know what this is, and can say no or stop.
+::::
+
+:::: {}
+**Do no harm**
+
+Nobody is worse off, upset or embarrassed.
+::::
+
+:::: {}
+**Keep it private**
+
+No names, no faces, nothing that points to one person.
+::::
+
+:::: {}
+**Be fair**
+
+Don't choose people only because they are easy to reach or can't refuse.
+::::
+:::::
+
+## The HKU Rule
+No information may be collected **from people** for your project until the project is **approved**. Approval usually takes about **three weeks**.
+
+| You can usually start now | Approval first |
+|---|---|
+| Measuring things, light, sound or heat | Interviews and surveys |
+| Testing objects yourself | Testing on other people |
+| Books, maps, archives, open data | Anything that shows who someone is |
+
+::: {.key}
+Watching or counting people? Not sure? **Ask first.** I decide with you, and I send the application for you.
+:::
+
+::: {.caption}
+[HKU guidelines (PDF)](data/guidelines.pdf) and [application form (DOCX)](data/ethical-approval-application-form.docx).
+:::
+
+::: {.notes}
+4 min. Under the HKU guideline, the tutor in charge judges whether an undergraduate project needs approval, completes the application for the student, and sends it to the Head of Department. The guideline lists observation as a way of collecting data, so students bring any plan to watch or count people to you. Class exercises are practice and stay in class.
+:::
+
+## You Are The Committee {.activity}
+
+::: {.time}
+15 minutes, in groups of four
+:::
+
+Decide each case: **approve**, **change** or **stop**. One person must argue against the group.
+
+1. Film students at the canteen from the balcony, to study queues.
+2. Survey classmates about sleep, with a name on each form.
+3. Measure light and noise at 20 library desks.
+4. Interview your own grandmother about her kitchen.
+5. Hide the lift buttons for an hour and watch what people do.
+
+::: {.notes}
+Give each group a red, a yellow and a green card, or use hands. All groups show at the same moment, then discuss the ones that disagree.
+:::
+
+## One Way To Decide
+| Case | Decision | Why |
+|---|---|---|
+| **1.** Film the canteen | Change | Faces. Could you count or sketch instead? |
+| **2.** Sleep survey | Change | Why do you need names? |
+| **3.** Library desks | Approve | No people involved. Still ask the library |
+| **4.** Grandmother | Change | Can she really say no to you? Ask first, in writing |
+| **5.** Hide the buttons | Stop | Someone may need that lift |
+
+::: {.key}
+Cases 1, 2 and 4 **still need approval** before you start. Changing a plan is almost always better than giving up.
+:::
+
+::: {.notes}
+5 min. These are discussion answers, not official rulings.
+:::
+
+## Break {.photo background-image="assets/cases/d-lab.jpg" background-size="cover" background-position="50% 50%" aria-label="A person at a desk in an empty blue-gray room, with cameras in the corners of the ceiling."}
+
+::: {.place}
+A usability lab in Munich, 2000
+:::
+
+Ten minutes. Need approval? Come and talk to me now.
+
+::: {.look}
+Would you act normally in this room?
+:::
+
+::: {.credit}
+Image: [Andreas Bohnenstengel](https://commons.wikimedia.org/wiki/File:Usability_Lab_02.jpg), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en). Cropped.
+:::
+
+::: {.notes}
+There are cameras in both corners. People come here to test websites and devices, and they know they are being watched.
+:::
+
+## Two Clinics In One Hospital
+![](assets/figures/two-clinics.svg){fig-alt="Line chart. The share of mothers who died of fever is higher in the First Clinic than in the Second Clinic every year from 1841 to 1846."}
+
+::: {.look}
+Mothers dying of fever after birth, Vienna. What would you ask?
+:::
+
+::: {.caption}
+Data: [Ignaz Semmelweis](https://en.wikipedia.org/wiki/Ignaz_Semmelweis), who worked in the First Clinic.
+:::
+
+::: {.notes}
+3 min. Collect questions and write them on the board without comment. Good ones compare the clinics: What is different? Who works there? The obvious answer was crowding, but the Second Clinic was more crowded.
+:::
+
+## He Asked What Was Different
+In the First Clinic, the doctors also did **autopsies**. In the Second, midwives did not. In May 1847, he made the doctors wash their hands with a chlorine solution.
+
+::: {.big}
+11.4% → 1.3%
+:::
+
+In 1846, 11.4% of mothers in the First Clinic died. In 1848, the first full year of handwashing, it was **1.3%**.
+
+::: {.key}
+A good question often compares two things that should be the same, but aren't.
+:::
+
+::: {.caption}
+Yearly data: [Wikipedia](https://en.wikipedia.org/wiki/Historical_mortality_rates_of_puerperal_fever).
+:::
+
+::: {.notes}
+2 min. The story is often told with one very bad month, April 1847, at 18.3%. Whole years are fairer. Many doctors still refused to believe him. Being right was not enough, which is why Week 11 is about showing evidence.
+:::
+
+## Question Clinic {.activity}
+
+::: {.time}
+18 minutes, in groups of four
+:::
+
+Write your **best question** at the top of activity sheet 6. Pass it to the left every **three minutes**. Each person makes **one** improvement below it:
+
+::::: {.cards}
+
+:::: {}
+**Round 1**
+
+Circle any word that is too vague. Suggest a sharper one.
+::::
+
+:::: {}
+**Round 2**
+
+Add a **where**, a **when** or a **compared with**.
+::::
+
+:::: {}
+**Round 3**
+
+Write what would prove it **wrong**.
+::::
+:::::
+
+Your own sheet comes back to you. Write the new version, with all **four parts**.
+
+::: {.notes}
+Call the time loudly. Then ask two students to read the before and the after.
+:::
+
+## Five Quick Checks
+1. **Can I do it** this semester, with what I have?
+2. **Does anyone care**, including me?
+3. **Is it still open**, or does everyone know the answer?
+4. **Is it safe and fair** for the people in it?
+5. **Could I be wrong?** What would show me?
+
+::: {.key}
+Number 5 is the one people forget.
+:::
+
+::: {.notes}
+3 min. This is the FINER checklist from earlier years in plain words, plus number 5. Example for 5: if sunny benches fill just as fast as shaded ones, our idea about heat is wrong.
+:::
+
+## Four Ways To Find Out
+
+::::: {.cards .icons .four}
+
+:::: {}
+![](assets/figures/i-look.svg){fig-alt="Book"}
+
+**Look it up**
+
+Shows what is known. *Can't tell you what is happening here, now.*
+::::
+
+:::: {}
+![](assets/figures/i-measure.svg){fig-alt="Eye"}
+
+**Measure or watch**
+
+Shows what really happens. *Can't tell you why.*
+::::
+
+:::: {}
+![](assets/figures/i-ask.svg){fig-alt="Speech bubble"}
+
+**Ask**
+
+Shows reasons and feelings. *Can't tell you what people will really do.*
+::::
+
+:::: {}
+![](assets/figures/i-test.svg){fig-alt="Version A and version B"}
+
+**Test**
+
+Shows what one change does. *Can't tell you if it matters in real life.*
+::::
+:::::
+
+::: {.key}
+Every method misses something. That is why people use two.
+:::
+
+## Match Game {.activity}
+
+::: {.time}
+8 minutes, stand in the four corners
+:::
+
+Each corner is a method: **look it up, measure or watch, ask, test**. I read a question. **Walk to your corner.** Someone there explains why.
+
+1. How many people use the side door each hour?
+2. Why do people stay in studio all night?
+3. Does a bigger label cut wrong recycling?
+4. How did Hong Kong shop signs change after 1980?
+5. Which stair feels safest at night?
+6. Is this chair stronger with one more screw?
+
+::: {.notes}
+Expected: 1 watch, 2 ask, 3 test, 4 look it up, 5 ask, perhaps with light measurements, 6 test. Praise anyone who stands between two corners with a good reason.
+:::
+
+## Your Plan In Four Lines {.activity}
+
+::: {.time}
+8 minutes, activity sheet 6
+:::
+
+> **My question is** …
+>
+> **I will** … (look up, measure, watch, ask, test)
+>
+> **This fits because** …
+>
+> **It can't tell me** …
+
+Do you need approval? **Yes, no, or ask.**
+
+::: {.notes}
+Look at every sheet today and mark who needs approval, because three weeks from now is Week 9. Our example: "Which seats fill first at lunch? I will count seats in use every ten minutes, without names or photos, and measure the sun on each seat. It can't tell me what people think." The counting part goes to the instructor for a yes or no.
+:::
+
+## Two Ways To Do The Project
+
+::::: {.cards .four}
+
+:::: {}
+**Frontier Research**
+
+You find out something new. You write it up like a research paper.
+
+*"What don't we know yet?"*
+::::
+
+:::: {}
+**Applied Research**
+
+You use evidence to decide what to make. You write it up like a design case study.
+
+*"What should we build, and why?"*
+::::
+:::::
+
+::: {.key}
+Same steps, same marking. Tell us your choice in Doc 0.2.
+:::
+
+::: {.notes}
+2 min. Ask which one the empty benches is. It can be both: "which seats fill first" is frontier, "should we buy more benches" is applied.
+:::
+
+## Doc 0: The Question Page
+
+:::::: {.keyfig}
+
+::::: {}
+**One page.** Due before class in **Week 7**, 5%.
+
+- One picture **you** made
+- What you **saw**, and what you **guess**
+- Your **question**
+- Why it **matters**
+- What would prove you **wrong**
+
+::: {.key}
+300 words at most. No references yet.
+:::
+:::::
+
+::::: {}
+![](assets/figures/question-page.svg){fig-alt="Example of a finished Question Page about empty benches."}
+:::::
+::::::
+
+::: {.notes}
+4 min. Every part of the page is something they have now done in class: seen and guessed in Week 1, the sketch in Week 3, the question and the proof today.
+:::
+
+## Before Week 7
+- **Finish Doc 0**, your Question Page. One page, due **before class in Week 7**.
+- **Need approval?** Bring your plan to office hours **this week**. We fill in the form together.
+- **Bring** a ruler or a tape measure. We are going to throw things.
+
+::: {.caption}
+Extra template: [Research Question Builder (PDF)](data/research_question_builder.pdf).
 :::

@@ -1,0 +1,100 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+$body-bg: #fbfaf7;
+$body-color: #1a1a1a;
+$link-color: #a84f16;
+$font-family-sans-serif: "Lato", "Helvetica Neue", Arial, sans-serif;
+$presentation-heading-font: "Lato", "Helvetica Neue", Arial, sans-serif;
+$presentation-heading-font-weight: 900;
+$presentation-font-size-root: 34px;
+
+/*-- scss:rules --*/
+:root { --ink: #1a1a1a; --soft: #5b5b5b; --accent: #e07b39; --deep: #a84f16; --line: #ddd8cf; --tint: #fdeee2; --cool: #e4eef0; }
+.reveal .slides { text-align: left; }
+.reveal h1, .reveal h2 { letter-spacing: -0.02em; line-height: 1.06; }
+.reveal h2 { font-size: 1.56em; margin: 0 0 0.55em; }
+.reveal p, .reveal li { line-height: 1.36; }
+.reveal li { margin-bottom: 0.32em; }
+.reveal .slide-number { color: var(--soft); background: transparent; }
+.reveal #title-slide { text-align: left; }
+.reveal #title-slide .title { font-size: 2.7em; font-weight: 900; letter-spacing: -0.03em; }
+.reveal #title-slide .subtitle { font-size: 1.05em; color: var(--deep); margin-top: 0.5em; }
+.reveal #title-slide .author, .reveal #title-slide .institute, .reveal #title-slide .quarto-title-author-name { font-size: 0.72em; color: var(--soft); text-align: left; }
+.reveal .quarto-title-authors { display: block !important; text-align: left !important; margin: 0 !important; }
+.reveal .quarto-title-authors .quarto-title-author { width: auto; text-align: left; padding: 0; margin: 0.8em 0 0; }
+
+/* Activity slides: students do something */
+.reveal .slide-background.activity { background: var(--accent) !important; }
+.reveal section.activity h2 { font-size: 1.9em; }
+.reveal section.activity a { color: var(--ink); text-decoration: underline; }
+.reveal section.activity .caption, .reveal section.activity .caption strong { color: var(--ink); }
+.reveal section.activity .time { background: var(--ink); color: #fff; }
+.reveal .time { display: table; width: auto; font-size: 0.62em; font-weight: 700; padding: 0.22em 0.75em; border-radius: 99px; background: var(--deep); color: #fff; margin-bottom: 0.9em; }
+.reveal .time p { margin: 0; line-height: 1.3; }
+
+/* Picture slides */
+.reveal .slides section.photo { width: 37%; }
+.reveal .backgrounds .slide-background.photo .slide-background-content { left: 42%; width: 58%; }
+.reveal section.photo h2 { font-size: 1.4em; }
+.reveal .place { font-size: 0.56em; font-weight: 700; color: var(--deep); margin-bottom: 0.9em; }
+.reveal .look { font-weight: 700; border-left: 6px solid var(--accent); padding-left: 0.6em; margin-top: 0.8em; }
+.reveal .credit { font-size: 0.36em; color: var(--soft); margin-top: 1.6em; }
+.reveal .credit a { color: var(--soft); }
+.reveal .place p, .reveal .look p, .reveal .credit p { margin: 0; }
+.reveal .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9em; }
+.reveal .pair img { width: 100%; height: 355px; object-fit: cover; margin: 0; display: block; }
+.reveal .pair p { font-size: 0.78em; margin: 0.35em 0 0; }
+
+/* Cards, big numbers, key line */
+.reveal .cards { display: grid; gap: 0.8em; grid-template-columns: repeat(3, 1fr); }
+.reveal .cards.four { grid-template-columns: repeat(2, 1fr); }
+.reveal .cards > div { background: #fff; border-top: 7px solid var(--accent); padding: 0.75em 0.85em; font-size: 0.8em; }
+.reveal .cards > div p { margin: 0 0 0.5em; }
+.reveal .cards > div p:first-child { font-size: 1.22em; }
+.reveal section.activity .cards > div { border-top: 0; }
+.reveal .big { display: flex; align-items: baseline; gap: 0.45em; margin: 0.1em 0 0.35em; }
+.reveal .big p { font-size: 3.6em; font-weight: 900; letter-spacing: -0.04em; margin: 0; line-height: 1; color: var(--deep); }
+.reveal .key { font-size: 1.02em; font-weight: 700; border-left: 6px solid var(--accent); padding-left: 0.6em; margin-top: 0.9em; }
+.reveal .key p { margin: 0; }
+.reveal .caption { font-size: 0.52em; color: var(--soft); margin-top: 1.1em; }
+.reveal .caption p { margin: 0; }
+.reveal table { font-size: 0.8em; width: 100%; margin: 0; border-collapse: collapse; }
+.reveal table th { color: var(--soft); font-weight: 700; border-bottom: 3px solid var(--ink); padding: 0.4em 0.7em 0.4em 0; }
+.reveal table td { border-bottom: 1px solid var(--line); padding: 0.52em 0.7em 0.52em 0; vertical-align: top; }
+@media print { .reveal .slides section.photo { width: 37%; } }
+.reveal .pics { display: grid; gap: 0.8em; grid-template-columns: repeat(3, 1fr); }
+.reveal .pics.p2 { grid-template-columns: repeat(2, 1fr); }
+.reveal .pics img { width: 100%; height: 300px; object-fit: cover; margin: 0; display: block; }
+.reveal .pics p { font-size: 0.74em; margin: 0.35em 0 0; }
+.reveal .pics p:has(img), .reveal .pair p:has(img) { margin: 0; font-size: 1em; }
+.reveal .pair.plain img { height: auto; max-height: 330px; object-fit: contain; background: #fff; }
+.reveal .pics + .look, .reveal .pair + .look, .reveal .cards + p { margin-top: 0.7em; }
+.reveal .keyfig { display: grid; grid-template-columns: 1fr 0.95fr; gap: 1.6em; align-items: center; }
+.reveal .keyfig img { width: 100%; max-height: 610px; object-fit: contain; margin: 0; }
+.reveal .slides section:not(.photo) > p > img, .reveal .slides section:not(.photo) > img { display: block; max-height: 430px; margin: 0.1em 0 0.3em; }
+.reveal h3 { font-size: 1.15em; margin: 0 0 0.3em; }
+.reveal blockquote { box-sizing: border-box; color: var(--ink); width: 100%; background: #fff; border-left: 6px solid var(--accent); box-shadow: none; font-style: normal; padding: 0.55em 0.9em; margin: 0.4em 0; font-size: 0.86em; }
+.reveal blockquote p { margin: 0.28em 0; }
+.reveal section.activity blockquote { border-left: 0; }
+.reveal section.activity .look { border-left-color: var(--ink); }
+.reveal section.activity .key { border-left-color: var(--ink); }
+.reveal .cards + .key { margin-top: 0.8em; }
+.reveal blockquote p, .reveal blockquote strong { color: var(--ink); }
+.reveal section.activity .cards + p, .reveal section.activity .cards + ol { margin-top: 0.8em; }
+.reveal .slides section > p + .cards { margin-top: 0.7em; }
+.reveal .icons > div p:has(img) { margin: 0 0 0.5em; }
+.reveal .icons > div img { height: 84px; width: auto; margin: 0; display: block; max-height: 84px; }
+.reveal .icons > div > :nth-child(2) { font-size: 1.22em; }
+.reveal .icons:not(.four) > div > :nth-child(2) { font-size: 1.1em; }
+.reveal .icons.four > div { display: grid; grid-template-columns: 96px 1fr; column-gap: 0.9em; align-content: start; }
+.reveal .icons.four > div > :first-child { grid-row: 1 / span 2; }
+.reveal .side { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4em; align-items: center; }
+.reveal .side.wide { grid-template-columns: 0.8fr 1.2fr; }
+.reveal .side img { width: 100%; max-height: 520px; object-fit: contain; margin: 0; }
+.reveal .slide-background-content { background-repeat: no-repeat; }
+.reveal .icons.four > div > :not(:first-child) { grid-column: 2; }
+.reveal section.activity .side img { background: #fff; padding: 0.5em; box-sizing: border-box; }
+.reveal table col { width: auto !important; }
+.reveal table td:last-child, .reveal table th:last-child { padding-right: 0; }
+.reveal #title-slide .quarto-title-authors, .reveal #title-slide .quarto-title-author, .reveal #title-slide .quarto-title-author-name { margin-left: 0 !important; padding-left: 0 !important; }
+.reveal #title-slide .quarto-title-author-name { margin-top: 0.8em; }

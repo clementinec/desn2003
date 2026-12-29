@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tap Counter</title>
+<!--
+  DESN2003 example tool, Week 9.
+  The brief:
+    For whom:       one student who counts things for a project
+    One thing:      count taps in two groups, and write down the time of each tap
+    Must never:     ask for names, or send or save anything
+    It works if:    ten taps give a total of ten, and Undo takes away exactly one
+-->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 640px; padding: 1.2rem; font-family: "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; background: #faf8f4; line-height: 1.4; }
+  h1 { font-size: 1.7rem; margin: 0 0 .3rem; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+  label { display: block; font-size: .95rem; margin-bottom: .3rem; }
+  input { width: 100%; font: inherit; padding: .5rem; border: 1px solid #8a8378; border-radius: 6px; background: #fff; }
+  button { font: inherit; font-weight: 700; border: 2px solid #1a1a1a; border-radius: 10px; background: #fff; color: #1a1a1a; padding: .7rem 1rem; cursor: pointer; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #1f6f7d; outline-offset: 2px; }
+  .tap { width: 100%; min-height: 9rem; background: #e07b39; font-size: 1.1rem; margin-top: .6rem; touch-action: manipulation; }
+  .tap b { display: block; font-size: 3.2rem; line-height: 1.1; }
+  .row { display: flex; flex-wrap: wrap; gap: .7rem; }
+  textarea { width: 100%; height: 11rem; margin-top: 1rem; font: .95rem/1.4 Menlo, Consolas, monospace; padding: .6rem; border: 1px solid #8a8378; border-radius: 6px; background: #fff; }
+  .note { font-size: .95rem; color: #4a463f; }
+</style>
+</head>
+<body>
+<h1>Tap Counter</h1>
+<p class="note">Tap once for each thing you see. Nothing is saved or sent. Copy your notes before you close this page.</p>
+
+<div class="pair">
+  <div>
+    <label for="nameA">Group A</label>
+    <input id="nameA" value="Shade" maxlength="24">
+    <button class="tap" id="tapA"><b id="numA">0</b>Tap</button>
+  </div>
+  <div>
+    <label for="nameB">Group B</label>
+    <input id="nameB" value="Sun" maxlength="24">
+    <button class="tap" id="tapB"><b id="numB">0</b>Tap</button>
+  </div>
+</div>
+
+<div class="row">
+  <button id="undo">Undo last tap</button>
+  <button id="clear">Start again</button>
+</div>
+
+<label for="log" style="margin-top:1rem">Your notes</label>
+<textarea id="log" readonly aria-live="off"></textarea>
+
+<script>
+  // Every tap is one line in this list: which group, and when.
+  let taps = [];
+  const el = id => document.getElementById(id);
+  const label = g => el('name' + g).value.trim() || 'Group ' + g;
+
+  function show() {
+    for (const g of ['A', 'B']) el('num' + g).textContent = taps.filter(t => t.group === g).length;
+    const count = g => taps.filter(t => t.group === g).length;
+    const lines = taps.map((t, i) => (i + 1) + '\t' + t.time + '\t' + label(t.group));
+    el('log').value = ['No.\tTime\tGroup', ...lines, '', 'Total ' + label('A') + ': ' + count('A'), 'Total ' + label('B') + ': ' + count('B')].join('\n');
+  }
+  function tap(g) {
+    taps.push({ group: g, time: new Date().toTimeString().slice(0, 8) });
+    show();
+  }
+  el('tapA').onclick = () => tap('A');
+  el('tapB').onclick = () => tap('B');
+  el('undo').onclick = () => { taps.pop(); show(); };
+  el('clear').onclick = () => { if (!taps.length || confirm('Delete all taps?')) { taps = []; show(); } };
+  el('nameA').oninput = show;
+  el('nameB').oninput = show;
+  show();
+</script>
+</body>
+</html>

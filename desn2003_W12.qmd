@@ -1,0 +1,295 @@
+---
+title: "Demo Day"
+subtitle: "DESN2003 Research for Innovation, Week 12"
+author: "Dr. Hongshan Guo"
+format:
+  revealjs:
+    theme: [default, desn.scss]
+    slide-level: 2
+    slide-number: true
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
+    preview-links: auto
+---
+
+## What Helped You Last Time? {.photo background-image="assets/cases/s12-crit-nus.jpg" background-size="cover" background-position="2% 50%" aria-label="A student stands beside a board of drawings while two others listen."}
+
+::: {.place}
+A studio review, Singapore, 2006
+:::
+
+Think of one comment that really made your work better.
+
+::: {.look}
+What exactly did the person say?
+:::
+
+::: {.credit}
+Image: [Jonathan Lin](https://www.flickr.com/photos/46635911@N00/297398113), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Cropped.
+:::
+
+::: {.notes}
+Bring: activity sheet 1 from Week 1, to hand back. A timer everyone can hear, the link to the score form, sticky dots in four colors, four small prizes.
+
+Plan for 108 minutes, as on the next slide. With twelve students, use six tables in each round. Each visitor still visits five.
+
+If this class is online, each table is a breakout room. Visitors move when you close and open the rooms.
+
+2 min in pairs. The good ones are usually specific, about the work, and often a question.
+:::
+
+## Today
+| Minutes | |
+|:---:|---|
+| 10 | How it works, and feedback that helps |
+| 35 | Round 1: ten tables, five visits each |
+| 10 | Break |
+| 35 | Round 2: swap |
+| 4 | Votes |
+| 14 | Back on the line, and last things |
+
+::: {.key}
+One visit is seven minutes: four for the story, three to ask and write.
+:::
+
+::: {.notes}
+Put the map of tables on the board. Each visitor gets a list of five tables, so that every table has a visitor in every slot. You visit all ten tables in each round, about three minutes each.
+:::
+
+## Feedback That Helps
+| Not useful | Useful |
+|---|---|
+| "Good job!" | "The photo of you measuring made me trust your numbers." |
+| "It was confusing." | "I lost you when the topic changed from noise to light." |
+| "Needs more data." | "You counted at noon. Would 6 pm change your answer?" |
+
+::: {.key}
+Say **what** you saw, and **what it did** to you. Then ask one question.
+:::
+
+## What To Listen For
+Give each one a score: **0** missing, **3** fine, **5** very clear.
+
+::::: {.cards}
+
+:::: {}
+**Question**
+
+I can repeat it.
+::::
+
+:::: {}
+**Evidence**
+
+I see where the finding comes from.
+::::
+
+:::: {}
+**Fit**
+
+This method could answer it.
+::::
+
+:::: {}
+**Meaning**
+
+I know what follows.
+::::
+
+:::: {}
+**Honesty**
+
+I know what we still can't say.
+::::
+
+:::: {}
+**And two comments**
+
+One that worked. One question.
+::::
+:::::
+
+::: {.caption}
+Score the research, not the English or the nerves. Speakers see your comments, but not your name. The form is on Moodle.
+:::
+
+::: {.notes}
+Do not score your own talk. Scores are private. You set the final mark; the class average is your starting point. Remind them that their comments are worth 10%.
+:::
+
+## Round 1
+
+::: {.big}
+4 + 3
+:::
+
+Four minutes for the story. Three minutes to ask one question and write.
+
+::: {.notes}
+Five visits of seven minutes. Ring a bell at four and at seven. Tell speakers to change one thing after every visit.
+:::
+
+## Break {.photo background-image="assets/cases/s10-kamogawa-platforms.jpg" background-size="cover" background-position="40% 50%" aria-label="Wooden platforms on tall posts beside a river in Kyoto, next to old restaurants."}
+
+::: {.place}
+Kamo River, Kyoto
+:::
+
+Ten minutes. Finish your comments, then swap: visitors set up their tables.
+
+::: {.look}
+What are these for? How would you find out without asking Google?
+:::
+
+::: {.credit}
+Image: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Kyoto_Kamogawa_Noryo-Yuka.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en). Cropped.
+:::
+
+::: {.notes}
+Restaurants put up these platforms every summer so that guests can eat outside above the river. Ways to find out: visit at different hours and seasons, ask a waiter, look at old prints.
+:::
+
+## Round 2
+
+::: {.big}
+4 + 3
+:::
+
+Four minutes for the story. Three minutes to ask one question and write.
+
+## Vote {.activity}
+
+::: {.time}
+4 minutes
+:::
+
+One dot for each prize. Put it on a table as you walk past. You can't vote for yourself.
+
+::::: {.cards .four}
+
+:::: {}
+**Best question**
+
+I wish I had asked that.
+::::
+
+:::: {}
+**Best surprise**
+
+I did not see that coming.
+::::
+
+:::: {}
+**Most honest limit**
+
+They told us what they don't know.
+::::
+
+:::: {}
+**Best thing gone wrong**
+
+And what they learned from it.
+::::
+:::::
+
+::: {.notes}
+Use four colors of dots. The prizes do not count for marks.
+:::
+
+## Back On The Line {.activity}
+
+::: {.time}
+8 minutes, everyone standing
+:::
+
+> **"With AI, I could build something that strangers would really use."**
+
+1. In Week 1, you stood on the line. **Where do you stand now?**
+2. What moved you, or kept you there?
+3. **How would you find out if you are right?** You have one afternoon and no money.
+
+Tell someone you have not worked with yet.
+
+::: {.notes}
+Hand back activity sheet 1 before you start. Use the same two walls. Since Week 1 they have built one small tool and watched a stranger use it. Ask three people to share the plan, not the number. This is the clearest sign of what they learned.
+:::
+
+## Look At It Again {.photo background-image="assets/cases/w1-toulouse-path.jpg" background-size="cover" background-position="60% 50%" aria-label="A paved campus path with a second path worn into the grass beside it."}
+
+::: {.place}
+University campus, Toulouse, France, 2026
+:::
+
+In Week 1, this was a path nobody drew.
+
+::: {.look}
+What would you measure? Whom would you ask? What would you test before you pave it?
+:::
+
+::: {.credit}
+Image: [FiP](https://commons.wikimedia.org/wiki/File:Ligne_de_d%C3%A9sir_%C3%A0_Toulouse_%28universit%C3%A9_Jean-Jaur%C3%A8s%29_%28paysage%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Cropped.
+:::
+
+::: {.notes}
+3 min. Let them answer without help. Possible: count both paths for a week; ask who uses which and why; put a rope across for a day and see what happens.
+:::
+
+## What You Can Do Now
+
+::::: {.cards}
+
+:::: {}
+**Ask**
+
+a question that could turn out wrong
+::::
+
+:::: {}
+**Check**
+
+if a claim is true, and who says so
+::::
+
+:::: {}
+**Watch**
+
+and separate what you saw from what you guessed
+::::
+
+:::: {}
+**Test**
+
+one change, fairly
+::::
+
+:::: {}
+**Show**
+
+a finding so others see it too
+::::
+
+:::: {}
+**Say**
+
+"I don't know yet", and how you would find out
+::::
+:::::
+
+::: {.key}
+Use these in your next studio, your internship and your final project.
+:::
+
+## Last Things
+- **Read your comments.** Choose the two that would improve your paper most.
+- **Doc 1** is due **one week from today at noon**, on Moodle.
+- Check that **all your files** are on Moodle.
+- Still have your **free extension**? You can use it for Doc 1.
+- **Stuck?** Write to me this week.
+
+::: {.key}
+Thank you for asking "How do you know?" all semester.
+:::

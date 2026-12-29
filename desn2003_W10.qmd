@@ -1,150 +1,191 @@
 ---
-title: "Data Visualization: From Numbers to Insights"
-format: 
+title: "Teach Us One Thing"
+subtitle: "DESN2003 Research for Innovation, Week 10"
+author: "Dr. Hongshan Guo"
+format:
   revealjs:
+    theme: [default, desn.scss]
     slide-level: 2
-    center: true
     slide-number: true
-    theme: simple
-    width: 1600
-    height: 1200
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.07
+    transition: fade
+    incremental: false
     preview-links: auto
-    embed-resources: true
-    incremental: true
 ---
 
-# Where This Fits Now {background-color="#E9C46A"}
+## It Worked. That Was Not Enough.
 
-## This Is Primarily Doc 1 Support
-
-::: {.callout-note icon=false}
-Because the calendar is compressed:
-
-- **Mar 31**: Professional Discovery presentations begin
-- **Apr 7**: no class
-- **Apr 14**: **Doc 0.2** + **Professional Discovery Documentation**
-- **Apr 21**: **Doc 1 due** + final presentations start
+::: {.big}
+18,697
 :::
 
-That means this visualization deck is less about "one more theory lecture" and more about helping you present findings clearly in **Doc 1** and in your final presentation.
+In February 2026, a researcher reported that an app made with an AI tool had left **18,697 user records** open to strangers. Teachers used it to make exams. Students had accounts.
 
-If your data is not collected yet, use this session selectively: decide **what figures you will need later** based on the method you already chose in Week 8.
+::: {.look}
+The app worked. What should its maker have checked?
+:::
 
-## What is Data Visualization?
+::: {.caption}
+Reported by [The Register](https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities), February 27, 2026.
+:::
 
-- **Definition:** Data visualization is the **graphical representation of information and data**. By using visual elements like charts, graphs, and maps, it provides an accessible way to see and understand **trends, outliers, patterns, and insights** in data ([Presenting Data | Digital Experience Studio | Michigan State University](https://dxstudio.msu.edu/analytics/data-visualization#:~:text=What%20is%20Data%20Visualization%3F)).
-- **Why it matters:** Visualizing data helps turn raw numbers into a story or insight. It's much easier for humans to spot patterns or comparisons in a chart than in a table of numbers.
-- **In this session:** We will explore visualization techniques for **quantitative data** (numbers) and **qualitative data** (text), and practice creating these visualizations.
+::: {.notes}
+Bring: activity sheet 10, sticky notes, sticky dots, a timer everyone can see.
 
-## Common Tools for Data Visualization
+Plan for 108 minutes with seven teams. Opening: 5. How it works: 2. Lessons, first half: 24. Break: 10. Lessons, second half: 18. Checklist: 16. Go, fix or stop: 15. What is still your job: 8. Going further: 4. Homework: 6.
 
-- **Spreadsheets (Excel, Google Sheets):** Easiest starting point for beginners. Create bar charts, pie charts, etc. with a few clicks.
-- **Business Intelligence Tools (Tableau, Power BI):** User-friendly, drag-and-drop interfaces for more advanced visuals (maps, interactive dashboards) without coding. Require some learning but widely used.
-- **Programming Libraries:** Python’s **Matplotlib/Seaborn** are strong for reproducible static charts, **Plotly** is a practical route to interactive notebook visuals, and **D3.js** is the web-native option when you need fully custom interactive storytelling.
-- **Which are easiest?** For absolute beginners, spreadsheets and GUI tools are most accessible. For this class, Python is the practical middle ground: easier than D3.js, but more flexible than spreadsheets.
+4 min. According to the researcher, one check was written backwards: it blocked people who had logged in and let in people who had not. The maker could not see this by looking at the screen. We don't know the maker's side.
+:::
 
-## From Static Charts to Interactive Stories
+## How Today Works
+| | |
+|---|---|
+| **Teach** | 4 minutes, one page on the screen. All pages are on one laptop |
+| **Questions** | 2 minutes. "I don't know" is a good answer. Then say how you would find out |
+| **Listeners** | One line for each lesson: **what must be on our checklist?** |
 
-- **Plotly:** Best next step if you already have data in Python and want hover labels, zooming, Sankey diagrams, treemaps, and maps without leaving the notebook.
-- **D3.js:** Most flexible if you want custom interaction, animation, or a scrollytelling website. It is powerful, but it is also the steepest learning curve.
-- **Tableau / Power BI / Flourish:** Fastest route to presentation-ready dashboards and embeddable interactive visuals when coding is not the main goal.
-- **Rule of thumb for DESN2003:** Start with clear static charts. Move to interactive tools only when the interaction itself helps explain the insight.
+::: {.key}
+You are not experts. You are the first people here who looked it up.
+:::
 
-## Quantitative vs Qualitative Data
+::: {.notes}
+2 min. Correct only what would hurt someone: privacy, passwords, money. Leave the rest for questions.
+:::
 
-- **Quantitative data:** Numbers and figures (e.g. test scores, survey ratings). We visualize distributions, comparisons, relationships (charts like bar graphs, box plots, scatter plots, etc.).
-- **Qualitative data:** Non-numeric information, often text (e.g. interview transcripts, open-ended responses). We use techniques like **thematic analysis** to categorize themes, and visualize using word clouds, concept maps, etc.
-- In this workshop, we examine **both**: for example, survey results (quantitative) and interview excerpts (qualitative) about students using GenAI for learning.
+## Lessons: First Half
 
-# Quantitative Data Visualization
+::: {.big}
+4 + 2
+:::
 
-## Diagrammatic Comparison: Bar Charts vs Histograms
+Four minutes to teach, two minutes for questions.
 
-- **Bar Charts:** Used to compare **discrete categories**. For example, comparing counts or averages between groups. (A bar graph is essentially a *diagrammatic comparison* of discrete variables ([Exploring and Analyzing Data: Create basic charts | by Deepak Holla | Medium](https://medium.com/@deepak.holla/exploring-and-analyzing-data-create-basic-charts-6047f10d43a4#:~:text=Although%20a%20Histogram%20looks%20similar,bar%20graph%20shows%20categorical%20data)).)
-- **Histograms:** Used to show the **distribution of continuous data**. Values are grouped into bins; bars touch each other (continuous scale). Histograms plot how many data points fall into ranges of a numeric variable ([Exploring and Analyzing Data: Create basic charts | by Deepak Holla | Medium](https://medium.com/@deepak.holla/exploring-and-analyzing-data-create-basic-charts-6047f10d43a4#:~:text=Although%20a%20Histogram%20looks%20similar,bar%20graph%20shows%20categorical%20data)).
-- *Key difference:* In a bar chart, categories (e.g. Group A vs Group B) have gaps between bars and can be reordered; in a histogram, the x-axis is numeric with no gaps (e.g. 0–10, 10–20, ...), showing the shape of data distribution.
+::: {.notes}
+Four teams. Good questions if nobody asks: How do you know? Who told you? What does it cost after the free month? What if a user is twelve?
+:::
 
-![](data/week10_figures/bar_histogram_examples.png){fig-alt="Side-by-side bar chart and histogram using the Week 10 teaching dataset." width=90%}
+## Break {.photo background-image="assets/cases/v-apple1.jpg" background-size="cover" background-position="50% 40%" aria-label="An early computer in a homemade wooden case with the word Apple cut into it."}
 
-*Left: a bar chart comparing recommendation outcomes by group. Right: a histogram showing the distribution of scores. Same dataset, different question.*
+::: {.place}
+Apple I, 1976
+:::
 
-## Box Plots (Box-and-Whisker Plots)
+Ten minutes.
 
-- **What they show:** A box plot uses boxes and lines to **summarize a distribution** of a numeric dataset ([ A Complete Guide to Box Plots | Atlassian ](https://www.atlassian.com/data/charts/box-plot-complete-guide#:~:text=A%20box%20plot%20,line%20edges%20to%20indicate%20outliers)). It displays the median (central line), the interquartile range (the box spans the 25th to 75th percentiles), and “whiskers” extending to cover most of the range. Points outside the whiskers are plotted as outliers.
-- **Use case:** Great for **comparing distributions between multiple groups** ([ A Complete Guide to Box Plots | Atlassian ](https://www.atlassian.com/data/charts/box-plot-complete-guide#:~:text=)). For example, we can compare test scores of students who used GenAI vs those who did not, all in one concise chart. You can quickly see which group tends to score higher or has more variability.
-- **Insight:** Look at the median lines and box spans – are they higher or lower for one group? A higher median or a smaller IQR (box) might indicate one group generally performed better or had more consistent results.
+Steve Wozniak designed this computer. It was sold as a circuit board. Buyers had to add their own case.
 
-![](data/week10_figures/box_plot_scores.png){fig-alt="Example box plot comparing score distributions across GenAI and Traditional groups." width=72%}
+::: {.look}
+What did it need to become something anyone could use at home?
+:::
 
-*Example of a box plot comparing test score distributions for two groups (GenAI vs Traditional). The median score for the GenAI group is higher, and the distribution is slightly tighter than the Traditional group.*
+::: {.credit}
+Image: [Ed Uthman](https://commons.wikimedia.org/wiki/File:Apple_I_Computer.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). Cropped. Facts: [Wikipedia](https://en.wikipedia.org/wiki/Apple_I).
+:::
 
-## Heatmaps and Confusion Matrices
+::: {.notes}
+Possible answers: a case, a screen, a manual, a shop, someone to call when it breaks. The same six things as today.
+:::
 
-- **Heatmap:** A heatmap is a visualization that uses **color to represent the magnitude of values in a matrix** (table) ([What is: Heatmaps In Data Visualization Explained](https://statisticseasily.com/glossario/what-is-heatmaps-in-data-visualization/#:~:text=A%20heatmap%20is%20a%20data,and%20intensity%20across%20different%20variables)). Darker or brighter colors indicate larger values. Heatmaps make it easy to spot high or low values and patterns across two dimensions.  
-  – *Example:* A **correlation heatmap** can show the correlation coefficients between multiple variables, with color intensity indicating strength of correlation.
-- **Confusion Matrix:** A specific type of heatmap used in classification results. It is a table that describes the performance of a classification model by showing actual vs predicted counts ([Simple guide to confusion matrix terminology](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/#:~:text=A%20confusion%20matrix%20is%20a,related%20terminology%20can%20be%20confusing)). For example, in a binary classification, it shows how many true positives, true negatives, false positives, and false negatives the model produced.
-  - Even outside machine learning, you can use a similar matrix for analysis. *E.g.*, in our context, imagine a table with one axis = “Group (GenAI or Traditional)” and the other = “Did student recommend the method (Yes/No)”. This 2x2 table is essentially a confusion-matrix-like view of how outcomes differ by group (we will visualize that in the hands-on section).
+## Lessons: Second Half
 
-- **Reading heatmaps:** Pay attention to the color legend. For a correlation heatmap, for instance, a darker color between “Score” and “Satisfaction” might indicate a strong positive relationship (we will see an example).
+::: {.big}
+4 + 2
+:::
 
-![](data/week10_figures/heatmap_examples.png){fig-alt="Side-by-side correlation heatmap and group-versus-recommend matrix heatmap." width=90%}
+Four minutes to teach, two minutes for questions.
 
-*Left: a correlation heatmap. Right: a confusion-matrix-style table showing how recommendation outcomes differ across groups.*
+## Our Checklist {.activity}
 
-## Treemaps
+::: {.time}
+15 minutes, everyone standing
+:::
 
-- **What is a Treemap?** A treemap uses a series of **nested rectangles** to visualize hierarchical data ([What is a treemap? | Definition from TechTarget](https://www.techtarget.com/searchenterprisedesktop/definition/treemap#:~:text=A%20treemap%20is%20a%20visual,amount%20of%20data%20it%20represents)). Each rectangle represents a category (and sub-category) and its size is **proportional to the value** it represents ([What is a treemap? | Definition from TechTarget](https://www.techtarget.com/searchenterprisedesktop/definition/treemap#:~:text=A%20treemap%20is%20a%20visual,amount%20of%20data%20it%20represents)). Color is often used to distinguish categories or encode an additional variable.
-- **Use cases:** Treemaps are great for showing **parts-of-a-whole** and **hierarchies**. For example, imagine we surveyed students in different regions and asked what resources they use. A treemap could show each region as a large rectangle, subdivided by resource type usage within that region, with area indicating number of students.
-- **For beginners:** Treemaps can be a bit complex to create from scratch, but tools like Excel (with add-ins) or Python's `plotly` library can generate them. They provide a quick sense of which categories are largest or smallest in a hierarchy at a glance.
+**Before a stranger uses it, I have checked…**
 
-![](data/week10_figures/treemap_region_group.png){fig-alt="Treemap showing student counts grouped by region and learning method." width=84%}
+1. Each team puts up its **three most important lines**.
+2. Join the ones that say the same thing.
+3. Everyone gets **three dots**. The top six become **our list**.
+4. Read each line aloud. Could a first-year student follow it?
 
-*This treemap uses the same teaching dataset, showing how a hierarchical view can reveal both region size and group composition at once.*
+::: {.notes}
+Write the final six on one sheet, take a photo and put it on Moodle. It is made by them, so call it a class checklist and not a safety standard.
+:::
 
-## Sankey Diagrams
+## Go, Fix Or Stop? {.activity}
 
-- **What is a Sankey diagram?** A Sankey diagram visualizes **flows between stages**. The width of each band represents how much of something moves from one state to another.
-- **Use cases:** Great for journeys, funnels, decision paths, or any process with transitions. In design research, this could mean participant flow, interview coding pathways, or movement from one category to another.
-- **In our example:** We can show a flow from **Group → Satisfaction Band → Recommendation**. That is much harder to read from a raw table, but easy to scan in a Sankey.
-- **Tool note:** Sankey diagrams are often built in **Plotly**, **Flourish**, or **D3.js** when you want a more interactive version.
+::: {.time}
+10 minutes, in teams
+:::
 
-![](data/week10_figures/sankey_group_satisfaction_recommend.png){fig-alt="Sankey diagram showing flow from group to satisfaction band to recommendation." width=84%}
+Use our checklist. Decide each case: **go**, **fix** or **stop**.
 
-*This is the kind of chart you reach for when the story is about movement or transition, not just counts.*
+1. A canteen app that shows **who** is in the queue, with names.
+2. A water reminder that runs only on **your own** phone.
+3. A chatbot that tells students **which medicine** to take.
+4. A booking page for the workshop. Passwords are in a **shared spreadsheet**.
 
-## Regional Distribution Maps
+::: {.notes}
+All teams show at the same moment, as in Week 6. One person in each team must argue against the group.
+:::
 
-- **Choropleth Maps:** These are **thematic maps** where geographic regions are colored or shaded according to a data variable ([Choropleth Map - Definitions & FAQs - Atlas.co](https://atlas.co/glossary/choropleth-map/#:~:text=Choropleth%20Map%20,represents%20an%20aggregate%20summary)). They allow us to visualize data distributions across locations (e.g., by country or state).
-- **Use cases:** To display any data that has a geographic component. For example, a choropleth could show the number of survey respondents in each region, or the average test score in each country. Darker shades might mean more respondents or higher scores, etc.
-- **Example scenario:** In our GenAI study, if we had enough data per region, we could create a map coloring regions by the percentage of students who found GenAI helpful. A quick glance might reveal regional differences (perhaps uptake is higher in some areas).
-- *Note:* Creating maps requires geographic data (like country codes) and sometimes additional libraries (e.g., geopandas or plotly). It’s an advanced visualization, but conceptually important to know.
+## One Way To Decide
+| Case | Decision | Why |
+|---|---|---|
+| **1.** Canteen queue | Fix | A number is enough. Nobody needs the names |
+| **2.** Water reminder | Go | If it breaks, only you are thirsty |
+| **3.** Medicine chatbot | Stop | A wrong answer can hurt someone |
+| **4.** Workshop booking | Fix | Never keep passwords yourself. Use a login that already exists |
 
-![](data/week10_figures/choropleth_representative_countries.png){fig-alt="Choropleth demonstration using representative country codes derived from the Week 10 dataset's regions." width=86%}
+::: {.key}
+Ask who gets hurt if it is wrong. The more harm it could do, the more you check.
+:::
 
-*This demo maps region-level data to representative country codes so you can see the mechanics of a choropleth. For real work, you would want actual country, district, or postcode data.*
+::: {.notes}
+4 min. These are discussion answers.
+:::
 
-# Qualitative Data Visualization
+## What Is Still Your Job?
+| AI can help you | You still decide |
+|---|---|
+| write the code | what is worth building |
+| list ten questions | which question matters |
+| sort what people said | whom to ask, and who is missing |
+| make it look finished | if it is good enough for a stranger |
 
-## Thematic Analysis of Text Data
+::: {.key}
+When building gets easy, choosing gets more important.
+:::
 
-- **What is Thematic Analysis?** It’s “a method for identifying, analyzing, and reporting patterns (themes) within data” ([The interview coding – RELEARN](https://relearnproject.wordpress.com/2024/01/05/the-interview-coding/#:~:text=coding%20knowing%20in%20other%20words,Braun%20%26%20Clarke%2C%202006)). In qualitative research (like interview transcripts or open responses), we read through text to find recurring ideas or topics (themes).
-- **How to do it:** Typically, you would code the text – label segments with theme tags (e.g., "time-saving", "frustration with AI", "prefers self-study"). Then you might count how often each theme appears or find exemplar quotes for each theme.
-- **Visualizing Qualitative Data:** One quick visualization is a **word cloud**, which displays words by frequency. While not a rigorous analysis, it highlights prominent terms and can hint at key themes. Other visual approaches include concept maps or thematic networks, but those are more advanced.
+**Now fill in boxes 3 and 4** on activity sheet 10. Three minutes.
 
-![](data/week10_figures/wordcloud_transcripts.png){fig-alt="Word cloud built from the Week 10 interview transcript sample." width=76%}
+::: {.notes}
+8 min. This is why a research course belongs in a design degree now. Ask which line they disagree with. Things may have changed since these slides were written.
+:::
 
-*Word cloud of common terms from student transcripts. Frequently mentioned words appear larger, indicating prevalent themes.*
+## Want To Build Your Project?
+You can hand in a **small working prototype** as part of an **Applied** project. It is a choice, not a bonus.
 
-- *Interpretation:* In this example, **“AI”** stands out (many students mention it), along with words like **“time”** (e.g., saving time), **“tutor”**, **“answers”**, **“helpful”**, and **“confusing”**. This suggests a divide in experiences: many found the AI helpful (saving time, getting answers), while some found it confusing. This matches what we might expect: some students praise the AI, others point out issues.
+- You still need a question, evidence and limits. **We mark the research, not the code.**
+- Test it **on yourself**. Testing on others needs approval, and it is now too late to apply.
+- **No real names, passwords or private data.** Use invented ones.
+- Say what the AI made, what you changed and what you checked.
 
-## Drawing Conclusions from Visualizations
+::: {.caption}
+Paper, cardboard and wood count too.
+:::
 
-- **Look for Patterns:** Once you have charts, **scan for trends or differences**. Is one bar taller? One box plot median higher? Identify the key pattern (e.g., *“Group A’s scores are higher than Group B’s”*).
-- **Ask "Why":** Think about why the visual shows that pattern. Does it support your hypothesis or indicate something new? For example, if the GenAI group’s performance is better, could it be due to the tool’s help?
-- **Consider Context:** Always relate visuals back to context. Check if differences are meaningful (could be statistically or practically significant) and consider external factors (sample size, bias, etc.). Remember that **correlation is not causation** – a higher score with AI use doesn’t *prove* AI caused it, but it’s a clue.
-- **Outliers & Anomalies:** Notice any outliers or unexpected points. Discuss why they might occur. (In our box plot, one Traditional student had a very low score – perhaps they struggled significantly without AI.)
-- **Summarize Insights:** In presentations or reports, write a sentence or two stating what the visualization shows and what conclusion you draw. *Example:* “Students with GenAI support had higher median test scores and were more likely to recommend the study method. This suggests the AI assistance may have improved their learning experience.” Always tie the visual back to the research question or decision at hand.
+::: {.notes}
+3 min. Say clearly that nobody loses marks for not building. Students who want this come to office hours this week.
+:::
 
----
+## Before Week 11
+- **Finish collecting.** Three sessions, with your notes or numbers.
+- **Finish Doc 0.2**, your Evidence Kit. Two pages, plus your materials. Due **before class in Week 11**, 10%.
+- **Bring your numbers or notes on paper.** Next week, we draw.
 
-*Now that we've covered the theory, let's put it into practice with some hands-on exercises. Open the [Week 10 notebook](DataVisualization_Notebook.ipynb) or launch it in [Google Colab](https://colab.research.google.com/github/clementinec/desn2003/blob/main/DataVisualization_Notebook.ipynb), then work through the examples step-by-step.* 🚀
+::: {.caption}
+What goes into Doc 0.2 is in the [Assessment Guide](assessment.qmd).
+:::

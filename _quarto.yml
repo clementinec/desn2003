@@ -1,7 +1,21 @@
 project:
   type: website
+  render:
+    - index.qmd
+    - assessment.qmd
+    - writingsample.qmd
+    - desn2003_W*.qmd
+    - DataVisualization_Notebook.ipynb
+    - data/landscape_canvas.qmd
+    - data/research_question_builder.qmd
+    - data/interview_protocol_template.qmd
+    - data/survey_design_checklist.qmd
+    - data/synthesis_canvas.qmd
+    - data/research_to_decision_canvas.qmd
   resources:
     - data/guidelines.pdf
+    - data/activity_sheets.pdf
+    - handouts/tap_counter.html
     - data/ethical-approval-application-form.docx
 
 website:
