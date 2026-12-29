@@ -1,0 +1,12 @@
+/.quarto/
+/_site/
+.DS_Store
+.webui_secret_key
+.env
+
+# Student work and marks stay in the course's OneDrive folder. Never add them here.
+/data/D0*/
+/data/D1*/
+*_curved.*
+*roster*
+*grading*

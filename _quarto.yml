@@ -1,0 +1,39 @@
+project:
+  type: website
+  resources:
+    - data/guidelines.pdf
+    - data/ethical-approval-application-form.docx
+
+website:
+  title: "DESN2003"
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: assessment.qmd
+        text: Assessment
+      - href: writingsample.qmd
+        text: Writing Samples
+    right:
+      - icon: github
+        href: https://github.com/clementinec/desn2003
+        aria-label: GitHub
+  page-footer:
+    center: "DESN2003: Research for Innovation · University of Hong Kong"
+
+format:
+  html:
+    theme:
+      light: flatly
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    page-layout: full
+    fontsize: 1rem
+    linestretch: 1.6
+    grid:
+      body-width: 1800px
+      margin-width: 0px
+    include-after-body: _includes/cloudflare-analytics.html
+  
